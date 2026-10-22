@@ -1,0 +1,10 @@
+Release "alloy" has been upgraded. Happy Helming!
+NAME: alloy
+LAST DEPLOYED: Sun Oct 11 08:36:54 2026
+NAMESPACE: monitoring
+STATUS: deployed
+REVISION: 2
+DESCRIPTION: Upgrade complete
+TEST SUITE: None
+NOTES:
+Welcome to Grafana Alloy!

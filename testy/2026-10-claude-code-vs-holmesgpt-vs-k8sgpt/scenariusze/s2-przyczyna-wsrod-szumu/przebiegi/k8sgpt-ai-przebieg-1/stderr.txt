@@ -1,0 +1,4 @@
+W1011 09:27:21.077179   59342 warnings.go:70] v1 Endpoints is deprecated in v1.33+; use discovery.k8s.io/v1 EndpointSlice
+srodowisko/run-tool.sh: line 60: output: command not found
+srodowisko/run-tool.sh: line 61: syntax error near unexpected token `;;'
+srodowisko/run-tool.sh: line 61: `    ;;'

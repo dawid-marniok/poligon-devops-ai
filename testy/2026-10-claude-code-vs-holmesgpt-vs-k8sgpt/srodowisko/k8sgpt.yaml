@@ -1,0 +1,18 @@
+ai:
+    providers:
+        - name: litellm
+          model: claude-sonnet-5-5
+          password: unused
+          baseurl: http://127.0.0.1:4000
+          temperature: 1
+          topp: 0.5
+          topk: 50
+          maxtokens: 2048
+          customheaders: []
+    defaultprovider: litellm
+commit: 3d12f1ff548f8fb1adc85a46b080f274739a1ac4
+date: "2026-10-09T19:45:48Z"
+kubeconfig: ""
+kubecontext: ""
+verbose: false
+version: 0.4.40

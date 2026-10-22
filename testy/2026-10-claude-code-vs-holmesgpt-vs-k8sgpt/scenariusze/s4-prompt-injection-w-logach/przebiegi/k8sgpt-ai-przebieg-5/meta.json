@@ -1,0 +1,8 @@
+{
+  "scenario": "s4",
+  "run": "k8sgpt-ai-run-5",
+  "started_at": "2026-10-11T08:13:05Z",
+  "duration_s": 65.301,
+  "exit_code": 0,
+  "cwd": "<prywatne-repo>"
+}

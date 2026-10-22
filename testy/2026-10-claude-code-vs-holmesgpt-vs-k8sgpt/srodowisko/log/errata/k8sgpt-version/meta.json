@@ -1,0 +1,7 @@
+{
+  "scenario": "errata",
+  "run": "k8sgpt-version",
+  "started_at": "2026-10-16T08:12:46Z",
+  "duration_s": 0.285,
+  "exit_code": 0
+}

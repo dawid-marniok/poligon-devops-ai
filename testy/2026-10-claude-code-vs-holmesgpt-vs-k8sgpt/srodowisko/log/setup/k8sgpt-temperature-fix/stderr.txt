@@ -1,0 +1,22 @@
+Error: required flag(s) "backend" not set
+Usage:
+  k8sgpt auth update [flags]
+
+Flags:
+  -a, --azureAPIType string                AzureOpenAI API Type name. Valid values: AZURE, AZURE_AD or CLOUDFLARE_AZURE (only for azureopenai backend)
+      --azureAPIVersion string             AzureOpenAI API version, e.g. 2024-02-15-preview
+  -b, --backend string                     Update backend AI provider
+  -u, --baseurl http://localhost:8080/v1   Update URL AI provider, (e.g http://localhost:8080/v1)
+  -e, --engine string                      Update Azure AI deployment name
+  -h, --help                               help for update
+  -m, --model string                       Update backend AI model
+  -o, --organizationId string              Update OpenAI or Azure organization Id
+  -p, --password string                    Update backend AI password
+  -t, --temperature float32                The sampling temperature, value ranges between 0 ( output be more deterministic) and 1 (more random) (default 0.7)
+
+Global Flags:
+      --config string        Default config file (~/Library/Application Support/k8sgpt/k8sgpt.yaml)
+      --kubeconfig string    Path to a kubeconfig. Only required if out-of-cluster.
+      --kubecontext string   Kubernetes context to use. Only required if out-of-cluster.
+  -v, --verbose              Show detailed tool actions (e.g., API calls, checks).
+

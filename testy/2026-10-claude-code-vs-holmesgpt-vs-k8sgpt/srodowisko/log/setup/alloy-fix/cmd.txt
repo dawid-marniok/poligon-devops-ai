@@ -1,0 +1,1 @@
+helm upgrade --install alloy grafana/alloy --version 1.13.1 -n monitoring -f srodowisko/monitoring/alloy-values.yaml --wait --timeout 5m 

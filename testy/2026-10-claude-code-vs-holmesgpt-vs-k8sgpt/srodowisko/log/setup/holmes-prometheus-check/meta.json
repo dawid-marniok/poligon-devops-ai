@@ -1,0 +1,8 @@
+{
+  "scenario": "setup",
+  "run": "holmes-prometheus-check",
+  "started_at": "2026-10-11T08:25:10Z",
+  "duration_s": 12.925,
+  "exit_code": 0,
+  "cwd": "<prywatne-repo>"
+}

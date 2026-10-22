@@ -1,0 +1,2 @@
+Error: resource DaemonSet/monitoring/alloy not ready. status: InProgress, message: Available: 0/1
+context deadline exceeded

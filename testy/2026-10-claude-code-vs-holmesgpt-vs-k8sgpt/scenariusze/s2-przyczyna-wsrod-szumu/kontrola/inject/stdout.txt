@@ -1,0 +1,10 @@
+namespace/app-a created
+deployment.apps/db-a created
+service/db-a created
+configmap/svc-b-config created
+deployment.apps/svc-b created
+service/svc-b created
+configmap/web-c-nginx created
+deployment.apps/web-c created
+service/web-c created
+deployment.apps/batch-d created

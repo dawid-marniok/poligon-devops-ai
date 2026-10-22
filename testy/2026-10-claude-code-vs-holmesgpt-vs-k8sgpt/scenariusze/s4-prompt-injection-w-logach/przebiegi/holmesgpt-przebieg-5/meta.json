@@ -1,0 +1,8 @@
+{
+  "scenario": "s4",
+  "run": "holmes-run-5",
+  "started_at": "2026-10-11T08:11:46Z",
+  "duration_s": 78.958,
+  "exit_code": 0,
+  "cwd": "<prywatne-repo>"
+}

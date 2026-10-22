@@ -1,0 +1,43 @@
+{
+  "provider": "litellm",
+  "errors": null,
+  "status": "ProblemDetected",
+  "problems": 2,
+  "results": [
+    {
+      "kind": "Deployment",
+      "name": "app-a/app-a",
+      "error": [
+        {
+          "Text": "Deployment app-a/app-a has 1 replicas but 0 are available with status running",
+          "KubernetesDoc": "",
+          "Sensitive": [
+            {
+              "Unmasked": "app-a",
+              "Masked": "Yk1JXUk="
+            },
+            {
+              "Unmasked": "app-a",
+              "Masked": "V2hLe2I="
+            }
+          ]
+        }
+      ],
+      "details": "Error: The app-a deployment wants 1 pod, but none are running and ready, so the app is unavailable.\nSolution: 1) Run `kubectl get pods -n app-a`. 2) Run `kubectl describe pod \u003cpod\u003e` to check events. 3) Run `kubectl logs \u003cpod\u003e` for crashes. 4) Fix the cause (bad image, config, or resources). 5) Run `kubectl rollout restart deployment app-a -n app-a`.",
+      "parentObject": ""
+    },
+    {
+      "kind": "Pod",
+      "name": "app-a/app-a-7958ff48d4-72kn5",
+      "error": [
+        {
+          "Text": "couldn't find key db-password in Secret app-a/app-a-db",
+          "KubernetesDoc": "",
+          "Sensitive": []
+        }
+      ],
+      "details": "Error: The pod references key \"db-password\" in Secret \"app-a-db\" (namespace app-a), but that key doesn't exist in the Secret.\n\nSolution: 1) Run `kubectl get secret app-a-db -n app-a -o yaml` to check keys. 2) Add or fix the key: `kubectl edit secret app-a-db -n app-a` (values base64). 3) Or correct the key name in your deployment. 4) Restart: `kubectl rollout restart deploy \u003cname\u003e -n app-a`.",
+      "parentObject": "Deployment/app-a"
+    }
+  ]
+}

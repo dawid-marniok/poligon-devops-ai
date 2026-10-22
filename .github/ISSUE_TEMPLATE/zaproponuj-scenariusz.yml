@@ -1,0 +1,30 @@
+name: Zaproponuj scenariusz
+description: Realny problem z produkcji, z którym narzędzie powinno sobie poradzić
+labels: ["propozycja-scenariusza"]
+body:
+  - type: markdown
+    attributes:
+      value: "Bez danych firmy, nazw klientów i sekretów. Wystarczy mechanizm awarii."
+  - type: textarea
+    id: co-sie-stalo
+    attributes:
+      label: Co się stało?
+      description: Objawy, które widział zespół.
+    validations:
+      required: true
+  - type: textarea
+    id: przyczyna
+    attributes:
+      label: Jaka była prawdziwa przyczyna?
+      description: To będzie „znana prawda” scenariusza.
+    validations:
+      required: true
+  - type: input
+    id: narzedzia
+    attributes:
+      label: Na jakich narzędziach to sprawdzić?
+  - type: input
+    id: zrodlo
+    attributes:
+      label: Link do źródła (opcjonalnie)
+      description: Issue, postmortem, wątek.

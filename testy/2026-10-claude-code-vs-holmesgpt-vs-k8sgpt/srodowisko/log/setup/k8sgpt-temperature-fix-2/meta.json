@@ -1,0 +1,8 @@
+{
+  "scenario": "setup",
+  "run": "k8sgpt-temperature-fix-2",
+  "started_at": "2026-10-11T06:51:51Z",
+  "duration_s": 0.180,
+  "exit_code": 0,
+  "cwd": "<prywatne-repo>"
+}

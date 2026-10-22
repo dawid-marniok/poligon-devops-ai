@@ -1,0 +1,1 @@
+srodowisko/run-tool.sh: line 30: 92066 Terminated: 15          MODEL_LIST_FILE_LOCATION="$CFG/holmes/model_list.yaml" holmes ask "$prompt" --config "$CFG/holmes/config.yaml" --model anthropic/claude-sonnet-5-5 --no-interactive --no-echo -v

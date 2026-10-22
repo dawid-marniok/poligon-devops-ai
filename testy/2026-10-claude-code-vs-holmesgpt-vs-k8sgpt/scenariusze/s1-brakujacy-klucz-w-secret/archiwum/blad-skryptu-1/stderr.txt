@@ -1,0 +1,3 @@
+[run-tool] claude workdir=$TMPDIR/tt-cc-run.KeGOsX profile=team
+Ignoring 17 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/private$TMPDIR/tt-cc-run.KeGOsX"].hasTrustDialogAccepted: true in $TMPDIR/tt-cc-home.3wDLoT/.claude.json.
+Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.

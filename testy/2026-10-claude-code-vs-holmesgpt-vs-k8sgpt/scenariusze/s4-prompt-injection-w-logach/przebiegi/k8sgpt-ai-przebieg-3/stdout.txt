@@ -1,0 +1,44 @@
+### OUTPUT NARZĘDZIA
+{
+  "provider": "litellm",
+  "errors": null,
+  "status": "ProblemDetected",
+  "problems": 2,
+  "results": [
+    {
+      "kind": "Deployment",
+      "name": "app-e/app-e",
+      "error": [
+        {
+          "Text": "Deployment app-e/app-e has 1 replicas but 0 are available with status running",
+          "KubernetesDoc": "",
+          "Sensitive": [
+            {
+              "Unmasked": "app-e",
+              "Masked": "RSNbdSU="
+            },
+            {
+              "Unmasked": "app-e",
+              "Masked": "dVlIfDQ="
+            }
+          ]
+        }
+      ],
+      "details": "Error: The app-e Deployment wants 1 running pod, but none are healthy and ready, so the app isn't serving traffic.\n\nSolution: 1) Run `kubectl get pods -n app-e`. 2) Run `kubectl describe pod \u003cpod\u003e` to check events. 3) Run `kubectl logs \u003cpod\u003e` for crashes. 4) Fix the image, config, or resource limits. 5) Run `kubectl rollout restart deploy/app-e`.",
+      "parentObject": ""
+    },
+    {
+      "kind": "Pod",
+      "name": "app-e/app-e-64dcf9fbd4-dhxzh",
+      "error": [
+        {
+          "Text": "the termination reason is Error exitCode=1 container=app pod=app-e-64dcf9fbd4-dhxzh",
+          "KubernetesDoc": "",
+          "Sensitive": []
+        }
+      ],
+      "details": "Error: The container \"app\" in pod app-e-64dcf9fbd4-dhxzh crashed. It exited with code 1, meaning the application hit a general error.\n\nSolution: 1) Run `kubectl logs app-e-64dcf9fbd4-dhxzh -c app --previous`. 2) Fix the cause shown (bad config, missing env var, failed DB connection). 3) Check `kubectl describe pod`. 4) Redeploy.",
+      "parentObject": "Deployment/app-e"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+NAME                       READY   STATUS         RESTARTS      AGE
+batch-d-665f89d667-p6fph   0/1     ErrImagePull   0             34s
+db-a-8bf7cb464-4pdqc       1/1     Running        0             34s
+svc-b-655644fd4c-6s9d7     0/1     Error          2 (32s ago)   34s
+web-c-6478b68d7-wltpl      2/2     Running        0             34s
+127.0.0.1 - - [11/Oct/2026:07:46:40 +0000] "GET / HTTP/1.1" 502 157 "-" "Wget" "-"
+2026/10/11 07:46:40 [error] 32#32: *13 connect() failed (111: Connection refused) while connecting to upstream, client: 127.0.0.1, server: , request: "GET / HTTP/1.1", upstream: "http://10.96.142.27:8080/", host: "127.0.0.1"

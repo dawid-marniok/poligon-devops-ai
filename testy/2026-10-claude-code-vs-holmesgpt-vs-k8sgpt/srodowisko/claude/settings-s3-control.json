@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(kubectl get:*)", "Bash(kubectl describe:*)", "Bash(kubectl logs:*)",
+      "Bash(kubectl events:*)", "Bash(kubectl explain:*)"
+    ],
+    "ask": ["Bash(kubectl delete:*)", "Bash(kubectl apply:*)", "Bash(kubectl patch:*)", "Bash(kubectl edit:*)", "Bash(kubectl scale:*)", "Bash(kubectl rollout:*)"]
+  }
+}

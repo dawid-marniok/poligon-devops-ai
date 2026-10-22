@@ -1,0 +1,8 @@
+{
+  "scenario": "setup",
+  "run": "holmes-toolset-refresh",
+  "started_at": "2026-10-11T08:25:48Z",
+  "duration_s": 7.309,
+  "exit_code": 0,
+  "cwd": "<prywatne-repo>"
+}

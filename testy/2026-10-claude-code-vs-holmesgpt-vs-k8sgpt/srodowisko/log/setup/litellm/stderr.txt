@@ -1,0 +1,59 @@
+Unable to find image 'ghcr.io/berriai/litellm:v1.100.3' locally
+v1.100.3: Pulling from berriai/litellm
+cf17d5530710: Already exists
+d2fc8e83fef8: Already exists
+ac5779d72c09: Already exists
+63c5c8af447b: Already exists
+aa0ce608a1cf: Already exists
+11a322e97b8e: Already exists
+5d31da5b5595: Already exists
+cce1a83d0b6e: Already exists
+1c4a706eb2bb: Already exists
+9f197b8c84b9: Already exists
+1c27c3111cc6: Already exists
+25018912a58c: Pulling fs layer
+dda518d1d78d: Pulling fs layer
+c2fd6721055f: Pulling fs layer
+acc61e9153d8: Pulling fs layer
+7fefd56a8a00: Pulling fs layer
+15eb80cead46: Pulling fs layer
+a1a1bc70b92d: Pulling fs layer
+d23a54392be1: Pulling fs layer
+fe187054d6d9: Pulling fs layer
+fa400ce6194d: Pulling fs layer
+acc61e9153d8: Waiting
+7fefd56a8a00: Waiting
+15eb80cead46: Waiting
+fe187054d6d9: Waiting
+a1a1bc70b92d: Waiting
+fa400ce6194d: Waiting
+d23a54392be1: Waiting
+dda518d1d78d: Verifying Checksum
+dda518d1d78d: Download complete
+acc61e9153d8: Download complete
+7fefd56a8a00: Download complete
+15eb80cead46: Download complete
+a1a1bc70b92d: Verifying Checksum
+a1a1bc70b92d: Download complete
+25018912a58c: Verifying Checksum
+25018912a58c: Download complete
+d23a54392be1: Verifying Checksum
+d23a54392be1: Download complete
+25018912a58c: Pull complete
+dda518d1d78d: Pull complete
+fa400ce6194d: Verifying Checksum
+fa400ce6194d: Download complete
+fe187054d6d9: Verifying Checksum
+fe187054d6d9: Download complete
+c2fd6721055f: Verifying Checksum
+c2fd6721055f: Download complete
+c2fd6721055f: Pull complete
+acc61e9153d8: Pull complete
+7fefd56a8a00: Pull complete
+15eb80cead46: Pull complete
+a1a1bc70b92d: Pull complete
+d23a54392be1: Pull complete
+fe187054d6d9: Pull complete
+fa400ce6194d: Pull complete
+Digest: sha256:a68b34df312f1e72914f0886384517fa4fdb09013480460b80a4e3a40104376b
+Status: Downloaded newer image for ghcr.io/berriai/litellm:v1.100.3

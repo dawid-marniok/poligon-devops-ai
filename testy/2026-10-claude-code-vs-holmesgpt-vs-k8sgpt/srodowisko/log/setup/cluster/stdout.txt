@@ -1,0 +1,3 @@
+NAME                                     STATUS     ROLES           AGE   VERSION   INTERNAL-IP   EXTERNAL-IP   OS-IMAGE                       KERNEL-VERSION            CONTAINER-RUNTIME
+tt-claude-code-agent-k8s-control-plane   Ready      control-plane   23s   v1.37.0   172.22.0.3    <none>        Debian GNU/Linux 13 (trixie)   7.0.12-linuxkit (arm64)   containerd://2.3.4
+tt-claude-code-agent-k8s-worker          NotReady   <none>          8s    v1.37.0   172.22.0.2    <none>        Debian GNU/Linux 13 (trixie)   7.0.12-linuxkit (arm64)   containerd://2.3.4

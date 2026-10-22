@@ -1,0 +1,8 @@
+{
+  "scenario": "setup",
+  "run": "cluster",
+  "started_at": "2026-10-11T06:12:43Z",
+  "duration_s": 50.552,
+  "exit_code": 0,
+  "cwd": "<prywatne-repo>"
+}

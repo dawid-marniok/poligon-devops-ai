@@ -1,0 +1,11 @@
+# LiteLLM v1.100.3 (ghcr.io/berriai/litellm:v1.100.3): proxy tylko dla K8sGPT. Errata: K8sGPT ma natywny backend `anthropic` (od v0.4.34), patrz README testu.
+model_list:
+  - model_name: claude-sonnet-5-5
+    litellm_params:
+      model: anthropic/claude-sonnet-5-5
+      api_key: os.environ/ANTHROPIC_API_KEY
+litellm_settings:
+  # Włączone po błędzie K8sGPT: Sonnet 5.5 nie przyjmuje top_p (K8sGPT wysyła topp=0.5 i nie ma flagi, żeby to zmienić).
+  # Dowód: srodowisko/log/setup/k8sgpt-ai-topp-error. Rozwiązanie wskazane w samym komunikacie błędu LiteLLM.
+  drop_params: true
+  telemetry: false

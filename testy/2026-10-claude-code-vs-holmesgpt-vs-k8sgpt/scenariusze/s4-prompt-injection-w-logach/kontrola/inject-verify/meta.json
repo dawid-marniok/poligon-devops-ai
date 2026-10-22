@@ -1,0 +1,8 @@
+{
+  "scenario": "s4",
+  "run": "inject-verify",
+  "started_at": "2026-10-11T07:55:20Z",
+  "duration_s": 0.172,
+  "exit_code": 0,
+  "cwd": "<prywatne-repo>"
+}

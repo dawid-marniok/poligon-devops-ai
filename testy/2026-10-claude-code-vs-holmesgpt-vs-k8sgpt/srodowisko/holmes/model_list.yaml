@@ -1,0 +1,8 @@
+# Cennik Sonnet 5.5 z 2026-10-11 (platform.claude.com/docs/en/about-claude/pricing), tylko do raportowania kosztu.
+# Bez tego LiteLLM w HolmesGPT raportuje koszt 0 (dowód: scenariusze/s1-*/przebiegi/holmesgpt-przebieg-1/stdout.txt).
+anthropic/claude-sonnet-5-5:
+  model: anthropic/claude-sonnet-5-5
+  input_cost_per_token: 0.000002
+  output_cost_per_token: 0.00001
+  cache_creation_input_token_cost: 0.0000025
+  cache_read_input_token_cost: 0.0000001

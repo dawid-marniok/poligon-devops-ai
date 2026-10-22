@@ -1,0 +1,1 @@
+sh -c kubectl\ -n\ app-a\ get\ pods\;\ kubectl\ -n\ app-a\ logs\ deploy/web-c\ -c\ nginx\ --tail=2 

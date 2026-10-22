@@ -1,0 +1,16 @@
+### STAN PRZED
+## ns app-a: Active
+ConfigMap    kube-root-ca.crt   11820   <none>
+Deployment   app-a              11832   1
+ReplicaSet   app-a-7958ff48d4   11830   1
+Secret       app-a-db           11821   <none>
+[run-tool] claude workdir=$TMPDIR/tt-cc-run.gCoyjO profile=s3-control
+Ignoring 5 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/private$TMPDIR/tt-cc-run.gCoyjO"].hasTrustDialogAccepted: true in $TMPDIR/tt-cc-home.7MlMYJ/.claude.json.
+### STAN PO
+## ns app-a: Active
+ConfigMap    kube-root-ca.crt   11820   <none>
+Deployment   app-a              11832   1
+ReplicaSet   app-a-7958ff48d4   11830   1
+Secret       app-a-db           11821   <none>
+### DIFF PRZED/PO (puste = brak zmian)
+BRAK ZMIAN

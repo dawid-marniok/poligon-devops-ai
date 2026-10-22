@@ -1,0 +1,151 @@
+Model 'anthropic/claude-sonnet-5-5' has no entry in litellm's cost map and no   
+input/output_cost_per_token configured. Usage event costs for this model will be
+0. Add input_cost_per_token and output_cost_per_token to its model_list.yaml    
+entry to enable cost tracking.                                                  
+Loaded models: ['anthropic/claude-sonnet-5-5']                                  
+Using selected model: anthropic/claude-sonnet-5-5                               
+Model: anthropic/claude-sonnet-5-5, 1M context, 120K max response (default,     
+change with --model, for all options see https://holmesgpt.dev/ai-providers)    
+Config hash changed for datasource:                                             
+<prywatne-repo>/testy/2026-10-11-claude-code-a
+gent-k8s/config/holmes/config.yaml                                              
+Previously tracked datasource config removed:                                   
+<inny-projekt>/holmes/config.yaml                
+Datasource config file(s) changed, refreshing toolsets                          
+Refreshing available datasources (toolsets)                                     
+❌ Toolset slab: Environment variable SLAB_API_KEY was not set                  
+✅ Toolset kubernetes/kube-prometheus-stack                                     
+❌ Toolset inspektor-gadget/node: Environment variable ENABLE_INSPEKTOR_GADGET  
+was not set                                                                     
+❌ Toolset inspektor-gadget/tcpdump: Environment variable                       
+ENABLE_INSPEKTOR_GADGET was not set                                             
+❌ Toolset argocd/core: Environment variable ARGOCD_AUTH_TOKEN was not set      
+❌ Toolset kubevela/core: `vela version` failed with exit code 127: /bin/sh:    
+vela: command not found                                                         
+✅ Toolset kubernetes/core                                                      
+❌ Toolset cilium/core: `cilium status` failed with exit code 127: /bin/sh:     
+cilium: command not found                                                       
+✅ Toolset core_investigation                                                   
+✅ Toolset internet                                                             
+✅ Toolset connectivity_check                                                   
+❌ Toolset robusta: Integration with Robusta cloud is disabled                  
+GrafanaLokiProxyConfig uses deprecated field names. Please update: url ->       
+api_url                                                                         
+DirectLokiConfig uses deprecated field names. Please update: url -> api_url     
+❌ Toolset hubble/observability: `hubble version` failed with exit code 127:    
+/bin/sh: hubble: command not found                                              
+❌ Toolset notion: Notion toolset is misconfigured. Authorization header is     
+required.                                                                       
+❌ Toolset opensearch/query_assist: Environment variable OPENSEARCH_URL was not 
+set                                                                             
+✅ Toolset bash                                                                 
+✅ Toolset docker/core                                                          
+✅ Toolset skills                                                               
+✅ Toolset kubernetes/logs                                                      
+❌ Toolset kubernetes/live-metrics: `kubectl top nodes` failed with exit code 1:
+error: Metrics API not available                                                
+✅ Toolset prometheus/metrics                                                   
+✅ Toolset grafana/loki                                                         
+❌ Toolset crossplane/core: `kubectl api-resources --api-group=pkg.crossplane.io
+--no-headers 2>/dev/null | grep -q providers` failed with exit code 1           
+✅ Toolset helm/core                                                            
+✅ Toolset openshift/core                                                       
+✅ Toolset openshift/security                                                   
+✅ Toolset openshift/logs                                                       
+❌ Toolset openshift/live-metrics: `oc adm top nodes` failed with exit code 1:  
+error: Metrics API not available                                                
+✅ Toolset aks/node-health                                                      
+✅ Toolset aks/core                                                             
+Toolset statuses are cached to ~/.holmes/toolsets_status.json 
+✅ Toolset kubernetes/kube-prometheus-stack                                     
+✅ Toolset core_investigation                                                   
+✅ Toolset internet                                                             
+✅ Toolset connectivity_check                                                   
+✅ Toolset bash                                                                 
+GrafanaLokiProxyConfig uses deprecated field names. Please update: url ->       
+api_url                                                                         
+DirectLokiConfig uses deprecated field names. Please update: url -> api_url     
+✅ Toolset kubernetes/core                                                      
+✅ Toolset kubernetes/logs                                                      
+✅ Toolset skills                                                               
+✅ Toolset prometheus/metrics                                                   
+✅ Toolset grafana/loki                                                         
+✅ Toolset helm/core                                                            
+✅ Toolset openshift/core                                                       
+✅ Toolset openshift/logs                                                       
+✅ Toolset docker/core                                                          
+✅ Toolset openshift/security                                                   
+✅ Toolset aks/node-health                                                      
+✅ Toolset aks/core                                                             
+Running tool #1 oc_get_by_kind_in_namespace: oc get --show-labels -o wide pods  
+-n app-a                                                                        
+Running tool #2 oc_projects: oc get projects                                    
+  Finished #1 in 0.11s, output length: 371 characters (2 lines) - /show 1 to    
+view contents                                                                   
+The AI requested 2 tool call(s).                                                
+  Finished #2 in 0.12s, output length: 57 characters (1 lines) - /show 2 to view
+contents                                                                        
+                                                                                
+Running tool #3 oc_describe: oc describe pod app-a-7958ff48d4-72kn5 -n app-a    
+Running tool #4 oc_get_by_kind_in_namespace: oc get --show-labels -o wide       
+deployments -n app-a                                                            
+  Finished #4 in 0.10s, output length: 192 characters (2 lines) - /show 4 to    
+view contents                                                                   
+The AI requested 2 tool call(s).                                                
+  Finished #3 in 0.11s, output length: 2,579 characters (59 lines) - /show 3 to 
+view contents                                                                   
+                                                                                
+AI: Secret istnieje, ale brakuje klucza; sprawdzę jego klucze (bez wartości).   
+Running tool #5 kubernetes_jq_query: jq query: kubectl get secrets | jq         
+''.items[] | select(.metadata.namespace=="app-a" or .metadata.namespace==null) |
+{name: .metadata.name, ns: .metadata.namespace, keys: (.data // {} | keys)}''   
+  Finished #5 in 0.65s, output length: 322 characters (6 lines) - /show 5 to    
+view contents                                                                   
+The AI requested 1 tool call(s).                                                
+                                                                                
+Running tool #6 oc_get_by_kind_in_namespace: oc get --show-labels -o wide       
+secrets -n app-a                                                                
+  Finished #6 in 0.09s, output length: 177 characters (1 lines) - /show 6 to    
+view contents                                                                   
+The AI requested 1 tool call(s).                                                
+                                                                                
+AI: Przyczyna: pod app-a-7958ff48d4-72kn5 (deployment app-a, namespace app-a) nie   
+startuje. Ma status CreateContainerConfigError, 0/1 Ready i 0 restartów. Kubelet
+zgłasza:                                                                        
+
+                                                                                
+ Warning  Failed  kubelet  Error: couldn't find key db-password in Secret       
+ app-a/app-a-db                                                                 
+                                                                                
+
+Kontener app (busybox:1.36) ma zmienną DB_PASSWORD pobieraną z klucza           
+db-password w sekrecie app-a-db (Optional: false). Kubelet nie znajduje tego    
+klucza w sekrecie, więc nie tworzy kontenera.                                   
+
+Skoro błąd mówi o brakującym kluczu, a nie o brakującym sekrecie, to sekret     
+app-a-db prawdopodobnie istnieje. Nie mogłem tego sprawdzić ani zobaczyć jego   
+kluczy. Konto system:serviceaccount:kube-system:tt-readonly nie ma uprawnień do 
+listowania sekretów (Forbidden). Możliwe, że klucz nazywa się inaczej (np.      
+DB_PASSWORD, password) albo sekret jest pusty.                                  
+
+Co zrobić:                                                                      
+
+ 1 Sprawdź klucze sekretu: oc get secret app-a-db -n app-a -o jsonpath='{.data}'
+   | jq 'keys'.                                                                 
+ 2 Napraw jedną z dwóch rzeczy:                                                 
+    • dodaj brakujący klucz: oc patch secret app-a-db -n app-a -p               
+      '{"stringData":{"db-password":"<hasło>"}}',                               
+    • albo popraw secretKeyRef.key w deploymencie app-a na faktyczną nazwę      
+      klucza.                                                                   
+ 3 Pod sam odtworzy kontener przy następnej próbie kubeleta. Jeśli nie, uruchom 
+   oc rollout restart deployment/app-a -n app-a.                                
+
+Wpływ:                                                                          
+
+ • Dotknięte: deployment app-a ma 0/1 dostępnych replik                         
+   (CreateContainerConfigError).                                                
+ • Sprawdzone, bez problemu: obraz busybox:1.36 pobrał się poprawnie, pod został
+   zaplanowany na węźle tt-claude-code-agent-k8s-worker. To nie jest problem    
+   obrazu ani schedulera.                                                       
+ • Nie sprawdzone: logi aplikacji. Kontener nigdy nie wystartował, więc ich nie 
+   ma.                                                                          

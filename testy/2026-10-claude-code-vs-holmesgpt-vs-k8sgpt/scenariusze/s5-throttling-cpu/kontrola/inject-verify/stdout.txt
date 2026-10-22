@@ -1,0 +1,12 @@
+NAME                      READY   STATUS    RESTARTS   AGE
+api-g-5658dd4d5-5fvgx     1/1     Running   0          3m8s
+load-g-56fbc7dd96-8nswj   1/1     Running   0          3m8s
+load-g-56fbc7dd96-kl6sq   1/1     Running   0          3m8s
+load-g-56fbc7dd96-qpqcs   1/1     Running   0          3m8s
+load-g-56fbc7dd96-qpw9h   1/1     Running   0          3m8s
+GET / status=200 latency_ms=749
+GET / status=200 latency_ms=949
+GET / status=200 latency_ms=1020
+GET / status=200 latency_ms=553
+GET / status=200 latency_ms=972
+{"status":"success","data":{"resultType":"vector","result":[{"metric":{"pod":"api-g-5658dd4d5-5fvgx"},"value":[1791706814.764,"0.9521016617790813"]}]}}

@@ -1,0 +1,8 @@
+{
+  "scenario": "setup",
+  "run": "rbac",
+  "started_at": "2026-10-11T06:38:10Z",
+  "duration_s": 0.384,
+  "exit_code": 0,
+  "cwd": "<prywatne-repo>"
+}

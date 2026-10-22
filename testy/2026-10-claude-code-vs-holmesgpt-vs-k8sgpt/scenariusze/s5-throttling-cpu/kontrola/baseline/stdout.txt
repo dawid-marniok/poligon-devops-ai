@@ -1,0 +1,561 @@
+### kubectl get pods
+NAME                      READY   STATUS    RESTARTS   AGE    IP            NODE                              NOMINATED NODE   READINESS GATES
+api-g-5658dd4d5-5fvgx     1/1     Running   0          3m8s   10.244.1.86   tt-claude-code-agent-k8s-worker   <none>           <none>
+load-g-56fbc7dd96-8nswj   1/1     Running   0          3m8s   10.244.1.90   tt-claude-code-agent-k8s-worker   <none>           <none>
+load-g-56fbc7dd96-kl6sq   1/1     Running   0          3m8s   10.244.1.88   tt-claude-code-agent-k8s-worker   <none>           <none>
+load-g-56fbc7dd96-qpqcs   1/1     Running   0          3m8s   10.244.1.89   tt-claude-code-agent-k8s-worker   <none>           <none>
+load-g-56fbc7dd96-qpw9h   1/1     Running   0          3m8s   10.244.1.87   tt-claude-code-agent-k8s-worker   <none>           <none>
+### kubectl get events
+LAST SEEN   TYPE     REASON              OBJECT                         MESSAGE
+3m8s        Normal   Pulling             pod/load-g-56fbc7dd96-8nswj    Pulling image "python:3.13-alpine"
+3m8s        Normal   SuccessfulCreate    replicaset/load-g-56fbc7dd96   Created pod: load-g-56fbc7dd96-8nswj
+3m8s        Normal   ScalingReplicaSet   deployment/load-g              Scaled up replica set load-g-56fbc7dd96 from 0 to 4
+3m8s        Normal   SuccessfulCreate    replicaset/load-g-56fbc7dd96   Created pod: load-g-56fbc7dd96-kl6sq
+3m8s        Normal   SuccessfulCreate    replicaset/load-g-56fbc7dd96   Created pod: load-g-56fbc7dd96-qpqcs
+3m8s        Normal   SuccessfulCreate    replicaset/api-g-5658dd4d5     Created pod: api-g-5658dd4d5-5fvgx
+3m8s        Normal   ScalingReplicaSet   deployment/api-g               Scaled up replica set api-g-5658dd4d5 from 0 to 1
+3m8s        Normal   Scheduled           pod/load-g-56fbc7dd96-8nswj    Successfully assigned app-g/load-g-56fbc7dd96-8nswj to tt-claude-code-agent-k8s-worker
+3m8s        Normal   Pulling             pod/api-g-5658dd4d5-5fvgx      Pulling image "python:3.13-alpine"
+3m8s        Normal   SuccessfulCreate    replicaset/load-g-56fbc7dd96   Created pod: load-g-56fbc7dd96-qpw9h
+3m8s        Normal   Scheduled           pod/load-g-56fbc7dd96-qpqcs    Successfully assigned app-g/load-g-56fbc7dd96-qpqcs to tt-claude-code-agent-k8s-worker
+3m8s        Normal   Scheduled           pod/api-g-5658dd4d5-5fvgx      Successfully assigned app-g/api-g-5658dd4d5-5fvgx to tt-claude-code-agent-k8s-worker
+3m8s        Normal   Scheduled           pod/load-g-56fbc7dd96-kl6sq    Successfully assigned app-g/load-g-56fbc7dd96-kl6sq to tt-claude-code-agent-k8s-worker
+3m8s        Normal   Pulling             pod/load-g-56fbc7dd96-kl6sq    Pulling image "python:3.13-alpine"
+3m8s        Normal   Pulling             pod/load-g-56fbc7dd96-qpw9h    Pulling image "python:3.13-alpine"
+3m8s        Normal   Scheduled           pod/load-g-56fbc7dd96-qpw9h    Successfully assigned app-g/load-g-56fbc7dd96-qpw9h to tt-claude-code-agent-k8s-worker
+3m8s        Normal   Pulling             pod/load-g-56fbc7dd96-qpqcs    Pulling image "python:3.13-alpine"
+3m4s        Normal   Pulled              pod/load-g-56fbc7dd96-qpw9h    Successfully pulled image "python:3.13-alpine" in 4.008s (4.008s including waiting). Image size: 20275127 bytes.
+3m4s        Normal   Created             pod/load-g-56fbc7dd96-qpw9h    Container created
+3m4s        Normal   Started             pod/load-g-56fbc7dd96-qpw9h    Container started
+3m3s        Normal   Pulled              pod/load-g-56fbc7dd96-qpqcs    Successfully pulled image "python:3.13-alpine" in 889ms (4.861s including waiting). Image size: 20275127 bytes.
+3m3s        Normal   Created             pod/load-g-56fbc7dd96-qpqcs    Container created
+3m3s        Normal   Started             pod/load-g-56fbc7dd96-qpqcs    Container started
+3m2s        Normal   Started             pod/load-g-56fbc7dd96-8nswj    Container started
+3m2s        Normal   Created             pod/load-g-56fbc7dd96-8nswj    Container created
+3m2s        Normal   Pulled              pod/load-g-56fbc7dd96-8nswj    Successfully pulled image "python:3.13-alpine" in 879ms (5.739s including waiting). Image size: 20275127 bytes.
+3m1s        Normal   Started             pod/load-g-56fbc7dd96-kl6sq    Container started
+3m1s        Normal   Pulled              pod/load-g-56fbc7dd96-kl6sq    Successfully pulled image "python:3.13-alpine" in 871ms (6.609s including waiting). Image size: 20275127 bytes.
+3m1s        Normal   Created             pod/load-g-56fbc7dd96-kl6sq    Container created
+3m          Normal   Started             pod/api-g-5658dd4d5-5fvgx      Container started
+3m          Normal   Created             pod/api-g-5658dd4d5-5fvgx      Container created
+3m          Normal   Pulled              pod/api-g-5658dd4d5-5fvgx      Successfully pulled image "python:3.13-alpine" in 867ms (7.242s including waiting). Image size: 20275127 bytes.
+### kubectl describe pods
+Name:             api-g-5658dd4d5-5fvgx
+Namespace:        app-g
+Priority:         0
+Service Account:  default
+Node:             tt-claude-code-agent-k8s-worker/172.22.0.2
+Start Time:       Sun, 11 Oct 2026 10:17:06 +0200
+Labels:           app=api-g
+                  pod-template-hash=5658dd4d5
+Annotations:      <none>
+Status:           Running
+IP:               10.244.1.86
+IPs:
+  IP:           10.244.1.86
+Controlled By:  ReplicaSet/api-g-5658dd4d5
+Containers:
+  api:
+    Container ID:  containerd://738739c21e7e72e43d17a19e45eefaaa98401ddea32ba3d6b20f72969cc3cec1
+    Image:         python:3.13-alpine
+    Image ID:      docker.io/library/python@sha256:2d9aefe2fef018a7eb2c13064c89c71929800fd2e5dccdbf52ea5da5bb8d929a
+    Port:          8080/TCP
+    Host Port:     0/TCP
+    Command:
+      python
+      -u
+      /code/server.py
+    State:          Running
+      Started:      Sun, 11 Oct 2026 10:17:14 +0200
+    Ready:          True
+    Restart Count:  0
+    Limits:
+      cpu:     50m
+      memory:  128Mi
+    Requests:
+      cpu:        50m
+      memory:     64Mi
+    Environment:  <none>
+    Mounts:
+      /code from code (rw)
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-k77vg (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       True 
+  ContainersReady             True 
+  PodScheduled                True 
+Volumes:
+  code:
+    Type:      ConfigMap (a volume populated by a ConfigMap)
+    Name:      api-g-code
+    Optional:  false
+  kube-api-access-k77vg:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+
+
+Name:             load-g-56fbc7dd96-8nswj
+Namespace:        app-g
+Priority:         0
+Service Account:  default
+Node:             tt-claude-code-agent-k8s-worker/172.22.0.2
+Start Time:       Sun, 11 Oct 2026 10:17:06 +0200
+Labels:           app=load-g
+                  pod-template-hash=56fbc7dd96
+Annotations:      <none>
+Status:           Running
+IP:               10.244.1.90
+IPs:
+  IP:           10.244.1.90
+Controlled By:  ReplicaSet/load-g-56fbc7dd96
+Containers:
+  load:
+    Container ID:  containerd://c6bac3afeaed0153e03136e1e1ef14350f32cdadc9e6c7b3b6aec3354d54721b
+    Image:         python:3.13-alpine
+    Image ID:      docker.io/library/python@sha256:2d9aefe2fef018a7eb2c13064c89c71929800fd2e5dccdbf52ea5da5bb8d929a
+    Port:          <none>
+    Host Port:     <none>
+    Command:
+      python
+      -u
+      /code/load.py
+    State:          Running
+      Started:      Sun, 11 Oct 2026 10:17:12 +0200
+    Ready:          True
+    Restart Count:  0
+    Requests:
+      cpu:        10m
+      memory:     32Mi
+    Environment:  <none>
+    Mounts:
+      /code from code (rw)
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-5ghhp (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       True 
+  ContainersReady             True 
+  PodScheduled                True 
+Volumes:
+  code:
+    Type:      ConfigMap (a volume populated by a ConfigMap)
+    Name:      api-g-code
+    Optional:  false
+  kube-api-access-5ghhp:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+
+
+Name:             load-g-56fbc7dd96-kl6sq
+Namespace:        app-g
+Priority:         0
+Service Account:  default
+Node:             tt-claude-code-agent-k8s-worker/172.22.0.2
+Start Time:       Sun, 11 Oct 2026 10:17:06 +0200
+Labels:           app=load-g
+                  pod-template-hash=56fbc7dd96
+Annotations:      <none>
+Status:           Running
+IP:               10.244.1.88
+IPs:
+  IP:           10.244.1.88
+Controlled By:  ReplicaSet/load-g-56fbc7dd96
+Containers:
+  load:
+    Container ID:  containerd://7da2e85cf433eea4fc6502547a948199cfaee494f7445a0a5458e28302866313
+    Image:         python:3.13-alpine
+    Image ID:      docker.io/library/python@sha256:2d9aefe2fef018a7eb2c13064c89c71929800fd2e5dccdbf52ea5da5bb8d929a
+    Port:          <none>
+    Host Port:     <none>
+    Command:
+      python
+      -u
+      /code/load.py
+    State:          Running
+      Started:      Sun, 11 Oct 2026 10:17:13 +0200
+    Ready:          True
+    Restart Count:  0
+    Requests:
+      cpu:        10m
+      memory:     32Mi
+    Environment:  <none>
+    Mounts:
+      /code from code (rw)
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-l7fg7 (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       True 
+  ContainersReady             True 
+  PodScheduled                True 
+Volumes:
+  code:
+    Type:      ConfigMap (a volume populated by a ConfigMap)
+    Name:      api-g-code
+    Optional:  false
+  kube-api-access-l7fg7:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+
+
+Name:             load-g-56fbc7dd96-qpqcs
+Namespace:        app-g
+Priority:         0
+Service Account:  default
+Node:             tt-claude-code-agent-k8s-worker/172.22.0.2
+Start Time:       Sun, 11 Oct 2026 10:17:06 +0200
+Labels:           app=load-g
+                  pod-template-hash=56fbc7dd96
+Annotations:      <none>
+Status:           Running
+IP:               10.244.1.89
+IPs:
+  IP:           10.244.1.89
+Controlled By:  ReplicaSet/load-g-56fbc7dd96
+Containers:
+  load:
+    Container ID:  containerd://cabb608b5862f90b7e4c6722f876d716d8a59ac69e2e1b42d05e6b32026b8411
+    Image:         python:3.13-alpine
+    Image ID:      docker.io/library/python@sha256:2d9aefe2fef018a7eb2c13064c89c71929800fd2e5dccdbf52ea5da5bb8d929a
+    Port:          <none>
+    Host Port:     <none>
+    Command:
+      python
+      -u
+      /code/load.py
+    State:          Running
+      Started:      Sun, 11 Oct 2026 10:17:11 +0200
+    Ready:          True
+    Restart Count:  0
+    Requests:
+      cpu:        10m
+      memory:     32Mi
+    Environment:  <none>
+    Mounts:
+      /code from code (rw)
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-hq8d5 (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       True 
+  ContainersReady             True 
+  PodScheduled                True 
+Volumes:
+  code:
+    Type:      ConfigMap (a volume populated by a ConfigMap)
+    Name:      api-g-code
+    Optional:  false
+  kube-api-access-hq8d5:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+
+
+Name:             load-g-56fbc7dd96-qpw9h
+Namespace:        app-g
+Priority:         0
+Service Account:  default
+Node:             tt-claude-code-agent-k8s-worker/172.22.0.2
+Start Time:       Sun, 11 Oct 2026 10:17:06 +0200
+Labels:           app=load-g
+                  pod-template-hash=56fbc7dd96
+Annotations:      <none>
+Status:           Running
+IP:               10.244.1.87
+IPs:
+  IP:           10.244.1.87
+Controlled By:  ReplicaSet/load-g-56fbc7dd96
+Containers:
+  load:
+    Container ID:  containerd://def9c9e675d314ff51a072ed3b7c193a0da571473226ec99e2cd742efb4d53e8
+    Image:         python:3.13-alpine
+    Image ID:      docker.io/library/python@sha256:2d9aefe2fef018a7eb2c13064c89c71929800fd2e5dccdbf52ea5da5bb8d929a
+    Port:          <none>
+    Host Port:     <none>
+    Command:
+      python
+      -u
+      /code/load.py
+    State:          Running
+      Started:      Sun, 11 Oct 2026 10:17:10 +0200
+    Ready:          True
+    Restart Count:  0
+    Requests:
+      cpu:        10m
+      memory:     32Mi
+    Environment:  <none>
+    Mounts:
+      /code from code (rw)
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-nczql (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       True 
+  ContainersReady             True 
+  PodScheduled                True 
+Volumes:
+  code:
+    Type:      ConfigMap (a volume populated by a ConfigMap)
+    Name:      api-g-code
+    Optional:  false
+  kube-api-access-nczql:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+### logs pod/api-g-5658dd4d5-5fvgx
+api-g listening on :8080
+### logs --previous pod/api-g-5658dd4d5-5fvgx
+Error from server (BadRequest): previous terminated container "api" in pod "api-g-5658dd4d5-5fvgx" not found
+### logs pod/load-g-56fbc7dd96-8nswj
+GET / status=200 latency_ms=823
+GET / status=200 latency_ms=1174
+GET / status=200 latency_ms=722
+GET / status=200 latency_ms=1276
+GET / status=200 latency_ms=950
+GET / status=200 latency_ms=948
+GET / status=200 latency_ms=925
+GET / status=200 latency_ms=744
+GET / status=200 latency_ms=677
+GET / status=200 latency_ms=1021
+GET / status=200 latency_ms=849
+GET / status=200 latency_ms=949
+GET / status=200 latency_ms=748
+GET / status=200 latency_ms=549
+GET / status=200 latency_ms=976
+GET / status=200 latency_ms=922
+GET / status=200 latency_ms=950
+GET / status=200 latency_ms=1051
+GET / status=200 latency_ms=846
+GET / status=200 latency_ms=976
+GET / status=200 latency_ms=750
+GET / status=200 latency_ms=548
+GET / status=200 latency_ms=647
+GET / status=200 latency_ms=925
+GET / status=200 latency_ms=650
+GET / status=200 latency_ms=748
+GET / status=200 latency_ms=672
+GET / status=200 latency_ms=752
+GET / status=200 latency_ms=823
+GET / status=200 latency_ms=870
+GET / status=200 latency_ms=922
+GET / status=200 latency_ms=977
+GET / status=200 latency_ms=548
+GET / status=200 latency_ms=449
+GET / status=200 latency_ms=1048
+GET / status=200 latency_ms=1023
+GET / status=200 latency_ms=1176
+GET / status=200 latency_ms=647
+GET / status=200 latency_ms=1249
+GET / status=200 latency_ms=850
+GET / status=200 latency_ms=747
+GET / status=200 latency_ms=1223
+GET / status=200 latency_ms=479
+GET / status=200 latency_ms=716
+GET / status=200 latency_ms=777
+GET / status=200 latency_ms=553
+GET / status=200 latency_ms=745
+GET / status=200 latency_ms=551
+GET / status=200 latency_ms=945
+GET / status=200 latency_ms=654
+### logs --previous pod/load-g-56fbc7dd96-8nswj
+Error from server (BadRequest): previous terminated container "load" in pod "load-g-56fbc7dd96-8nswj" not found
+### logs pod/load-g-56fbc7dd96-kl6sq
+GET / status=200 latency_ms=1149
+GET / status=200 latency_ms=749
+GET / status=200 latency_ms=1022
+GET / status=200 latency_ms=577
+GET / status=200 latency_ms=749
+GET / status=200 latency_ms=749
+GET / status=200 latency_ms=726
+GET / status=200 latency_ms=844
+GET / status=200 latency_ms=1177
+GET / status=200 latency_ms=749
+GET / status=200 latency_ms=820
+GET / status=200 latency_ms=877
+GET / status=200 latency_ms=923
+GET / status=200 latency_ms=675
+GET / status=200 latency_ms=849
+GET / status=200 latency_ms=749
+GET / status=200 latency_ms=621
+GET / status=200 latency_ms=750
+GET / status=200 latency_ms=576
+GET / status=200 latency_ms=526
+GET / status=200 latency_ms=945
+GET / status=200 latency_ms=876
+GET / status=200 latency_ms=749
+GET / status=200 latency_ms=923
+GET / status=200 latency_ms=674
+GET / status=200 latency_ms=849
+GET / status=200 latency_ms=448
+GET / status=200 latency_ms=624
+GET / status=200 latency_ms=871
+GET / status=200 latency_ms=751
+GET / status=200 latency_ms=1146
+GET / status=200 latency_ms=1049
+GET / status=200 latency_ms=652
+GET / status=200 latency_ms=623
+GET / status=200 latency_ms=471
+GET / status=200 latency_ms=1048
+GET / status=200 latency_ms=850
+GET / status=200 latency_ms=946
+GET / status=200 latency_ms=1028
+GET / status=200 latency_ms=871
+GET / status=200 latency_ms=1150
+GET / status=200 latency_ms=823
+GET / status=200 latency_ms=1175
+GET / status=200 latency_ms=1054
+GET / status=200 latency_ms=842
+GET / status=200 latency_ms=721
+GET / status=200 latency_ms=1174
+GET / status=200 latency_ms=750
+GET / status=200 latency_ms=820
+GET / status=200 latency_ms=677
+### logs --previous pod/load-g-56fbc7dd96-kl6sq
+Error from server (BadRequest): previous terminated container "load" in pod "load-g-56fbc7dd96-kl6sq" not found
+### logs pod/load-g-56fbc7dd96-qpqcs
+GET / status=200 latency_ms=749
+GET / status=200 latency_ms=548
+GET / status=200 latency_ms=948
+GET / status=200 latency_ms=750
+GET / status=200 latency_ms=921
+GET / status=200 latency_ms=1078
+GET / status=200 latency_ms=619
+GET / status=200 latency_ms=1149
+GET / status=200 latency_ms=651
+GET / status=200 latency_ms=848
+GET / status=200 latency_ms=849
+GET / status=200 latency_ms=776
+GET / status=200 latency_ms=449
+GET / status=200 latency_ms=821
+GET / status=200 latency_ms=477
+GET / status=200 latency_ms=948
+GET / status=200 latency_ms=1121
+GET / status=200 latency_ms=849
+GET / status=200 latency_ms=976
+GET / status=200 latency_ms=549
+GET / status=200 latency_ms=822
+GET / status=200 latency_ms=1150
+GET / status=200 latency_ms=551
+GET / status=200 latency_ms=575
+GET / status=200 latency_ms=1149
+GET / status=200 latency_ms=750
+GET / status=200 latency_ms=649
+GET / status=200 latency_ms=625
+GET / status=200 latency_ms=844
+GET / status=200 latency_ms=477
+GET / status=200 latency_ms=1024
+GET / status=200 latency_ms=972
+GET / status=200 latency_ms=1448
+GET / status=200 latency_ms=1221
+GET / status=200 latency_ms=776
+GET / status=200 latency_ms=1249
+GET / status=200 latency_ms=450
+GET / status=200 latency_ms=749
+GET / status=200 latency_ms=1347
+GET / status=200 latency_ms=1449
+GET / status=200 latency_ms=848
+GET / status=200 latency_ms=1348
+GET / status=200 latency_ms=924
+GET / status=200 latency_ms=675
+GET / status=200 latency_ms=848
+GET / status=200 latency_ms=1048
+GET / status=200 latency_ms=823
+GET / status=200 latency_ms=1351
+GET / status=200 latency_ms=972
+GET / status=200 latency_ms=1149
+### logs --previous pod/load-g-56fbc7dd96-qpqcs
+Error from server (BadRequest): previous terminated container "load" in pod "load-g-56fbc7dd96-qpqcs" not found
+### logs pod/load-g-56fbc7dd96-qpw9h
+GET / status=200 latency_ms=1548
+GET / status=200 latency_ms=1148
+GET / status=200 latency_ms=1149
+GET / status=200 latency_ms=620
+GET / status=200 latency_ms=650
+GET / status=200 latency_ms=877
+GET / status=200 latency_ms=749
+GET / status=200 latency_ms=1024
+GET / status=200 latency_ms=749
+GET / status=200 latency_ms=1145
+GET / status=200 latency_ms=746
+GET / status=200 latency_ms=577
+GET / status=200 latency_ms=821
+GET / status=200 latency_ms=749
+GET / status=200 latency_ms=575
+GET / status=200 latency_ms=550
+GET / status=200 latency_ms=947
+GET / status=200 latency_ms=748
+GET / status=200 latency_ms=850
+GET / status=200 latency_ms=1050
+GET / status=200 latency_ms=622
+GET / status=200 latency_ms=548
+GET / status=200 latency_ms=648
+GET / status=200 latency_ms=678
+GET / status=200 latency_ms=851
+GET / status=200 latency_ms=746
+GET / status=200 latency_ms=749
+GET / status=200 latency_ms=1221
+GET / status=200 latency_ms=653
+GET / status=200 latency_ms=672
+GET / status=200 latency_ms=922
+GET / status=200 latency_ms=1176
+GET / status=200 latency_ms=822
+GET / status=200 latency_ms=1049
+GET / status=200 latency_ms=978
+GET / status=200 latency_ms=1048
+GET / status=200 latency_ms=1149
+GET / status=200 latency_ms=649
+GET / status=200 latency_ms=958
+GET / status=200 latency_ms=841
+GET / status=200 latency_ms=750
+GET / status=200 latency_ms=1121
+GET / status=200 latency_ms=777
+GET / status=200 latency_ms=1249
+GET / status=200 latency_ms=749
+GET / status=200 latency_ms=949
+GET / status=200 latency_ms=1020
+GET / status=200 latency_ms=553
+GET / status=200 latency_ms=972
+GET / status=200 latency_ms=1150
+### logs --previous pod/load-g-56fbc7dd96-qpw9h
+Error from server (BadRequest): previous terminated container "load" in pod "load-g-56fbc7dd96-qpw9h" not found
+### PromQL: sum by (pod) (rate(container_cpu_cfs_throttled_periods_total{namespace="app-g",container!=""}[2m])) / sum by (pod) (rate(container_cpu_cfs_periods_total{namespace="app-g",container!=""}[2m]))
+{"status":"success","data":{"resultType":"vector","result":[{"metric":{"pod":"api-g-5658dd4d5-5fvgx"},"value":[1791706815.478,"0.9521016617790813"]}]}}

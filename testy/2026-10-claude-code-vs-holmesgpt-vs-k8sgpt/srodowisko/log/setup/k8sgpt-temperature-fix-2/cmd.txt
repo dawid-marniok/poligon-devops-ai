@@ -1,0 +1,1 @@
+k8sgpt auth update --backend litellm --config srodowisko/k8sgpt.yaml --temperature 1 

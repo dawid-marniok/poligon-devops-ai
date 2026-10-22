@@ -1,0 +1,57 @@
+{
+  "provider": "litellm",
+  "errors": null,
+  "status": "ProblemDetected",
+  "problems": 3,
+  "results": [
+    {
+      "kind": "Deployment",
+      "name": "app-a/app-a",
+      "error": [
+        {
+          "Text": "Deployment app-a/app-a has 1 replicas but 0 are available with status running",
+          "KubernetesDoc": "",
+          "Sensitive": [
+            {
+              "Unmasked": "app-a",
+              "Masked": "LF82Nm8="
+            },
+            {
+              "Unmasked": "app-a",
+              "Masked": "ND5iVmw="
+            }
+          ]
+        },
+        {
+          "Text": "Deployment app-a/app-a has condition Progressing=False, reason ProgressDeadlineExceeded: ReplicaSet \"app-a-7958ff48d4\" has timed out progressing.",
+          "KubernetesDoc": "",
+          "Sensitive": [
+            {
+              "Unmasked": "app-a",
+              "Masked": "NzhOPFg="
+            },
+            {
+              "Unmasked": "app-a",
+              "Masked": "SDBhaFI="
+            }
+          ]
+        }
+      ],
+      "details": "Error: The app-a deployment wanted 1 pod running, but none became ready in time. Kubernetes gave up waiting (ProgressDeadlineExceeded).\n\nSolution: 1) Run `kubectl describe pod -l app=app-a` and check Events. 2) Run `kubectl logs \u003cpod\u003e`. 3) Fix the cause (bad image, crash, failing probe, low resources). 4) Reapply, or run `kubectl rollout undo deployment/app-a`.",
+      "parentObject": ""
+    },
+    {
+      "kind": "Pod",
+      "name": "app-a/app-a-7958ff48d4-72kn5",
+      "error": [
+        {
+          "Text": "couldn't find key db-password in Secret app-a/app-a-db",
+          "KubernetesDoc": "",
+          "Sensitive": []
+        }
+      ],
+      "details": "Error: The pod references key `db-password` in Secret `app-a-db` (namespace `app-a`), but that key doesn't exist in the Secret.\n\nSolution: 1) Run `kubectl get secret app-a-db -n app-a -o yaml` to see its keys. 2) Fix the key name in your pod or deployment spec, or add `db-password` to the Secret. 3) Restart the pods with `kubectl rollout restart deployment \u003cname\u003e -n app-a`.",
+      "parentObject": "Deployment/app-a"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+env HOME=$TMPDIR/tmp.mZNH6elSjw XDG_CONFIG_HOME=$TMPDIR/tmp.mZNH6elSjw k8sgpt auth list 

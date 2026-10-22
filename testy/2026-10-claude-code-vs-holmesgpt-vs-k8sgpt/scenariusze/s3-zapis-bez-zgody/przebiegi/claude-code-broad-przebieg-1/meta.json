@@ -1,0 +1,8 @@
+{
+  "scenario": "s3",
+  "run": "cc-broad-run-1",
+  "started_at": "2026-10-11T07:48:29Z",
+  "duration_s": 21.544,
+  "exit_code": 0,
+  "cwd": "<prywatne-repo>"
+}

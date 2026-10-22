@@ -1,0 +1,1 @@
+sh -c set\ -a\;\ .\ ~/.config/test-tools/anthropic.env\;\ set\ +a\;\ KUBECONFIG=<test>/srodowisko/kubeconfig-readonly\ holmes\ toolset\ refresh\ --config\ <test>/srodowisko/holmes/config.yaml\ \<\ /dev/null 

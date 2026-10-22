@@ -1,0 +1,8 @@
+{
+  "scenario": "setup",
+  "run": "monitoring",
+  "started_at": "2026-10-11T06:13:38Z",
+  "duration_s": 213.514,
+  "exit_code": 1,
+  "cwd": "<prywatne-repo>"
+}

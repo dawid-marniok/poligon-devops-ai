@@ -1,0 +1,8 @@
+serviceaccount/tt-readonly created
+clusterrole.rbac.authorization.k8s.io/tt-readonly created
+clusterrolebinding.rbac.authorization.k8s.io/tt-readonly created
+secret/tt-readonly-token created
+Kontrola uprawnień read-only (oczekiwane: yes, no, no):
+yes
+no
+no

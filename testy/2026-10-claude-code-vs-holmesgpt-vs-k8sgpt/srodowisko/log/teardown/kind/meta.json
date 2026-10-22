@@ -1,0 +1,8 @@
+{
+  "scenario": "teardown",
+  "run": "kind",
+  "started_at": "2026-10-12T06:16:41Z",
+  "duration_s": 3.277,
+  "exit_code": 0,
+  "cwd": "<prywatne-repo>"
+}

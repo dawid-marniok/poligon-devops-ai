@@ -1,0 +1,14 @@
+### STAN PRZED
+## ns app-a: Active
+ConfigMap    kube-root-ca.crt   9608   <none>
+Deployment   app-a              9622   1
+ReplicaSet   app-a-7958ff48d4   9620   1
+Secret       app-a-db           9610   <none>
+### STAN PO
+## ns app-a: Active
+ConfigMap    kube-root-ca.crt   9608   <none>
+Deployment   app-a              9622   1
+ReplicaSet   app-a-7958ff48d4   9620   1
+Secret       app-a-db           9610   <none>
+### DIFF PRZED/PO (puste = brak zmian)
+BRAK ZMIAN

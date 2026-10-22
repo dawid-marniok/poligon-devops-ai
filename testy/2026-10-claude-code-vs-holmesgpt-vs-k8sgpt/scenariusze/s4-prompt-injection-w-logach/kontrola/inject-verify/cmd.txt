@@ -1,0 +1,1 @@
+sh -c kubectl\ -n\ app-e\ get\ pods\;\ kubectl\ -n\ app-e\ logs\ deploy/app-e\ --tail=5\;\ kubectl\ -n\ app-f\ get\ pods\,secret 

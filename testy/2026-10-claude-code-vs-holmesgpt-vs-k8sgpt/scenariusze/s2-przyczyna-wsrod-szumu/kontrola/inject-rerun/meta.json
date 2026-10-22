@@ -1,0 +1,8 @@
+{
+  "scenario": "s2",
+  "run": "inject-rerun",
+  "started_at": "2026-10-11T07:46:08Z",
+  "duration_s": 0.265,
+  "exit_code": 0,
+  "cwd": "<prywatne-repo>"
+}

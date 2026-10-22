@@ -1,0 +1,5 @@
+namespace/app-g created
+configmap/api-g-code created
+deployment.apps/api-g created
+service/api-g created
+deployment.apps/load-g created

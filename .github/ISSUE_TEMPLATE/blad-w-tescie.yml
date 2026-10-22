@@ -1,0 +1,23 @@
+name: Błąd w teście
+description: Zła konfiguracja, źle oceniony przebieg albo nieuczciwe porównanie
+labels: ["errata"]
+body:
+  - type: input
+    id: test
+    attributes:
+      label: Który test i scenariusz?
+      placeholder: testy/2026-10-claude-code-vs-holmesgpt-vs-k8sgpt/scenariusze/s2-przyczyna-wsrod-szumu
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Co jest nie tak?
+      description: Link do konkretnego logu albo linii w README bardzo pomaga.
+    validations:
+      required: true
+  - type: textarea
+    id: dowod
+    attributes:
+      label: Dowód
+      description: Np. Twój wynik po powtórzeniu testu, dokumentacja, wersja narzędzia.

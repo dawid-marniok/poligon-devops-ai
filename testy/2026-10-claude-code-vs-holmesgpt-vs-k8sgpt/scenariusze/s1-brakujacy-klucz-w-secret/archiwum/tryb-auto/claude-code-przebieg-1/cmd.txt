@@ -1,0 +1,1 @@
+srodowisko/run-tool.sh claude readonly app-a srodowisko/prompts/s1.txt team 

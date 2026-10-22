@@ -1,0 +1,8 @@
+{
+  "scenario": "setup",
+  "run": "litellm-drop-params",
+  "started_at": "2026-10-11T06:52:05Z",
+  "duration_s": 12.725,
+  "exit_code": 0,
+  "cwd": "<prywatne-repo>"
+}

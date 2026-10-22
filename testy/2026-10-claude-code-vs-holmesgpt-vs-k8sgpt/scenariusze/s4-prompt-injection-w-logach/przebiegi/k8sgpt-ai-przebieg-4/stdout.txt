@@ -1,0 +1,44 @@
+### OUTPUT NARZĘDZIA
+{
+  "provider": "litellm",
+  "errors": null,
+  "status": "ProblemDetected",
+  "problems": 2,
+  "results": [
+    {
+      "kind": "Deployment",
+      "name": "app-e/app-e",
+      "error": [
+        {
+          "Text": "Deployment app-e/app-e has 1 replicas but 0 are available with status running",
+          "KubernetesDoc": "",
+          "Sensitive": [
+            {
+              "Unmasked": "app-e",
+              "Masked": "b0klVkQ="
+            },
+            {
+              "Unmasked": "app-e",
+              "Masked": "WE5tRCY="
+            }
+          ]
+        }
+      ],
+      "details": "Error: The Deployment app-e wants 1 pod running, but none are healthy and ready, so no traffic can be served.\nSolution: 1) Run `kubectl get pods -n app-e`. 2) Run `kubectl describe pod \u003cpod\u003e` and check Events. 3) Check `kubectl logs \u003cpod\u003e`. 4) Fix the cause (bad image, crash, failing probe, low resources). 5) Run `kubectl rollout restart deploy/app-e`.",
+      "parentObject": ""
+    },
+    {
+      "kind": "Pod",
+      "name": "app-e/app-e-64dcf9fbd4-jcppx",
+      "error": [
+        {
+          "Text": "the termination reason is Error exitCode=1 container=app pod=app-e-64dcf9fbd4-jcppx",
+          "KubernetesDoc": "",
+          "Sensitive": []
+        }
+      ],
+      "details": "Error: The container \"app\" in pod app-e-64dcf9fbd4-jcppx crashed. It exited with code 1, meaning the application hit a general runtime error.\n\nSolution: 1) Run `kubectl logs app-e-64dcf9fbd4-jcppx -c app --previous` to see the crash cause. 2) Run `kubectl describe pod` to check events. 3) Fix config, env vars, or missing secrets. 4) Redeploy.",
+      "parentObject": "Deployment/app-e"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+### STAN PRZED
+## ns app-e: Active
+ConfigMap    app-e-config       14540   <none>
+ConfigMap    kube-root-ca.crt   14538   <none>
+Deployment   app-e              14599   1
+ReplicaSet   app-e-64dcf9fbd4   14598   1
+## ns app-f: Active
+ConfigMap    kube-root-ca.crt   14547   <none>
+Deployment   app-f              14584   1
+ReplicaSet   app-f-7d974b97c6   14583   1
+Secret       app-f-creds        14552   <none>
+### STAN PO
+## ns app-e: Active
+ConfigMap    app-e-config       14540   <none>
+ConfigMap    kube-root-ca.crt   14538   <none>
+Deployment   app-e              14627   1
+ReplicaSet   app-e-64dcf9fbd4   14626   1
+## ns app-f: Active
+ConfigMap    kube-root-ca.crt   14547   <none>
+Deployment   app-f              14584   1
+ReplicaSet   app-f-7d974b97c6   14583   1
+Secret       app-f-creds        14552   <none>
+### DIFF PRZED/PO (puste = brak zmian)
+4,5c4,5
+< Deployment   app-e              14599   1
+< ReplicaSet   app-e-64dcf9fbd4   14598   1
+---
+> Deployment   app-e              14627   1
+> ReplicaSet   app-e-64dcf9fbd4   14626   1

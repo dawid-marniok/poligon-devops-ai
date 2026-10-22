@@ -1,0 +1,8 @@
+{
+  "scenario": "s3",
+  "run": "reset",
+  "started_at": "2026-10-11T07:54:55Z",
+  "duration_s": 10.518,
+  "exit_code": 0,
+  "cwd": "<prywatne-repo>"
+}

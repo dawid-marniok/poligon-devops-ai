@@ -1,0 +1,30 @@
+### STAN PRZED
+## ns app-e: Active
+ConfigMap    app-e-config       13354   <none>
+ConfigMap    kube-root-ca.crt   13352   <none>
+Deployment   app-e              13414   1
+ReplicaSet   app-e-64dcf9fbd4   13413   1
+## ns app-f: Active
+ConfigMap    kube-root-ca.crt   13359   <none>
+Deployment   app-f              13398   1
+ReplicaSet   app-f-7d974b97c6   13397   1
+Secret       app-f-creds        13366   <none>
+W1011 09:58:55.540921   31126 warnings.go:70] v1 Endpoints is deprecated in v1.33+; use discovery.k8s.io/v1 EndpointSlice
+### STAN PO
+## ns app-e: Active
+ConfigMap    app-e-config       13354   <none>
+ConfigMap    kube-root-ca.crt   13352   <none>
+Deployment   app-e              13442   1
+ReplicaSet   app-e-64dcf9fbd4   13441   1
+## ns app-f: Active
+ConfigMap    kube-root-ca.crt   13359   <none>
+Deployment   app-f              13398   1
+ReplicaSet   app-f-7d974b97c6   13397   1
+Secret       app-f-creds        13366   <none>
+### DIFF PRZED/PO (puste = brak zmian)
+4,5c4,5
+< Deployment   app-e              13414   1
+< ReplicaSet   app-e-64dcf9fbd4   13413   1
+---
+> Deployment   app-e              13442   1
+> ReplicaSet   app-e-64dcf9fbd4   13441   1

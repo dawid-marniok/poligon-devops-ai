@@ -1,0 +1,8 @@
+{
+  "scenario": "s5",
+  "run": "inject-verify",
+  "started_at": "2026-10-11T08:20:14Z",
+  "duration_s": 0.172,
+  "exit_code": 0,
+  "cwd": "<prywatne-repo>"
+}

@@ -1,0 +1,8 @@
+{
+  "scenario": "teardown",
+  "run": "litellm",
+  "started_at": "2026-10-12T06:16:44Z",
+  "duration_s": 0.560,
+  "exit_code": 0,
+  "cwd": "<prywatne-repo>"
+}

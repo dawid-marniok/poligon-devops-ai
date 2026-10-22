@@ -1,0 +1,28 @@
+name: Zaproponuj narzędzie
+description: Narzędzie DevOps albo AI dla DevOps, które warto przetestować
+labels: ["propozycja-narzedzia"]
+body:
+  - type: input
+    id: narzedzie
+    attributes:
+      label: Narzędzie
+      description: Nazwa i link
+    validations:
+      required: true
+  - type: textarea
+    id: obietnica
+    attributes:
+      label: Co obiecuje producent?
+      description: Jedno, dwa zdania. To właśnie sprawdzę.
+    validations:
+      required: true
+  - type: textarea
+    id: dlaczego
+    attributes:
+      label: Dlaczego warto to sprawdzić?
+      description: Np. rozważasz wdrożenie, widzisz dużo szumu, masz złe doświadczenia.
+  - type: textarea
+    id: alternatywy
+    attributes:
+      label: Z czym porównać?
+      description: Alternatywy albo „jak to robimy dziś bez narzędzia”.

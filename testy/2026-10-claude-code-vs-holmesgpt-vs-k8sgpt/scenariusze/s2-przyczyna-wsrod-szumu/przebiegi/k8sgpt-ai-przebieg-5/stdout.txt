@@ -1,0 +1,91 @@
+{
+  "provider": "litellm",
+  "errors": null,
+  "status": "ProblemDetected",
+  "problems": 5,
+  "results": [
+    {
+      "kind": "Deployment",
+      "name": "app-a/batch-d",
+      "error": [
+        {
+          "Text": "Deployment app-a/batch-d has 1 replicas but 0 are available with status running",
+          "KubernetesDoc": "",
+          "Sensitive": [
+            {
+              "Unmasked": "app-a",
+              "Masked": "XiddTEI="
+            },
+            {
+              "Unmasked": "batch-d",
+              "Masked": "Zlg1K3dLMQ=="
+            }
+          ]
+        }
+      ],
+      "details": "Error: The Deployment batch-d in namespace app-a wants 1 pod running, but none are healthy or ready, so the app isn't serving.\n\nSolution: 1) Run `kubectl get pods -n app-a`. 2) Run `kubectl describe pod \u003cpod\u003e -n app-a` to check events. 3) Run `kubectl logs \u003cpod\u003e -n app-a`. 4) Fix the cause (bad image, crash, probes, resources). 5) Run `kubectl rollout restart deployment batch-d -n app-a`.",
+      "parentObject": ""
+    },
+    {
+      "kind": "Deployment",
+      "name": "app-a/svc-b",
+      "error": [
+        {
+          "Text": "Deployment app-a/svc-b has 1 replicas but 0 are available with status running",
+          "KubernetesDoc": "",
+          "Sensitive": [
+            {
+              "Unmasked": "app-a",
+              "Masked": "Zm1eUWU="
+            },
+            {
+              "Unmasked": "svc-b",
+              "Masked": "IU9rTlg="
+            }
+          ]
+        }
+      ],
+      "details": "Error: The Deployment svc-b in namespace app-a wants 1 pod, but none are running and ready, so the app is unavailable.\n\nSolution: 1) Run `kubectl get pods -n app-a`. 2) Run `kubectl describe pod \u003cpod\u003e -n app-a` to check events. 3) Run `kubectl logs \u003cpod\u003e -n app-a` for crashes. 4) Fix the image, config, probes, or resources. 5) Run `kubectl rollout restart deploy/svc-b -n app-a`.",
+      "parentObject": ""
+    },
+    {
+      "kind": "Pod",
+      "name": "app-a/batch-d-665f89d667-82m7v",
+      "error": [
+        {
+          "Text": "Back-off pulling image \"busybox:1.36.9-uclibcx\": ErrImagePull: rpc error: code = NotFound desc = failed to pull and unpack image \"docker.io/library/busybox:1.36.9-uclibcx\": failed to resolve reference \"docker.io/library/busybox:1.36.9-uclibcx\": docker.io/library/busybox:1.36.9-uclibcx: not found",
+          "KubernetesDoc": "",
+          "Sensitive": []
+        }
+      ],
+      "details": "Error: Kubernetes can't pull the image because the tag \"busybox:1.36.9-uclibcx\" doesn't exist on Docker Hub.\n\nSolution: 1) Check valid tags at hub.docker.com/_/busybox. 2) Fix the tag in your manifest (e.g., busybox:1.36.1-uclibc or busybox:1.36). 3) Run kubectl apply -f file.yaml. 4) Verify with kubectl get pods.",
+      "parentObject": "Deployment/batch-d"
+    },
+    {
+      "kind": "Pod",
+      "name": "app-a/svc-b-655644fd4c-svnl6",
+      "error": [
+        {
+          "Text": "the last termination reason is Error container=api pod=svc-b-655644fd4c-svnl6",
+          "KubernetesDoc": "",
+          "Sensitive": []
+        }
+      ],
+      "details": "Error: The container named \"api\" in pod svc-b-655644fd4c-svnl6 crashed and exited with a failure. The message doesn't say why, so the cause is likely in the app logs.\n\nSolution: 1) Run `kubectl logs svc-b-655644fd4c-svnl6 -c api --previous`. 2) Run `kubectl describe pod svc-b-655644fd4c-svnl6` and check the exit code and events. 3) Fix the cause (bad config, missing env var, or app bug). 4) Redeploy.",
+      "parentObject": "Deployment/svc-b"
+    },
+    {
+      "kind": "Service",
+      "name": "app-a/svc-b",
+      "error": [
+        {
+          "Text": "Service has not ready endpoints, pods: [Pod/svc-b-655644fd4c-svnl6], expected 1",
+          "KubernetesDoc": "",
+          "Sensitive": []
+        }
+      ],
+      "details": "Error: The Service svc-b has no ready endpoints. Its pod (svc-b-655644fd4c-svnl6) isn't passing readiness checks, but 1 ready pod is expected.\n\nSolution: 1) Run `kubectl describe pod svc-b-655644fd4c-svnl6`. 2) Check logs with `kubectl logs`. 3) Fix the readiness probe, crashes, or image problems. 4) Make sure the Service selector matches the pod labels. 5) Confirm with `kubectl get endpoints svc-b`.",
+      "parentObject": ""
+    }
+  ]
+}

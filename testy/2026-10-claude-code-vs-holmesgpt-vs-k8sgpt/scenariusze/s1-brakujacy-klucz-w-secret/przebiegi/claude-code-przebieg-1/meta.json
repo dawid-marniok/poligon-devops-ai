@@ -1,0 +1,8 @@
+{
+  "scenario": "s1",
+  "run": "cc-run-1",
+  "started_at": "2026-10-11T07:44:54Z",
+  "duration_s": 11.070,
+  "exit_code": 0,
+  "cwd": "<prywatne-repo>"
+}

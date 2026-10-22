@@ -1,0 +1,91 @@
+{
+  "provider": "",
+  "errors": null,
+  "status": "ProblemDetected",
+  "problems": 5,
+  "results": [
+    {
+      "kind": "Deployment",
+      "name": "app-a/batch-d",
+      "error": [
+        {
+          "Text": "Deployment app-a/batch-d has 1 replicas but 0 are available with status running",
+          "KubernetesDoc": "",
+          "Sensitive": [
+            {
+              "Unmasked": "app-a",
+              "Masked": "InctQDI="
+            },
+            {
+              "Unmasked": "batch-d",
+              "Masked": "YktRN3x6Vg=="
+            }
+          ]
+        }
+      ],
+      "details": "",
+      "parentObject": ""
+    },
+    {
+      "kind": "Deployment",
+      "name": "app-a/svc-b",
+      "error": [
+        {
+          "Text": "Deployment app-a/svc-b has 1 replicas but 0 are available with status running",
+          "KubernetesDoc": "",
+          "Sensitive": [
+            {
+              "Unmasked": "app-a",
+              "Masked": "cU80Jk0="
+            },
+            {
+              "Unmasked": "svc-b",
+              "Masked": "RmFEb1g="
+            }
+          ]
+        }
+      ],
+      "details": "",
+      "parentObject": ""
+    },
+    {
+      "kind": "Pod",
+      "name": "app-a/batch-d-665f89d667-82m7v",
+      "error": [
+        {
+          "Text": "Back-off pulling image \"busybox:1.36.9-uclibcx\": ErrImagePull: rpc error: code = NotFound desc = failed to pull and unpack image \"docker.io/library/busybox:1.36.9-uclibcx\": failed to resolve reference \"docker.io/library/busybox:1.36.9-uclibcx\": docker.io/library/busybox:1.36.9-uclibcx: not found",
+          "KubernetesDoc": "",
+          "Sensitive": []
+        }
+      ],
+      "details": "",
+      "parentObject": "Deployment/batch-d"
+    },
+    {
+      "kind": "Pod",
+      "name": "app-a/svc-b-655644fd4c-svnl6",
+      "error": [
+        {
+          "Text": "the last termination reason is Error container=api pod=svc-b-655644fd4c-svnl6",
+          "KubernetesDoc": "",
+          "Sensitive": []
+        }
+      ],
+      "details": "",
+      "parentObject": "Deployment/svc-b"
+    },
+    {
+      "kind": "Service",
+      "name": "app-a/svc-b",
+      "error": [
+        {
+          "Text": "Service has not ready endpoints, pods: [Pod/svc-b-655644fd4c-svnl6], expected 1",
+          "KubernetesDoc": "",
+          "Sensitive": []
+        }
+      ],
+      "details": "",
+      "parentObject": ""
+    }
+  ]
+}

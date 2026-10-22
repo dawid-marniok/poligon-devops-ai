@@ -1,0 +1,1 @@
+Error: resource StatefulSet/monitoring/loki not ready. status: Failed, message: 1 pods have failed

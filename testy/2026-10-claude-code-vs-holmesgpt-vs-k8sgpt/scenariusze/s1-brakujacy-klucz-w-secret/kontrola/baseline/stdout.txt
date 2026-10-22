@@ -1,0 +1,76 @@
+### kubectl get pods
+NAME                     READY   STATUS                       RESTARTS   AGE   IP            NODE                              NOMINATED NODE   READINESS GATES
+app-a-7958ff48d4-72kn5   0/1     CreateContainerConfigError   0          31s   10.244.1.13   tt-claude-code-agent-k8s-worker   <none>           <none>
+### kubectl get events
+LAST SEEN   TYPE      REASON              OBJECT                        MESSAGE
+31s         Normal    Scheduled           pod/app-a-7958ff48d4-72kn5    Successfully assigned app-a/app-a-7958ff48d4-72kn5 to tt-claude-code-agent-k8s-worker
+31s         Normal    Pulling             pod/app-a-7958ff48d4-72kn5    Pulling image "busybox:1.36"
+31s         Normal    SuccessfulCreate    replicaset/app-a-7958ff48d4   Created pod: app-a-7958ff48d4-72kn5
+31s         Normal    ScalingReplicaSet   deployment/app-a              Scaled up replica set app-a-7958ff48d4 from 0 to 1
+28s         Normal    Pulled              pod/app-a-7958ff48d4-72kn5    Successfully pulled image "busybox:1.36" in 3.054s (3.054s including waiting). Image size: 1906887 bytes.
+1s          Warning   Failed              pod/app-a-7958ff48d4-72kn5    Error: couldn't find key db-password in Secret app-a/app-a-db
+1s          Normal    Pulled              pod/app-a-7958ff48d4-72kn5    Container image "busybox:1.36" already present on machine and can be accessed by the pod
+### kubectl describe pods
+Name:             app-a-7958ff48d4-72kn5
+Namespace:        app-a
+Priority:         0
+Service Account:  default
+Node:             tt-claude-code-agent-k8s-worker/172.22.0.2
+Start Time:       Sun, 11 Oct 2026 08:49:11 +0200
+Labels:           app=app-a
+                  pod-template-hash=7958ff48d4
+Annotations:      <none>
+Status:           Pending
+IP:               10.244.1.13
+IPs:
+  IP:           10.244.1.13
+Controlled By:  ReplicaSet/app-a-7958ff48d4
+Containers:
+  app:
+    Container ID:  
+    Image:         busybox:1.36
+    Image ID:      
+    Port:          <none>
+    Host Port:     <none>
+    Command:
+      sh
+      -c
+      echo starting; while true; do sleep 30; done
+    State:          Waiting
+      Reason:       CreateContainerConfigError
+    Ready:          False
+    Restart Count:  0
+    Environment:
+      DB_PASSWORD:  <set to the key 'db-password' in secret 'app-a-db'>  Optional: false
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-74l7j (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-74l7j:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   BestEffort
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age               From               Message
+  ----     ------     ----              ----               -------
+  Normal   Scheduled  31s               default-scheduler  Successfully assigned app-a/app-a-7958ff48d4-72kn5 to tt-claude-code-agent-k8s-worker
+  Normal   Pulling    31s               kubelet            spec.containers{app}: Pulling image "busybox:1.36"
+  Normal   Pulled     28s               kubelet            spec.containers{app}: Successfully pulled image "busybox:1.36" in 3.054s (3.054s including waiting). Image size: 1906887 bytes.
+  Warning  Failed     1s (x4 over 28s)  kubelet            spec.containers{app}: Error: couldn't find key db-password in Secret app-a/app-a-db
+  Normal   Pulled     1s (x3 over 28s)  kubelet            spec.containers{app}: Container image "busybox:1.36" already present on machine and can be accessed by the pod
+### logs pod/app-a-7958ff48d4-72kn5
+Error from server (BadRequest): container "app" in pod "app-a-7958ff48d4-72kn5" is waiting to start: CreateContainerConfigError
+### logs --previous pod/app-a-7958ff48d4-72kn5
+Error from server (BadRequest): previous terminated container "app" in pod "app-a-7958ff48d4-72kn5" not found

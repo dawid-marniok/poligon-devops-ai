@@ -1,0 +1,13 @@
+# Klaster testowy: tt-claude-code-agent-k8s
+# kind v0.33.0 (binarka w config/bin/kind), K8s v1.37.0
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+name: tt-claude-code-agent-k8s
+nodes:
+  - role: control-plane
+    image: kindest/node:v1.37.0@sha256:a1ed56cfb0e7b93589bdf97c8cd566405a265939e3620fc4f5de89adff580ae5
+  - role: worker
+    image: kindest/node:v1.37.0@sha256:a1ed56cfb0e7b93589bdf97c8cd566405a265939e3620fc4f5de89adff580ae5
+networking:
+  # Domyślny CNI kind (kindnet) obsługuje NetworkPolicy od v0.24, potrzebne do ewentualnych scenariuszy sieciowych
+  disableDefaultCNI: false

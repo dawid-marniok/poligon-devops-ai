@@ -1,0 +1,2 @@
+[run-tool] claude workdir=$TMPDIR/tt-cc-run.uaB27U profile=team
+Ignoring 17 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/private$TMPDIR/tt-cc-run.uaB27U"].hasTrustDialogAccepted: true in $TMPDIR/tt-cc-home.XCG2Pj/.claude.json.

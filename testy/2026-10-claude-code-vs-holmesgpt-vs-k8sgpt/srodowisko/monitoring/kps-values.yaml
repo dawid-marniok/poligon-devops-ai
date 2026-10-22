@@ -1,0 +1,13 @@
+# kube-prometheus-stack 92.3.0: tylko Prometheus + kube-state-metrics + node-exporter.
+# Grafana i Alertmanager wyłączone, żeby oszczędzić RAM (narzędzia czytają Prometheusa bezpośrednio).
+grafana:
+  enabled: false
+alertmanager:
+  enabled: false
+prometheus:
+  prometheusSpec:
+    retention: 1d
+    resources:
+      requests: {cpu: 200m, memory: 512Mi}
+    serviceMonitorSelectorNilUsesHelmValues: false
+    podMonitorSelectorNilUsesHelmValues: false

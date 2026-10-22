@@ -1,0 +1,8 @@
+{
+  "scenario": "setup",
+  "run": "litellm",
+  "started_at": "2026-10-11T06:38:10Z",
+  "duration_s": 40.882,
+  "exit_code": 0,
+  "cwd": "<prywatne-repo>"
+}

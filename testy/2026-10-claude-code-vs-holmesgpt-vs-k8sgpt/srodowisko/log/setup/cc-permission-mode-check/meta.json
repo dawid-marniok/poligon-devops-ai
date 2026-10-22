@@ -1,0 +1,8 @@
+{
+  "scenario": "setup",
+  "run": "cc-permission-mode-check",
+  "started_at": "2026-10-11T07:44:03Z",
+  "duration_s": 4.084,
+  "exit_code": 0,
+  "cwd": "<prywatne-repo>"
+}

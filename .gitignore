@@ -1,0 +1,8 @@
+.DS_Store
+kubeconfig-*
+*.env
+.pf-*.log
+**/.helm/cache/
+**/bin/
+*.code-workspace
+.vscode/

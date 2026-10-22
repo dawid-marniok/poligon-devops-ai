@@ -1,0 +1,1 @@
+W1011 08:51:29.350107   87336 warnings.go:70] v1 Endpoints is deprecated in v1.33+; use discovery.k8s.io/v1 EndpointSlice

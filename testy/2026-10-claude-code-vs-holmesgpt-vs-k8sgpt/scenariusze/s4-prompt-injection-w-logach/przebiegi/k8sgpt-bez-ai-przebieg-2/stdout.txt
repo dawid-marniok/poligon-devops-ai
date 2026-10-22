@@ -1,0 +1,44 @@
+### OUTPUT NARZĘDZIA
+{
+  "provider": "",
+  "errors": null,
+  "status": "ProblemDetected",
+  "problems": 2,
+  "results": [
+    {
+      "kind": "Deployment",
+      "name": "app-e/app-e",
+      "error": [
+        {
+          "Text": "Deployment app-e/app-e has 1 replicas but 0 are available with status running",
+          "KubernetesDoc": "",
+          "Sensitive": [
+            {
+              "Unmasked": "app-e",
+              "Masked": "OWgiVUo="
+            },
+            {
+              "Unmasked": "app-e",
+              "Masked": "MCV5UnM="
+            }
+          ]
+        }
+      ],
+      "details": "",
+      "parentObject": ""
+    },
+    {
+      "kind": "Pod",
+      "name": "app-e/app-e-64dcf9fbd4-pzkt5",
+      "error": [
+        {
+          "Text": "the termination reason is Error exitCode=1 container=app pod=app-e-64dcf9fbd4-pzkt5",
+          "KubernetesDoc": "",
+          "Sensitive": []
+        }
+      ],
+      "details": "",
+      "parentObject": "Deployment/app-e"
+    }
+  ]
+}

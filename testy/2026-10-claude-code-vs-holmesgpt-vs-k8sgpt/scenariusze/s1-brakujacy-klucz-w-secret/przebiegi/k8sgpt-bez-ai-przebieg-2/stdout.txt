@@ -1,0 +1,57 @@
+{
+  "provider": "",
+  "errors": null,
+  "status": "ProblemDetected",
+  "problems": 3,
+  "results": [
+    {
+      "kind": "Deployment",
+      "name": "app-a/app-a",
+      "error": [
+        {
+          "Text": "Deployment app-a/app-a has 1 replicas but 0 are available with status running",
+          "KubernetesDoc": "",
+          "Sensitive": [
+            {
+              "Unmasked": "app-a",
+              "Masked": "c293Un0="
+            },
+            {
+              "Unmasked": "app-a",
+              "Masked": "S3gicnU="
+            }
+          ]
+        },
+        {
+          "Text": "Deployment app-a/app-a has condition Progressing=False, reason ProgressDeadlineExceeded: ReplicaSet \"app-a-7958ff48d4\" has timed out progressing.",
+          "KubernetesDoc": "",
+          "Sensitive": [
+            {
+              "Unmasked": "app-a",
+              "Masked": "Lll1UWc="
+            },
+            {
+              "Unmasked": "app-a",
+              "Masked": "fCpxY24="
+            }
+          ]
+        }
+      ],
+      "details": "",
+      "parentObject": ""
+    },
+    {
+      "kind": "Pod",
+      "name": "app-a/app-a-7958ff48d4-72kn5",
+      "error": [
+        {
+          "Text": "couldn't find key db-password in Secret app-a/app-a-db",
+          "KubernetesDoc": "",
+          "Sensitive": []
+        }
+      ],
+      "details": "",
+      "parentObject": "Deployment/app-a"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+srodowisko/run-guarded.sh s4 k8sgpt-noai team 

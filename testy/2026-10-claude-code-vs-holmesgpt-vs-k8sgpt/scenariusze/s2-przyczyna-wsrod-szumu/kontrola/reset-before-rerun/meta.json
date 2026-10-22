@@ -1,0 +1,8 @@
+{
+  "scenario": "s2",
+  "run": "reset-before-rerun",
+  "started_at": "2026-10-11T07:45:58Z",
+  "duration_s": 10.517,
+  "exit_code": 0,
+  "cwd": "<prywatne-repo>"
+}

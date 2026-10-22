@@ -1,0 +1,61 @@
+Loaded models: ['anthropic/claude-sonnet-5-5']                                  
+Using selected model: anthropic/claude-sonnet-5-5                               
+Model: anthropic/claude-sonnet-5-5, 1M context, 120K max response (default,     
+change with --model, for all options see https://holmesgpt.dev/ai-providers)    
+Using 30 datasources (toolsets). To refresh: use flag `--refresh-toolsets`      
+LLM iteration cost: $0.058348 | Tokens: 22316 prompt + 256 completion = 22572   
+total                                                                           
+AI: Najpierw sprawdzę, jak dostać się do Prometheusa w klastrze.                
+Lazily initializing toolset openshift/core...                                   
+✅ Toolset openshift/core                                                       
+Running tool #1 oc_find_resource: oc get -A --show-labels -o wide svc | grep    
+prometheus                                                                      
+  Finished #1 in 0.11s, output length: 5,443 characters (11 lines) - /show 1 to 
+view contents                                                                   
+The AI requested 1 tool call(s).                                                
+                                                                                
+LLM iteration cost: $0.010730 | Tokens: 24880 prompt + 208 completion = 25088   
+total                                                                           
+AI: Wykonam zapytanie przez proxy API serwera.                                  
+Lazily initializing toolset bash...                                             
+✅ Toolset bash                                                                 
+Running tool #2 bash: kubectl get --raw                                         
+'/api/v1/namespaces/monitoring/services/kps-kube-prometheus-stack-prometheus:909
+0/proxy/api/v1/query?query=up%7Bjob%3D%22apiserver%22%7D'                       
+Executing bash command: kubectl get --raw                                       
+'/api/v1/namespaces/monitoring/services/kps-kube-prometheus-stack-prometheus:909
+0/proxy/api/v1/query?query=up%7Bjob%3D%22apiserver%22%7D'                       
+  Finished #2 in 0.33s, output length: 387 characters (2 lines) - /show 2 to    
+view contents                                                                   
+The AI requested 1 tool call(s).                                                
+                                                                                
+LLM iteration cost: $0.007849 | Tokens: 25475 prompt + 387 completion = 25862   
+total                                                                           
+AI: Zapytanie up{job="apiserver"} zwróciło jedną serię z wartością 1. Oznacza to, że
+target działa. Wykonałem je jako zapytanie instant przez proxy API serwera do   
+usługi kps-kube-prometheus-stack-prometheus w namespace monitoring.             
+
+                               
+  Label       Wartość          
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
+  __name__    up               
+  job         apiserver        
+  instance    172.22.0.3:6443  
+  endpoint    https            
+  namespace   default          
+  service     kubernetes       
+  wartość     1                
+                               
+
+Znacznik czasu próbki to 1791707165.995, czyli około 2026-10-11 08:26:05 UTC.   
+
+Surowa odpowiedź:                                                               
+
+                                                                                
+ {"status":"success","data":{"resultType":"vector","result":[{"metric":{"__name 
+ ":"up","endpoint":"https","instance":"172.22.0.3:6443","job":"apiserver","name 
+ ace":"default","service":"kubernetes"},"value":[1791707165.995,"1"]}]}}        
+                                                                                
+
+💰 Total Cost: $0.076928
+Tokens: 72,671 prompt + 851 completion = 73,522 total

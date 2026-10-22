@@ -1,0 +1,1 @@
+srodowisko/baseline.sh app-g sum\ by\ \(pod\)\ \(rate\(container_cpu_cfs_throttled_periods_total\{namespace=\"app-g\"\,container\!=\"\"\}\[2m\]\)\)\ /\ sum\ by\ \(pod\)\ \(rate\(container_cpu_cfs_periods_total\{namespace=\"app-g\"\,container\!=\"\"\}\[2m\]\)\) 

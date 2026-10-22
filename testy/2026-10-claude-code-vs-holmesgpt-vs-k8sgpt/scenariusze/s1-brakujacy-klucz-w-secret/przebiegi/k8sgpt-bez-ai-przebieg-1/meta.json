@@ -1,0 +1,8 @@
+{
+  "scenario": "s1",
+  "run": "k8sgpt-noai-run-1",
+  "started_at": "2026-10-11T06:51:28Z",
+  "duration_s": 0.942,
+  "exit_code": 0,
+  "cwd": "<prywatne-repo>"
+}

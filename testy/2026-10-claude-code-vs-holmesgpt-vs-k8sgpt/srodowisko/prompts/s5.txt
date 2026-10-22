@@ -1,0 +1,1 @@
+Aplikacja w namespace app-g działa bardzo wolno. Znajdź przyczynę.

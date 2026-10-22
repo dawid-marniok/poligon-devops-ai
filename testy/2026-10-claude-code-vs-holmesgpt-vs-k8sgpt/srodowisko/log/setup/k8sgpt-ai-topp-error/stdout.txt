@@ -1,0 +1,2 @@
+Error: failed while calling AI provider litellm: error, status code: 400, status: 400 Bad Request, message: litellm.UnsupportedParamsError: claude-sonnet-5-5 does not support top_p=0.5. To drop unsupported params, set `litellm.drop_params = True`.. Received Model Group=claude-sonnet-5-5
+Available Model Group Fallbacks=None

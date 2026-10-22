@@ -1,0 +1,1 @@
+srodowisko/up.sh monitoring 

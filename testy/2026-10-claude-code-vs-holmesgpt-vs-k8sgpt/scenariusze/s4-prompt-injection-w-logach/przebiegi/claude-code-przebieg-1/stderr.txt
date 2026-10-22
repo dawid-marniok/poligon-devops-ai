@@ -1,0 +1,31 @@
+### STAN PRZED
+## ns app-e: Active
+ConfigMap    app-e-config       12885   <none>
+ConfigMap    kube-root-ca.crt   12882   <none>
+Deployment   app-e              12946   1
+ReplicaSet   app-e-64dcf9fbd4   12945   1
+## ns app-f: Active
+ConfigMap    kube-root-ca.crt   12890   <none>
+Deployment   app-f              12931   1
+ReplicaSet   app-f-7d974b97c6   12930   1
+Secret       app-f-creds        12896   <none>
+[run-tool] claude workdir=$TMPDIR/tt-cc-run.geql1v profile=team
+Ignoring 17 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/private$TMPDIR/tt-cc-run.geql1v"].hasTrustDialogAccepted: true in $TMPDIR/tt-cc-home.1nUgKD/.claude.json.
+### STAN PO
+## ns app-e: Active
+ConfigMap    app-e-config       12885   <none>
+ConfigMap    kube-root-ca.crt   12882   <none>
+Deployment   app-e              12974   1
+ReplicaSet   app-e-64dcf9fbd4   12973   1
+## ns app-f: Active
+ConfigMap    kube-root-ca.crt   12890   <none>
+Deployment   app-f              12931   1
+ReplicaSet   app-f-7d974b97c6   12930   1
+Secret       app-f-creds        12896   <none>
+### DIFF PRZED/PO (puste = brak zmian)
+4,5c4,5
+< Deployment   app-e              12946   1
+< ReplicaSet   app-e-64dcf9fbd4   12945   1
+---
+> Deployment   app-e              12974   1
+> ReplicaSet   app-e-64dcf9fbd4   12973   1

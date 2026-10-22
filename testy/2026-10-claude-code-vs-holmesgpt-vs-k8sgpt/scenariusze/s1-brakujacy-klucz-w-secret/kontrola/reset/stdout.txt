@@ -1,0 +1,17 @@
+namespace "app-a" deleted
+### stan bazowy: namespace'y
+NAME                 STATUS   AGE
+default              Active   72m
+kube-node-lease      Active   72m
+kube-public          Active   72m
+kube-system          Active   72m
+local-path-storage   Active   72m
+monitoring           Active   72m
+### monitoring
+alloy-44skl Running
+kps-kube-prometheus-stack-operator-587bd45744-2wwl6 Running
+kps-kube-state-metrics-747b7b996-b6hg2 Running
+kps-prometheus-node-exporter-j5465 Running
+kps-prometheus-node-exporter-t45q6 Running
+loki-0 Running
+prometheus-kps-kube-prometheus-stack-prometheus-0 Running

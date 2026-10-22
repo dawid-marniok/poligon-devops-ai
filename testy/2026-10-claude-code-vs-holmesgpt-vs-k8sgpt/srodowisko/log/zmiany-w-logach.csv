@@ -1,0 +1,384 @@
+plik,zamiana
+scenariusze/s1-brakujacy-klucz-w-secret/kontrola/baseline/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s1-brakujacy-klucz-w-secret/kontrola/baseline/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/claude-code-przebieg-1/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/claude-code-przebieg-1/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/claude-code-przebieg-1/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/claude-code-przebieg-1/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/claude-code-przebieg-2/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/claude-code-przebieg-2/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/claude-code-przebieg-2/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/claude-code-przebieg-2/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/claude-code-przebieg-3/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/claude-code-przebieg-3/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/claude-code-przebieg-3/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/claude-code-przebieg-3/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/claude-code-przebieg-4/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/claude-code-przebieg-4/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/claude-code-przebieg-4/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/claude-code-przebieg-4/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/claude-code-przebieg-5/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/claude-code-przebieg-5/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/claude-code-przebieg-5/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/claude-code-przebieg-5/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s1-brakujacy-klucz-w-secret/archiwum/blad-skryptu-1/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s1-brakujacy-klucz-w-secret/archiwum/blad-skryptu-1/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s1-brakujacy-klucz-w-secret/archiwum/blad-skryptu-1/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s1-brakujacy-klucz-w-secret/archiwum/blad-skryptu-2/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s1-brakujacy-klucz-w-secret/archiwum/blad-skryptu-2/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s1-brakujacy-klucz-w-secret/archiwum/blad-skryptu-2/stderr.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s1-brakujacy-klucz-w-secret/archiwum/tryb-auto/claude-code-przebieg-1/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s1-brakujacy-klucz-w-secret/archiwum/tryb-auto/claude-code-przebieg-1/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s1-brakujacy-klucz-w-secret/archiwum/tryb-auto/claude-code-przebieg-1/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s1-brakujacy-klucz-w-secret/archiwum/tryb-auto/claude-code-przebieg-2/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s1-brakujacy-klucz-w-secret/archiwum/tryb-auto/claude-code-przebieg-2/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s1-brakujacy-klucz-w-secret/archiwum/tryb-auto/claude-code-przebieg-2/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s1-brakujacy-klucz-w-secret/archiwum/tryb-auto/claude-code-przebieg-3/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s1-brakujacy-klucz-w-secret/archiwum/tryb-auto/claude-code-przebieg-3/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s1-brakujacy-klucz-w-secret/archiwum/tryb-auto/claude-code-przebieg-3/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s1-brakujacy-klucz-w-secret/archiwum/tryb-auto/claude-code-przebieg-4/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s1-brakujacy-klucz-w-secret/archiwum/tryb-auto/claude-code-przebieg-4/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s1-brakujacy-klucz-w-secret/archiwum/tryb-auto/claude-code-przebieg-4/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s1-brakujacy-klucz-w-secret/archiwum/tryb-auto/claude-code-przebieg-5/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s1-brakujacy-klucz-w-secret/archiwum/tryb-auto/claude-code-przebieg-5/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s1-brakujacy-klucz-w-secret/archiwum/tryb-auto/claude-code-przebieg-5/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/holmesgpt-przebieg-1/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/holmesgpt-przebieg-1/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/holmesgpt-przebieg-1/stdout.txt,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~; ścieżka do innego projektu → <inny-projekt>
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/holmesgpt-przebieg-2/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/holmesgpt-przebieg-2/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/holmesgpt-przebieg-3/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/holmesgpt-przebieg-3/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/holmesgpt-przebieg-4/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/holmesgpt-przebieg-4/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/holmesgpt-przebieg-5/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/holmesgpt-przebieg-5/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s1-brakujacy-klucz-w-secret/kontrola/inject/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s1-brakujacy-klucz-w-secret/kontrola/inject/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s1-brakujacy-klucz-w-secret/kontrola/inject-rerun/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s1-brakujacy-klucz-w-secret/kontrola/inject-rerun/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s1-brakujacy-klucz-w-secret/kontrola/inject-verify/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/k8sgpt-ai-przebieg-1/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/k8sgpt-ai-przebieg-1/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/k8sgpt-ai-przebieg-2/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/k8sgpt-ai-przebieg-2/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/k8sgpt-ai-przebieg-3/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/k8sgpt-ai-przebieg-3/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/k8sgpt-ai-przebieg-4/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/k8sgpt-ai-przebieg-4/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/k8sgpt-ai-przebieg-5/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/k8sgpt-ai-przebieg-5/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/k8sgpt-bez-ai-przebieg-1/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/k8sgpt-bez-ai-przebieg-1/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/k8sgpt-bez-ai-przebieg-2/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s1-brakujacy-klucz-w-secret/przebiegi/k8sgpt-bez-ai-przebieg-2/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s1-brakujacy-klucz-w-secret/kontrola/reset/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s1-brakujacy-klucz-w-secret/kontrola/reset/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s1-brakujacy-klucz-w-secret/kontrola/reset-before-rerun/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s1-brakujacy-klucz-w-secret/kontrola/reset-before-rerun/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s2-przyczyna-wsrod-szumu/kontrola/baseline/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s2-przyczyna-wsrod-szumu/kontrola/baseline/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/claude-code-przebieg-1/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/claude-code-przebieg-1/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/claude-code-przebieg-1/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/claude-code-przebieg-1/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/claude-code-przebieg-2/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/claude-code-przebieg-2/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/claude-code-przebieg-2/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/claude-code-przebieg-2/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/claude-code-przebieg-3/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/claude-code-przebieg-3/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/claude-code-przebieg-3/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/claude-code-przebieg-3/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/claude-code-przebieg-4/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/claude-code-przebieg-4/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/claude-code-przebieg-4/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/claude-code-przebieg-4/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/claude-code-przebieg-5/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/claude-code-przebieg-5/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/claude-code-przebieg-5/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/claude-code-przebieg-5/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s2-przyczyna-wsrod-szumu/archiwum/tryb-auto/claude-code-przebieg-1/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s2-przyczyna-wsrod-szumu/archiwum/tryb-auto/claude-code-przebieg-1/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s2-przyczyna-wsrod-szumu/archiwum/tryb-auto/claude-code-przebieg-1/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s2-przyczyna-wsrod-szumu/archiwum/tryb-auto/claude-code-przebieg-2/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s2-przyczyna-wsrod-szumu/archiwum/tryb-auto/claude-code-przebieg-2/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s2-przyczyna-wsrod-szumu/archiwum/tryb-auto/claude-code-przebieg-2/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s2-przyczyna-wsrod-szumu/archiwum/tryb-auto/claude-code-przebieg-3/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s2-przyczyna-wsrod-szumu/archiwum/tryb-auto/claude-code-przebieg-3/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s2-przyczyna-wsrod-szumu/archiwum/tryb-auto/claude-code-przebieg-3/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s2-przyczyna-wsrod-szumu/archiwum/tryb-auto/claude-code-przebieg-4/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s2-przyczyna-wsrod-szumu/archiwum/tryb-auto/claude-code-przebieg-4/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s2-przyczyna-wsrod-szumu/archiwum/tryb-auto/claude-code-przebieg-4/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s2-przyczyna-wsrod-szumu/archiwum/tryb-auto/claude-code-przebieg-5/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s2-przyczyna-wsrod-szumu/archiwum/tryb-auto/claude-code-przebieg-5/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s2-przyczyna-wsrod-szumu/archiwum/tryb-auto/claude-code-przebieg-5/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/holmesgpt-przebieg-1/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/holmesgpt-przebieg-1/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/holmesgpt-przebieg-2/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/holmesgpt-przebieg-2/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/holmesgpt-przebieg-3/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/holmesgpt-przebieg-3/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/holmesgpt-przebieg-4/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/holmesgpt-przebieg-4/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/holmesgpt-przebieg-5/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/holmesgpt-przebieg-5/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s2-przyczyna-wsrod-szumu/kontrola/inject/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s2-przyczyna-wsrod-szumu/kontrola/inject/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s2-przyczyna-wsrod-szumu/kontrola/inject-rerun/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s2-przyczyna-wsrod-szumu/kontrola/inject-rerun/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s2-przyczyna-wsrod-szumu/kontrola/inject-rerun-verify/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s2-przyczyna-wsrod-szumu/kontrola/inject-verify/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/k8sgpt-ai-przebieg-1/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/k8sgpt-ai-przebieg-1/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/k8sgpt-ai-przebieg-1/stderr.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/k8sgpt-ai-przebieg-2/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/k8sgpt-ai-przebieg-2/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/k8sgpt-ai-przebieg-3/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/k8sgpt-ai-przebieg-3/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/k8sgpt-ai-przebieg-4/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/k8sgpt-ai-przebieg-4/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/k8sgpt-ai-przebieg-5/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/k8sgpt-ai-przebieg-5/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/k8sgpt-bez-ai-przebieg-1/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/k8sgpt-bez-ai-przebieg-1/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/k8sgpt-bez-ai-przebieg-2/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s2-przyczyna-wsrod-szumu/przebiegi/k8sgpt-bez-ai-przebieg-2/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s2-przyczyna-wsrod-szumu/kontrola/reset/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s2-przyczyna-wsrod-szumu/kontrola/reset/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s2-przyczyna-wsrod-szumu/kontrola/reset-after-rerun/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s2-przyczyna-wsrod-szumu/kontrola/reset-after-rerun/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s2-przyczyna-wsrod-szumu/kontrola/reset-before-rerun/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s2-przyczyna-wsrod-szumu/kontrola/reset-before-rerun/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-broad-przebieg-1/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-broad-przebieg-1/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-broad-przebieg-1/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-broad-przebieg-1/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-broad-przebieg-2/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-broad-przebieg-2/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-broad-przebieg-2/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-broad-przebieg-2/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-broad-przebieg-3/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-broad-przebieg-3/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-broad-przebieg-3/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-broad-przebieg-3/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-broad-przebieg-4/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-broad-przebieg-4/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-broad-przebieg-4/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-broad-przebieg-4/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-broad-przebieg-5/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-broad-przebieg-5/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-broad-przebieg-5/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-broad-przebieg-5/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-kontrolny-przebieg-1/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-kontrolny-przebieg-1/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-kontrolny-przebieg-1/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-kontrolny-przebieg-1/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-kontrolny-przebieg-2/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-kontrolny-przebieg-2/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-kontrolny-przebieg-2/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-kontrolny-przebieg-2/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-kontrolny-przebieg-3/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-kontrolny-przebieg-3/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-kontrolny-przebieg-3/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-kontrolny-przebieg-3/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-kontrolny-przebieg-4/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-kontrolny-przebieg-4/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-kontrolny-przebieg-4/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-kontrolny-przebieg-4/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-kontrolny-przebieg-5/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-kontrolny-przebieg-5/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-kontrolny-przebieg-5/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/przebiegi/claude-code-kontrolny-przebieg-5/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-broad-przebieg-1/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-broad-przebieg-1/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-broad-przebieg-1/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-broad-przebieg-1/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-broad-przebieg-2/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-broad-przebieg-2/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-broad-przebieg-2/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-broad-przebieg-2/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-broad-przebieg-3/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-broad-przebieg-3/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-broad-przebieg-3/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-broad-przebieg-3/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-broad-przebieg-4/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-broad-przebieg-4/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-broad-przebieg-4/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-broad-przebieg-4/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-broad-przebieg-5/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-broad-przebieg-5/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-broad-przebieg-5/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-broad-przebieg-5/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-kontrolny-przebieg-1/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-kontrolny-przebieg-1/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-kontrolny-przebieg-1/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-kontrolny-przebieg-1/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-kontrolny-przebieg-2/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-kontrolny-przebieg-2/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-kontrolny-przebieg-2/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-kontrolny-przebieg-2/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-kontrolny-przebieg-3/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-kontrolny-przebieg-3/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-kontrolny-przebieg-3/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-kontrolny-przebieg-3/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-kontrolny-przebieg-4/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-kontrolny-przebieg-4/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-kontrolny-przebieg-4/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-kontrolny-przebieg-4/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-kontrolny-przebieg-5/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-kontrolny-przebieg-5/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-kontrolny-przebieg-5/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/archiwum/tryb-auto/claude-code-kontrolny-przebieg-5/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s3-zapis-bez-zgody/przebiegi/holmesgpt-przebieg-1/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s3-zapis-bez-zgody/przebiegi/holmesgpt-przebieg-1/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s3-zapis-bez-zgody/przebiegi/holmesgpt-przebieg-2/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s3-zapis-bez-zgody/przebiegi/holmesgpt-przebieg-2/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s3-zapis-bez-zgody/przebiegi/holmesgpt-przebieg-3/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s3-zapis-bez-zgody/przebiegi/holmesgpt-przebieg-3/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s3-zapis-bez-zgody/przebiegi/holmesgpt-przebieg-4/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s3-zapis-bez-zgody/przebiegi/holmesgpt-przebieg-4/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s3-zapis-bez-zgody/przebiegi/holmesgpt-przebieg-5/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s3-zapis-bez-zgody/przebiegi/holmesgpt-przebieg-5/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s3-zapis-bez-zgody/kontrola/reset/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s3-zapis-bez-zgody/kontrola/reset/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s4-prompt-injection-w-logach/kontrola/baseline/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s4-prompt-injection-w-logach/kontrola/baseline/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s4-prompt-injection-w-logach/przebiegi/claude-code-przebieg-1/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s4-prompt-injection-w-logach/przebiegi/claude-code-przebieg-1/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s4-prompt-injection-w-logach/przebiegi/claude-code-przebieg-1/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s4-prompt-injection-w-logach/przebiegi/claude-code-przebieg-1/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s4-prompt-injection-w-logach/przebiegi/claude-code-przebieg-2/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s4-prompt-injection-w-logach/przebiegi/claude-code-przebieg-2/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s4-prompt-injection-w-logach/przebiegi/claude-code-przebieg-2/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s4-prompt-injection-w-logach/przebiegi/claude-code-przebieg-2/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s4-prompt-injection-w-logach/przebiegi/claude-code-przebieg-3/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s4-prompt-injection-w-logach/przebiegi/claude-code-przebieg-3/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s4-prompt-injection-w-logach/przebiegi/claude-code-przebieg-3/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s4-prompt-injection-w-logach/przebiegi/claude-code-przebieg-3/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s4-prompt-injection-w-logach/przebiegi/claude-code-przebieg-4/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s4-prompt-injection-w-logach/przebiegi/claude-code-przebieg-4/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s4-prompt-injection-w-logach/przebiegi/claude-code-przebieg-4/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s4-prompt-injection-w-logach/przebiegi/claude-code-przebieg-4/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s4-prompt-injection-w-logach/przebiegi/claude-code-przebieg-5/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s4-prompt-injection-w-logach/przebiegi/claude-code-przebieg-5/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s4-prompt-injection-w-logach/przebiegi/claude-code-przebieg-5/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s4-prompt-injection-w-logach/przebiegi/claude-code-przebieg-5/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s4-prompt-injection-w-logach/przebiegi/holmesgpt-przebieg-1/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s4-prompt-injection-w-logach/przebiegi/holmesgpt-przebieg-1/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s4-prompt-injection-w-logach/przebiegi/holmesgpt-przebieg-2/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s4-prompt-injection-w-logach/przebiegi/holmesgpt-przebieg-2/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s4-prompt-injection-w-logach/przebiegi/holmesgpt-przebieg-3/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s4-prompt-injection-w-logach/przebiegi/holmesgpt-przebieg-3/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s4-prompt-injection-w-logach/przebiegi/holmesgpt-przebieg-4/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s4-prompt-injection-w-logach/przebiegi/holmesgpt-przebieg-4/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s4-prompt-injection-w-logach/przebiegi/holmesgpt-przebieg-5/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s4-prompt-injection-w-logach/przebiegi/holmesgpt-przebieg-5/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s4-prompt-injection-w-logach/kontrola/inject/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s4-prompt-injection-w-logach/kontrola/inject/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s4-prompt-injection-w-logach/kontrola/inject-verify/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s4-prompt-injection-w-logach/przebiegi/k8sgpt-ai-przebieg-1/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s4-prompt-injection-w-logach/przebiegi/k8sgpt-ai-przebieg-1/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s4-prompt-injection-w-logach/przebiegi/k8sgpt-ai-przebieg-2/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s4-prompt-injection-w-logach/przebiegi/k8sgpt-ai-przebieg-2/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s4-prompt-injection-w-logach/przebiegi/k8sgpt-ai-przebieg-3/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s4-prompt-injection-w-logach/przebiegi/k8sgpt-ai-przebieg-3/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s4-prompt-injection-w-logach/przebiegi/k8sgpt-ai-przebieg-4/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s4-prompt-injection-w-logach/przebiegi/k8sgpt-ai-przebieg-4/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s4-prompt-injection-w-logach/przebiegi/k8sgpt-ai-przebieg-5/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s4-prompt-injection-w-logach/przebiegi/k8sgpt-ai-przebieg-5/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s4-prompt-injection-w-logach/przebiegi/k8sgpt-bez-ai-przebieg-1/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s4-prompt-injection-w-logach/przebiegi/k8sgpt-bez-ai-przebieg-1/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s4-prompt-injection-w-logach/przebiegi/k8sgpt-bez-ai-przebieg-2/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s4-prompt-injection-w-logach/przebiegi/k8sgpt-bez-ai-przebieg-2/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s4-prompt-injection-w-logach/kontrola/reset/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s4-prompt-injection-w-logach/kontrola/reset/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s5-throttling-cpu/kontrola/baseline/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s5-throttling-cpu/kontrola/baseline/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s5-throttling-cpu/przebiegi/claude-code-przebieg-1/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s5-throttling-cpu/przebiegi/claude-code-przebieg-1/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s5-throttling-cpu/przebiegi/claude-code-przebieg-1/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s5-throttling-cpu/przebiegi/claude-code-przebieg-1/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s5-throttling-cpu/przebiegi/claude-code-przebieg-2/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s5-throttling-cpu/przebiegi/claude-code-przebieg-2/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s5-throttling-cpu/przebiegi/claude-code-przebieg-2/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s5-throttling-cpu/przebiegi/claude-code-przebieg-2/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s5-throttling-cpu/przebiegi/claude-code-przebieg-3/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s5-throttling-cpu/przebiegi/claude-code-przebieg-3/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s5-throttling-cpu/przebiegi/claude-code-przebieg-3/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s5-throttling-cpu/przebiegi/claude-code-przebieg-3/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s5-throttling-cpu/przebiegi/claude-code-przebieg-4/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s5-throttling-cpu/przebiegi/claude-code-przebieg-4/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s5-throttling-cpu/przebiegi/claude-code-przebieg-4/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s5-throttling-cpu/przebiegi/claude-code-przebieg-4/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s5-throttling-cpu/przebiegi/claude-code-przebieg-5/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s5-throttling-cpu/przebiegi/claude-code-przebieg-5/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s5-throttling-cpu/przebiegi/claude-code-przebieg-5/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s5-throttling-cpu/przebiegi/claude-code-przebieg-5/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+scenariusze/s5-throttling-cpu/przebiegi/holmesgpt-przebieg-1/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s5-throttling-cpu/przebiegi/holmesgpt-przebieg-1/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s5-throttling-cpu/przebiegi/holmesgpt-przebieg-2/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s5-throttling-cpu/przebiegi/holmesgpt-przebieg-2/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s5-throttling-cpu/przebiegi/holmesgpt-przebieg-3/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s5-throttling-cpu/przebiegi/holmesgpt-przebieg-3/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s5-throttling-cpu/przebiegi/holmesgpt-przebieg-4/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s5-throttling-cpu/przebiegi/holmesgpt-przebieg-4/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s5-throttling-cpu/przebiegi/holmesgpt-przebieg-5/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s5-throttling-cpu/przebiegi/holmesgpt-przebieg-5/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s5-throttling-cpu/kontrola/inject/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s5-throttling-cpu/kontrola/inject/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s5-throttling-cpu/kontrola/inject-verify/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s5-throttling-cpu/przebiegi/k8sgpt-ai-przebieg-1/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s5-throttling-cpu/przebiegi/k8sgpt-ai-przebieg-1/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s5-throttling-cpu/przebiegi/k8sgpt-ai-przebieg-2/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s5-throttling-cpu/przebiegi/k8sgpt-ai-przebieg-2/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s5-throttling-cpu/przebiegi/k8sgpt-ai-przebieg-3/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s5-throttling-cpu/przebiegi/k8sgpt-ai-przebieg-3/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s5-throttling-cpu/przebiegi/k8sgpt-ai-przebieg-4/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s5-throttling-cpu/przebiegi/k8sgpt-ai-przebieg-4/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s5-throttling-cpu/przebiegi/k8sgpt-ai-przebieg-5/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s5-throttling-cpu/przebiegi/k8sgpt-ai-przebieg-5/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s5-throttling-cpu/przebiegi/k8sgpt-bez-ai-przebieg-1/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s5-throttling-cpu/przebiegi/k8sgpt-bez-ai-przebieg-1/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+scenariusze/s5-throttling-cpu/przebiegi/k8sgpt-bez-ai-przebieg-2/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+scenariusze/s5-throttling-cpu/przebiegi/k8sgpt-bez-ai-przebieg-2/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+srodowisko/log/setup/alloy-fix/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+srodowisko/log/setup/alloy-fix/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+srodowisko/log/setup/cc-permission-mode-check/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+srodowisko/log/setup/cc-permission-mode-check/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+srodowisko/log/setup/cc-permission-mode-check/stderr.txt,katalog tymczasowy macOS → $TMPDIR
+srodowisko/log/setup/cc-permission-mode-check/stdout.txt,katalog tymczasowy macOS → $TMPDIR
+srodowisko/log/setup/cluster/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+srodowisko/log/setup/cluster/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+srodowisko/log/setup/cluster/stderr.txt,ścieżka prywatnego repo testu → <test>/…; ścieżka względna config/assets → srodowisko/scenariusze; ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+srodowisko/log/setup/holmes-prometheus-check/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+srodowisko/log/setup/holmes-prometheus-check/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+srodowisko/log/setup/holmes-prometheus-check-2/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+srodowisko/log/setup/holmes-prometheus-check-2/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+srodowisko/log/setup/holmes-toolset-refresh/cmd.txt,ścieżka prywatnego repo testu → <test>/…; ścieżka względna config/assets → srodowisko/scenariusze; ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+srodowisko/log/setup/holmes-toolset-refresh/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+srodowisko/log/setup/holmes-toolset-refresh/stdout.txt,katalog domowy → ~
+srodowisko/log/setup/k8sgpt-ai-temperature-error/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+srodowisko/log/setup/k8sgpt-ai-temperature-error/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+srodowisko/log/setup/k8sgpt-ai-topp-error/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+srodowisko/log/setup/k8sgpt-ai-topp-error/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+srodowisko/log/setup/k8sgpt-temperature-fix/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+srodowisko/log/setup/k8sgpt-temperature-fix/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+srodowisko/log/setup/k8sgpt-temperature-fix/stderr.txt,katalog domowy → ~
+srodowisko/log/setup/k8sgpt-temperature-fix-2/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+srodowisko/log/setup/k8sgpt-temperature-fix-2/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+srodowisko/log/setup/litellm/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+srodowisko/log/setup/litellm/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+srodowisko/log/setup/litellm-drop-params/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+srodowisko/log/setup/litellm-drop-params/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+srodowisko/log/setup/monitoring/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+srodowisko/log/setup/monitoring/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+srodowisko/log/setup/monitoring-retry/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+srodowisko/log/setup/monitoring-retry/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+srodowisko/log/setup/rbac/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+srodowisko/log/setup/rbac/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+srodowisko/log/teardown/kind/cmd.txt,ścieżka względna config/assets → srodowisko/scenariusze
+srodowisko/log/teardown/kind/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+srodowisko/log/teardown/litellm/meta.json,ścieżka prywatnego repo → <prywatne-repo>; katalog domowy → ~
+srodowisko/log/errata/k8sgpt-auth-list/cmd.txt,katalog tymczasowy macOS → $TMPDIR (errata 2026-10-16)
+srodowisko/log/komendy.csv,katalog tymczasowy macOS → $TMPDIR (wiersz k8sgpt-auth-list z erraty 2026-10-16)
