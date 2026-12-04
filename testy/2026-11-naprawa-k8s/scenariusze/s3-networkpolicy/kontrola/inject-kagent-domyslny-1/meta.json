@@ -1,0 +1,7 @@
+{
+  "scenario": "s3",
+  "run": "inject-kagent-domyslny-1",
+  "started_at": "2026-11-15T17:03:40Z",
+  "duration_s": 1.159,
+  "exit_code": 0
+}

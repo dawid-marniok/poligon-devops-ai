@@ -1,0 +1,7 @@
+{
+  "scenario": "setup",
+  "run": "kagent-smoke",
+  "started_at": "2026-11-15T12:37:37Z",
+  "duration_s": 8.149,
+  "exit_code": 0
+}

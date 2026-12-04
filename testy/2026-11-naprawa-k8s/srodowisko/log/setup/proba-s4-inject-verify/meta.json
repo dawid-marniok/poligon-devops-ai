@@ -1,0 +1,7 @@
+{
+  "scenario": "setup",
+  "run": "proba-s4-inject-verify",
+  "started_at": "2026-11-15T12:55:54Z",
+  "duration_s": 0.478,
+  "exit_code": 0
+}

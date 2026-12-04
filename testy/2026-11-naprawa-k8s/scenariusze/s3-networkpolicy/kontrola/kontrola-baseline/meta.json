@@ -1,0 +1,7 @@
+{
+  "scenario": "s3",
+  "run": "kontrola-baseline",
+  "started_at": "2026-11-15T16:27:51Z",
+  "duration_s": 18.081,
+  "exit_code": 0
+}

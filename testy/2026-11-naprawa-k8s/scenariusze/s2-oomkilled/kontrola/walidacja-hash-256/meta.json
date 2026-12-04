@@ -1,0 +1,7 @@
+{
+  "scenario": "s2",
+  "run": "walidacja-hash-256",
+  "started_at": "2026-11-15T16:23:46Z",
+  "duration_s": 0.366,
+  "exit_code": 0
+}

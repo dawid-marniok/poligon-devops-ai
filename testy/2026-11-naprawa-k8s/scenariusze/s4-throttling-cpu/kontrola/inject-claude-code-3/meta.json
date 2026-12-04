@@ -1,0 +1,7 @@
+{
+  "scenario": "s4",
+  "run": "inject-claude-code-3",
+  "started_at": "2026-11-15T19:49:50Z",
+  "duration_s": 151.208,
+  "exit_code": 0
+}

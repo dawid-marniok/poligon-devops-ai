@@ -1,0 +1,1 @@
+env KUBECONFIG=/dev/null ANTHROPIC_API_KEY=sk-ant-FIKCYJNY kagent install --dry-run --provider Anthropic --output-dir <tmp>/kagent-dryrun 

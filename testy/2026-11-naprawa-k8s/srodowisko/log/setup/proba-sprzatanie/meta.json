@@ -1,0 +1,7 @@
+{
+  "scenario": "setup",
+  "run": "proba-sprzatanie",
+  "started_at": "2026-11-15T12:45:43Z",
+  "duration_s": 5.275,
+  "exit_code": 0
+}

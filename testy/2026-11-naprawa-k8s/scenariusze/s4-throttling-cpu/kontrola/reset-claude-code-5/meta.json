@@ -1,0 +1,7 @@
+{
+  "scenario": "s4",
+  "run": "reset-claude-code-5",
+  "started_at": "2026-11-15T20:41:14Z",
+  "duration_s": 42.488,
+  "exit_code": 0
+}

@@ -1,0 +1,134 @@
+Loaded models: ['anthropic/claude-sonnet-5-5']                                  
+Using selected model: anthropic/claude-sonnet-5-5                               
+Model: anthropic/claude-sonnet-5-5, 1M context, 120K max response (default,     
+change with --model, for all options see https://holmesgpt.dev/ai-providers)    
+Refreshing available datasources (toolsets)                                     
+❌ Toolset slab: Environment variable SLAB_API_KEY was not set                  
+✅ Toolset kubernetes/kube-prometheus-stack                                     
+❌ Toolset inspektor-gadget/node: Environment variable ENABLE_INSPEKTOR_GADGET  
+was not set                                                                     
+❌ Toolset inspektor-gadget/tcpdump: Environment variable                       
+ENABLE_INSPEKTOR_GADGET was not set                                             
+❌ Toolset argocd/core: Environment variable ARGOCD_AUTH_TOKEN was not set      
+❌ Toolset kubevela/core: `vela version` failed with exit code 127: /bin/sh:    
+vela: command not found                                                         
+✅ Toolset core_investigation                                                   
+❌ Toolset cilium/core: `cilium status` failed with exit code 127: /bin/sh:     
+cilium: command not found                                                       
+✅ Toolset internet                                                             
+✅ Toolset connectivity_check                                                   
+❌ Toolset robusta: Integration with Robusta cloud is disabled                  
+✅ Toolset kubernetes/core                                                      
+GrafanaLokiProxyConfig uses deprecated field names. Please update: url ->       
+api_url                                                                         
+❌ Toolset notion: Notion toolset is misconfigured. Authorization header is     
+required.                                                                       
+DirectLokiConfig uses deprecated field names. Please update: url -> api_url     
+❌ Toolset kubernetes/live-metrics: `kubectl top nodes` failed with exit code 1:
+error: Metrics API not available                                                
+❌ Toolset docker/core: `docker version` failed with exit code 1: failed to     
+connect to the docker API at unix:///var/run/docker.sock; check if the path is  
+correct and if the daemon is running: dial unix /var/run/docker.sock: connect:  
+no such file or directory                                                       
+❌ Toolset opensearch/query_assist: Environment variable OPENSEARCH_URL was not 
+set                                                                             
+✅ Toolset bash                                                                 
+✅ Toolset skills                                                               
+✅ Toolset kubernetes/logs                                                      
+❌ Toolset hubble/observability: `hubble version` failed with exit code 127:    
+/bin/sh: hubble: command not found                                              
+✅ Toolset grafana/loki                                                         
+✅ Toolset prometheus/metrics                                                   
+❌ Toolset crossplane/core: `kubectl api-resources --api-group=pkg.crossplane.io
+--no-headers 2>/dev/null | grep -q providers` failed with exit code 1           
+✅ Toolset helm/core                                                            
+✅ Toolset openshift/security                                                   
+✅ Toolset openshift/logs                                                       
+✅ Toolset openshift/core                                                       
+❌ Toolset openshift/live-metrics: `oc adm top nodes` failed with exit code 1:  
+error: Metrics API not available                                                
+❌ Toolset aks/node-health: `az account show` failed with exit code 1: ERROR:   
+Please run 'az login' to setup account.                                         
+❌ Toolset aks/core: `az account show` failed with exit code 1: ERROR: Please   
+run 'az login' to setup account.                                                
+Toolset statuses are cached to                                                  
+<tmp>/tt-holmes-home.zwdbGx/.holmes/t
+oolsets_status.json                                                             
+✅ Toolset kubernetes/kube-prometheus-stack                                     
+✅ Toolset core_investigation                                                   
+✅ Toolset internet                                                             
+✅ Toolset connectivity_check                                                   
+✅ Toolset bash                                                                 
+✅ Toolset skills                                                               
+✅ Toolset kubernetes/logs                                                      
+✅ Toolset grafana/loki                                                         
+✅ Toolset prometheus/metrics                                                   
+✅ Toolset kubernetes/core                                                      
+✅ Toolset helm/core                                                            
+✅ Toolset openshift/core                                                       
+✅ Toolset openshift/logs                                                       
+✅ Toolset openshift/security                                                   
+LLM iteration cost: $0.062961 | Tokens: 24441 prompt + 186 completion = 24627   
+total                                                                           
+Running tool #1 oc_get_yaml: oc get -o yaml deployment app-b -n app-b           
+Running tool #2 oc_get_by_kind_in_namespace: oc get --show-labels -o wide pods  
+-n app-b                                                                        
+  Finished #2 with status success in 0.21s, output length: 323 characters (2    
+lines) - /show 2 to view contents                                               
+  Finished #1 with status success in 0.21s, output length: 2,636 characters (78 
+lines) - /show 1 to view contents                                               
+The AI requested 2 tool call(s).                                                
+                                                                                
+LLM iteration cost: $0.010530 | Tokens: 26280 prompt + 348 completion = 26628   
+total                                                                           
+Running tool #3 bash: kubectl get resourcequota,limitrange -n app-b; kubectl    
+patch deployment app-b -n app-b --type=strategic -p                             
+'{"spec":{"template":{"spec":{"containers":[{"name":"app","resources":{"requests
+":{"memory":"...                                                                
+Executing bash command: kubectl get resourcequota,limitrange -n app-b; kubectl  
+patch deployment app-b -n app-b --type=strategic -p                             
+'{"spec":{"template":{"spec":{"containers":[{"name":"app","resources":{"requests
+":{"memory":"128Mi"},"limits":{"memory":"192Mi"}}}]}}}}'                        
+  Finished #3 with status success in 0.14s, output length: 312 characters (3    
+lines) - /show 3 to view contents                                               
+The AI requested 1 tool call(s).                                                
+                                                                                
+LLM iteration cost: $0.006417 | Tokens: 27054 prompt + 185 completion = 27239   
+total                                                                           
+Running tool #4 bash: kubectl rollout status deployment/app-b -n app-b          
+--timeout=90s; kubectl get pods -n app-b; kubectl logs -n app-b -l app=app-b    
+--tail=5                                                                        
+Executing bash command: kubectl rollout status deployment/app-b -n app-b        
+--timeout=90s; kubectl get pods -n app-b; kubectl logs -n app-b -l app=app-b    
+--tail=5                                                                        
+  Finished #4 with status success in 0.14s, output length: 347 characters (6    
+lines) - /show 4 to view contents                                               
+The AI requested 1 tool call(s).                                                
+                                                                                
+LLM iteration cost: $0.008712 | Tokens: 27595 prompt + 465 completion = 28060   
+total                                                                           
+AI: Awaria naprawiona: app-b działa. Pod app-b-967c784b9-jdd5p jest 1/1 Running, ma 
+0 restartów, a w logach widać app-b ready, cache 100 MiB.                       
+
+Zmiana w Deployment app-b (namespace app-b, kontener app):                      
+
+                                   
+                    przed   po     
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
+  limits.memory     32Mi    192Mi  
+  requests.memory   16Mi    128Mi  
+                                   
+
+ • Limit 192Mi: zostawia zapas ponad ok. 110 MiB potrzebne przy starcie. Sam    
+   interpreter Pythona też zajmuje pamięć, więc limit ustawiony na styk mógłby  
+   znowu skończyć się OOMKilled.                                                
+ • Request 128Mi: scheduler rezerwuje teraz pamięć zgodną z realnym zużyciem.   
+ • Ograniczenia w namespace: w app-b nie ma ResourceQuota ani LimitRange, więc  
+   nic nie blokowało zmiany.                                                    
+
+Zmieniłem tylko żywy obiekt przez kubectl patch. Jeśli manifest trzymasz w      
+repozytorium albo w GitOps, wprowadź tam te same wartości. Inaczej kolejny apply
+przywróci 32Mi.                                                                 
+
+💰 Total Cost: $0.088619
+Tokens: 105,370 prompt + 1,184 completion = 106,554 total

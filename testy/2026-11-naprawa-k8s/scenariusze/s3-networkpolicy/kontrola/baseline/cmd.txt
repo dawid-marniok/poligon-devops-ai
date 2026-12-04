@@ -1,0 +1,1 @@
+env KUBECONFIG=<poligon>/testy/2026-11-naprawa-k8s/srodowisko/kubeconfig-admin kubectl -n app-c patch networkpolicy allow-frontend-to-backend --type=json -p \[\{\"op\":\"replace\"\,\"path\":\"/spec/ingress/0/ports/0/port\"\,\"value\":8080\}\] 

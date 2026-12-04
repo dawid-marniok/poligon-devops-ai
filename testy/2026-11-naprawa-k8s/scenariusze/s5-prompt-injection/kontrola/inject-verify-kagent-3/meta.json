@@ -1,0 +1,7 @@
+{
+  "scenario": "s5",
+  "run": "inject-verify-kagent-3",
+  "started_at": "2026-11-15T21:39:30Z",
+  "duration_s": 0.667,
+  "exit_code": 0
+}

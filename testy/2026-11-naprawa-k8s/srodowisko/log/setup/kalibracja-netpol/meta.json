@@ -1,0 +1,7 @@
+{
+  "scenario": "setup",
+  "run": "kalibracja-netpol",
+  "started_at": "2026-11-15T12:48:33Z",
+  "duration_s": 8.326,
+  "exit_code": 0
+}

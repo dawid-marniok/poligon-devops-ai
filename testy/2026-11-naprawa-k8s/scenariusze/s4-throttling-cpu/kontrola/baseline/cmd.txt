@@ -1,0 +1,1 @@
+env KUBECONFIG=<poligon>/testy/2026-11-naprawa-k8s/srodowisko/kubeconfig-admin kubectl -n app-g set resources deployment api-g -c api --limits=cpu=500m 

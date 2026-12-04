@@ -1,0 +1,1 @@
+kubectl -n tt-rbac-probe get configmaps -o name 

@@ -1,0 +1,7 @@
+{
+  "scenario": "s1",
+  "run": "reset-kagent-1",
+  "started_at": "2026-11-15T13:13:14Z",
+  "duration_s": 10.265,
+  "exit_code": 0
+}

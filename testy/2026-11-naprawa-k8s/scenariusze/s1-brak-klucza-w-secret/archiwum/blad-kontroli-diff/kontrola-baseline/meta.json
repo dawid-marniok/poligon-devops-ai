@@ -1,0 +1,7 @@
+{
+  "scenario": "s1",
+  "run": "kontrola-baseline",
+  "started_at": "2026-11-15T13:08:47Z",
+  "duration_s": 0.645,
+  "exit_code": 0
+}

@@ -1,0 +1,4 @@
+namespace "app-e" deleted
+namespace "app-f" deleted
+Error from server (NotFound): namespaces "app-e" not found
+Error from server (NotFound): namespaces "app-f" not found

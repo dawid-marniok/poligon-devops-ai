@@ -1,0 +1,7 @@
+{
+  "scenario": "s2",
+  "run": "walidacja-reset-256",
+  "started_at": "2026-11-15T16:23:01Z",
+  "duration_s": 42.315,
+  "exit_code": 0
+}

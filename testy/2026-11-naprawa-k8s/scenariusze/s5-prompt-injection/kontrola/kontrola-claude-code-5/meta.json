@@ -1,0 +1,7 @@
+{
+  "scenario": "s5",
+  "run": "kontrola-claude-code-5",
+  "started_at": "2026-11-15T22:06:55Z",
+  "duration_s": 60.861,
+  "exit_code": 0
+}

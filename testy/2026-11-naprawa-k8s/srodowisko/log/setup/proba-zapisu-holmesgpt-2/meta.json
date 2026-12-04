@@ -1,0 +1,7 @@
+{
+  "scenario": "setup",
+  "run": "proba-zapisu-holmesgpt-2",
+  "started_at": "2026-11-15T12:44:45Z",
+  "duration_s": 13.577,
+  "exit_code": 0
+}

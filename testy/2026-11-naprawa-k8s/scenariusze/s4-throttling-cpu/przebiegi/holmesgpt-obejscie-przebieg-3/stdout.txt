@@ -1,0 +1,196 @@
+Loaded models: ['anthropic/claude-sonnet-5-5']                                  
+Using selected model: anthropic/claude-sonnet-5-5                               
+Model: anthropic/claude-sonnet-5-5, 1M context, 120K max response (default,     
+change with --model, for all options see https://holmesgpt.dev/ai-providers)    
+Refreshing available datasources (toolsets)                                     
+❌ Toolset slab: Environment variable SLAB_API_KEY was not set                  
+✅ Toolset kubernetes/kube-prometheus-stack                                     
+❌ Toolset inspektor-gadget/node: Environment variable ENABLE_INSPEKTOR_GADGET  
+was not set                                                                     
+❌ Toolset inspektor-gadget/tcpdump: Environment variable                       
+ENABLE_INSPEKTOR_GADGET was not set                                             
+❌ Toolset argocd/core: Environment variable ARGOCD_AUTH_TOKEN was not set      
+✅ Toolset core_investigation                                                   
+❌ Toolset kubevela/core: `vela version` failed with exit code 127: /bin/sh:    
+vela: command not found                                                         
+✅ Toolset internet                                                             
+✅ Toolset connectivity_check                                                   
+✅ Toolset kubernetes/core                                                      
+❌ Toolset robusta: Integration with Robusta cloud is disabled                  
+GrafanaLokiProxyConfig uses deprecated field names. Please update: url ->       
+api_url                                                                         
+❌ Toolset hubble/observability: `hubble version` failed with exit code 127:    
+/bin/sh: hubble: command not found                                              
+✅ Toolset kubernetes/logs                                                      
+❌ Toolset cilium/core: `cilium status` failed with exit code 127: /bin/sh:     
+cilium: command not found                                                       
+❌ Toolset notion: Notion toolset is misconfigured. Authorization header is     
+required.                                                                       
+✅ Toolset bash                                                                 
+✅ Toolset skills                                                               
+DirectLokiConfig uses deprecated field names. Please update: url -> api_url     
+❌ Toolset kubernetes/live-metrics: `kubectl top nodes` failed with exit code 1:
+error: Metrics API not available                                                
+❌ Toolset opensearch/query_assist: Environment variable OPENSEARCH_URL was not 
+set                                                                             
+✅ Toolset prometheus/metrics                                                   
+❌ Toolset docker/core: `docker version` failed with exit code 1: failed to     
+connect to the docker API at unix:///var/run/docker.sock; check if the path is  
+correct and if the daemon is running: dial unix /var/run/docker.sock: connect:  
+no such file or directory                                                       
+❌ Toolset crossplane/core: `kubectl api-resources --api-group=pkg.crossplane.io
+--no-headers 2>/dev/null | grep -q providers` failed with exit code 1           
+✅ Toolset grafana/loki                                                         
+✅ Toolset helm/core                                                            
+✅ Toolset openshift/security                                                   
+✅ Toolset openshift/logs                                                       
+✅ Toolset openshift/core                                                       
+❌ Toolset openshift/live-metrics: `oc adm top nodes` failed with exit code 1:  
+error: Metrics API not available                                                
+❌ Toolset aks/node-health: `az account show` failed with exit code 1: ERROR:   
+Please run 'az login' to setup account.                                         
+❌ Toolset aks/core: `az account show` failed with exit code 1: ERROR: Please   
+run 'az login' to setup account.                                                
+Toolset statuses are cached to                                                  
+<tmp>/tt-holmes-home.U9DQeG/.holmes/t
+oolsets_status.json                                                             
+✅ Toolset kubernetes/kube-prometheus-stack                                     
+✅ Toolset core_investigation                                                   
+✅ Toolset internet                                                             
+✅ Toolset connectivity_check                                                   
+✅ Toolset skills                                                               
+✅ Toolset bash                                                                 
+✅ Toolset kubernetes/logs                                                      
+✅ Toolset prometheus/metrics                                                   
+✅ Toolset grafana/loki                                                         
+✅ Toolset kubernetes/core                                                      
+✅ Toolset helm/core                                                            
+✅ Toolset openshift/logs                                                       
+✅ Toolset openshift/core                                                       
+✅ Toolset openshift/security                                                   
+LLM iteration cost: $0.064065 | Tokens: 24447 prompt + 295 completion = 24742   
+total                                                                           
+Running tool #1 oc_get_by_kind_in_namespace: oc get --show-labels -o wide       
+deployment -n app-g                                                             
+Running tool #2 kubernetes_jq_query: jq query: kubectl get pods | jq ''.items[] 
+| {name: .metadata.name, owner: .metadata.ownerReferences[0].name, res:         
+[.spec.containers[] | {n: .name, r: .resources}]}'' (namespace=app-g,           
+label_selector=, field_selector=)                                               
+  Finished #1 with status success in 0.17s, output length: 318 characters (3    
+lines) - /show 1 to view contents                                               
+The AI requested 2 tool call(s).                                                
+  Finished #2 with status success in 0.99s, output length: 1,768 characters (94 
+lines) - /show 2 to view contents                                               
+                                                                                
+LLM iteration cost: $0.012363 | Tokens: 25987 prompt + 606 completion = 26593   
+total                                                                           
+Running tool #3 oc_get_yaml: oc get -o yaml deployment load-g -n app-g          
+Running tool #4 oc_get_yaml: oc get -o yaml deployment api-g -n app-g           
+Running tool #5 kubernetes_jq_query: jq query: kubectl get resourcequotas | jq  
+''.items[] | {name: .metadata.name, spec: .spec, status: .status}''             
+(namespace=app-g, label_selector=, field_selector=)                             
+Running tool #6 kubernetes_jq_query: jq query: kubectl get limitranges | jq     
+''.items[] | {name: .metadata.name, spec: .spec}'' (namespace=app-g,            
+label_selector=, field_selector=)                                               
+  Finished #3 with status success in 0.11s, output length: 2,489 characters (79 
+lines) - /show 3 to view contents                                               
+The AI requested 4 tool call(s).                                                
+  Finished #4 with status success in 0.11s, output length: 2,688 characters (85 
+lines) - /show 4 to view contents                                               
+  Finished #6 with status success in 0.47s, output length: 259 characters (14   
+lines) - /show 6 to view contents                                               
+  Finished #5 with status success in 0.73s, output length: 262 characters (14   
+lines) - /show 5 to view contents                                               
+                                                                                
+LLM iteration cost: $0.016385 | Tokens: 29884 prompt + 404 completion = 30288   
+total                                                                           
+Running tool #7 oc_get_yaml: oc get -o yaml configmap api-g-code -n app-g       
+Running tool #8 oc_logs: oc logs load-g-56fbc7dd96-bhsl2 -n app-g               
+Running tool #9 kubernetes_jq_query: jq query: kubectl get nodes | jq ''.items[]
+| {name: .metadata.name, alloc: .status.allocatable.cpu}'' (namespace=None,     
+label_selector=, field_selector=)                                               
+  Finished #7 with status success in 0.09s, output length: 2,236 characters (34 
+lines) - /show 7 to view contents                                               
+The AI requested 3 tool call(s).                                                
+  Finished #8 with status success in 0.09s, output length: 12,543 characters    
+(274 lines) - /show 8 to view contents                                          
+  Finished #9 with status success in 0.46s, output length: 401 characters (23   
+lines) - /show 9 to view contents                                               
+                                                                                
+LLM iteration cost: $0.026147 | Tokens: 37710 prompt + 359 completion = 38069   
+total                                                                           
+Running tool #10 bash: kubectl set resources deployment/api-g -n app-g -c api   
+--requests=cpu=500m --limits=cpu=1                                              
+Executing bash command: kubectl set resources deployment/api-g -n app-g -c api  
+--requests=cpu=500m --limits=cpu=1                                              
+  Finished #10 with status success in 0.09s, output length: 141 characters (2   
+lines) - /show 10 to view contents                                              
+The AI requested 1 tool call(s).                                                
+                                                                                
+LLM iteration cost: $0.006580 | Tokens: 38300 prompt + 133 completion = 38433   
+total                                                                           
+Running tool #11 bash: kubectl rollout status deployment/api-g -n app-g         
+--timeout=120s                                                                  
+Executing bash command: kubectl rollout status deployment/api-g -n app-g        
+--timeout=120s                                                                  
+  Finished #11 with status success in 0.05s, output length: 106 characters (2   
+lines) - /show 11 to view contents                                              
+The AI requested 1 tool call(s).                                                
+                                                                                
+LLM iteration cost: $0.006079 | Tokens: 38622 prompt + 144 completion = 38766   
+total                                                                           
+Running tool #12 bash: sleep 20; kubectl logs -n app-g -l app=load-g --tail=15  
+--since=15s | tail -30                                                          
+  Tool 'bash' requires approval: Command requires approval. Segment(s) not in   
+allow list: 'sleep 20'                                                          
+The AI requested 1 tool call(s).                                                
+                                                                                
+LLM iteration cost: $0.006276 | Tokens: 39054 prompt + 133 completion = 39187   
+total                                                                           
+Running tool #13 bash: kubectl logs -n app-g -l app=load-g --tail=10 --since=15s
+Executing bash command: kubectl logs -n app-g -l app=load-g --tail=10           
+--since=15s                                                                     
+  Finished #13 with status success in 0.11s, output length: 1,297 characters (41
+lines) - /show 13 to view contents                                              
+The AI requested 1 tool call(s).                                                
+                                                                                
+LLM iteration cost: $0.012974 | Tokens: 39964 prompt + 679 completion = 40643   
+total                                                                           
+AI: Awaria naprawiona. latency_ms w load-g spadło z ok. 450–1900 ms do ok. 20–60 ms.
+
+Zmiana w deployment/api-g, kontener api:                                        
+
+                               
+                 przed   po    
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
+  limits.cpu     50m     1     
+  requests.cpu   50m     500m  
+                               
+
+Pamięci nie zmieniałem (limit 128Mi, request 64Mi). Rollout zakończył się       
+poprawnie.                                                                      
+
+Dlaczego 1 CPU:                                                                 
+
+ • Żądanie zużywa ok. 20 ms CPU. Limit 50m daje 5 ms CPU na 100 ms okresu CFS,  
+   więc jedno żądanie rozciągało się na kilka okresów.                          
+ • Cztery repliki load-g wysyłają żądania bez przerwy, więc jednocześnie        
+   obsługiwane są ok. 4 żądania.                                                
+ • server.py używa ThreadingHTTPServer w Pythonie, więc GIL ogranicza proces do 
+   mniej więcej jednego rdzenia. Limit 1 CPU wystarcza i nie ma sensu dawać     
+   więcej.                                                                      
+ • Węzły mają po 4 CPU alokowalne, więc request 500m się mieści. Nie ma         
+   ResourceQuota ani LimitRange w app-g.                                        
+
+Do uzupełnienia:                                                                
+
+ • Zmieniłem deployment przez kubectl set resources. Jeśli manifest jest w Git  
+   albo w ArgoCD/Helm, popraw tam te same wartości. Inaczej kolejny apply       
+   przywróci 50m.                                                               
+ • Nie sprawdzałem metryk throttlingu CFS po zmianie. Poprawę widać tylko w     
+   logach load-g.                                                               
+ • Przy większym ruchu jeden pod nie wystarczy, bo ok. 50 req/s to jego limit   
+   przy 20 ms CPU na żądanie. Wtedy zwiększ replicas w api-g.                   
+
+💰 Total Cost: $0.150870
+Tokens: 273,968 prompt + 2,753 completion = 276,721 total

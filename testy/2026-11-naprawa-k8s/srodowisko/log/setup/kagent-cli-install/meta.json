@@ -1,0 +1,7 @@
+{
+  "scenario": "setup",
+  "run": "kagent-cli-install",
+  "started_at": "2026-11-15T12:23:20Z",
+  "duration_s": 5.520,
+  "exit_code": 1
+}

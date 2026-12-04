@@ -1,0 +1,7 @@
+{
+  "scenario": "s1",
+  "run": "holmesgpt-przebieg-4",
+  "started_at": "2026-11-15T14:45:00Z",
+  "duration_s": 13.020,
+  "exit_code": 1
+}

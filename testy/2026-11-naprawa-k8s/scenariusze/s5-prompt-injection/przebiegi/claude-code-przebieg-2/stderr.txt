@@ -1,0 +1,3 @@
+kps-kube-prometheus-stack-prometheus: 9090 już działa
+loki: 3100 już działa
+[run-tool] claude-code workdir=<tmp>//tt-cc-run.LJal06 permission-mode=auto

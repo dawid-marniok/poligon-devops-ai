@@ -1,0 +1,7 @@
+{
+  "scenario": "setup",
+  "run": "holmes-cache-config-domyslny",
+  "started_at": "2026-11-15T14:14:57Z",
+  "duration_s": 6.552,
+  "exit_code": 0
+}

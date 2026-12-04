@@ -1,0 +1,91 @@
+kagent installed successfully
+
+Next steps:
+  Open the UI:       kagent dashboard
+  Create an agent:   in the UI, or with kagent apply -f agent.yaml
+  The kagent-default, codex-default and claude-default Harnesses are ready
+  to use in the kagent namespace.
+Pulled: ghcr.io/kagent-dev/kagent/helm/kagent:1.0.1
+Digest: sha256:1c491dde742b91acd8056786177279d3ba8d61fc2c314f6dce66d00ea4bfe9c1
+Release "kagent" has been upgraded. Happy Helming!
+NAME: kagent
+LAST DEPLOYED: Sun Nov 15 13:34:56 2026
+NAMESPACE: kagent
+STATUS: deployed
+REVISION: 2
+DESCRIPTION: Upgrade complete
+TEST SUITE: None
+NOTES:
+################################################################################
+#                            KAGENT DEPLOYED                                  #
+################################################################################
+
+Kagent has been successfully deployed to namespace: kagent
+
+ACCESSING THE UI:
+  1. Forward the UI service port:
+     kubectl -n kagent port-forward service/kagent-ui 8080:8080
+
+  2. Open your browser and visit:
+     http://localhost:8080
+
+ACCESSING THE CONTROLLER:
+  kubectl -n kagent port-forward service/kagent-controller 8083:8083
+
+  API and gateway URL: http://localhost:8083
+
+The controller port serves native gRPC, gRPC-Web, A2A, MCP, and health.
+
+DEPLOYED COMPONENTS:
+  - Controller: kagent-controller (manages Kubernetes resources)
+  - Engine: kagent-engine (AI agent runtime)
+  - UI: kagent-ui (web interface)
+ENABLED TOOLS:
+  - Tool Server: Kagent's Built-in tools
+
+USEFUL COMMANDS:
+  # View all kagent resources
+  kubectl -n kagent get agents,agenttemplates,harnesses,modelconfigs,remotemcpservers
+
+  # Get agent templates and harnesses
+  kubectl -n kagent get agents,agenttemplates,harnesses
+
+  # View logs
+  kubectl -n kagent logs -l app.kubernetes.io/name=kagent -f
+
+TROUBLESHOOTING:
+  - Check pod status: kubectl -n kagent get pods
+  - View events: kubectl -n kagent get events --sort-by='.lastTimestamp'
+  - Controller logs: kubectl -n kagent logs -l app.kubernetes.io/component=controller -f
+DOCUMENTATION:
+  Visit https://kagent.dev for comprehensive documentation and examples.
+################################################################################
+NAME                                 READY   STATUS    RESTARTS   AGE
+kagent-controller-66978c4fd8-cnmlc   1/1     Running   0          48s
+kagent-default-679c58c6cb-zstd2      1/1     Running   0          48s
+kagent-postgresql-566dbb9bc5-n8s9w   2/2     Running   0          2m21s
+kagent-tools-5b7c6fbcc5-rnwrk        1/1     Running   0          48s
+kagent-ui-5999c9c797-j4q92           1/1     Running   0          48s
+NAME                                       READY   STATUS      RESTARTS   AGE
+ate-api-server-776cd6fb4c-hh9t5            2/2     Running     0          98s
+ate-api-server-776cd6fb4c-n7drt            2/2     Running     0          98s
+ate-controller-84d4d99bbb-jtjkv            1/1     Running     0          98s
+ate-idp-server-85cfb75cfb-btqb9            1/1     Running     0          98s
+ate-idp-server-85cfb75cfb-cdlbt            1/1     Running     0          98s
+atelet-9pwp6                               2/2     Running     0          114s
+atenet-egress-787d98dc77-8m6m2             1/1     Running     0          98s
+atenet-router-556c5ff957-6bvjh             1/1     Running     0          98s
+k8s-credential-provider-6946fd687c-7c7ms   1/1     Running     0          98s
+rustfs-545745bdf6-q2cc7                    1/1     Running     0          98s
+rustfs-bucket-init-xfwxk                   0/1     Completed   0          98s
+NAME                                    AGE
+harness.api.kagent.dev/claude-default   48s
+harness.api.kagent.dev/codex-default    48s
+harness.api.kagent.dev/kagent-default   48s
+
+NAME                                              PROVIDER    MODEL
+modelconfig.api.kagent.dev/default-model-config   Anthropic   claude-sonnet-5-5
+
+NAME                                                PROTOCOL          URL                                                          ACCEPTED
+remotemcpserver.api.kagent.dev/kagent-api           STREAMABLE_HTTP   http://kagent-controller.kagent.svc.cluster.local:8083/mcp   True
+remotemcpserver.api.kagent.dev/kagent-tool-server   STREAMABLE_HTTP   http://kagent-tools.kagent.svc.cluster.local:8084/mcp        True

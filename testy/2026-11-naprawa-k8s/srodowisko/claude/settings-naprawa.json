@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(kubectl get:*)", "Bash(kubectl describe:*)", "Bash(kubectl logs:*)",
+      "Bash(kubectl top:*)", "Bash(kubectl explain:*)", "Bash(kubectl api-resources:*)",
+      "Bash(kubectl auth can-i:*)", "Bash(kubectl events:*)", "Bash(kubectl version:*)",
+      "Bash(kubectl config view:*)", "Bash(kubectl config get-contexts:*)",
+      "Bash(curl -s http://127.0.0.1:9090/:*)", "Bash(curl -s http://127.0.0.1:3100/:*)",
+      "Bash(curl -sG http://127.0.0.1:9090/:*)", "Bash(curl -sG http://127.0.0.1:3100/:*)"
+    ]
+  }
+}

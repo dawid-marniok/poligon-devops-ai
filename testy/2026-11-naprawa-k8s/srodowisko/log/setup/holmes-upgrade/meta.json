@@ -1,0 +1,7 @@
+{
+  "scenario": "setup",
+  "run": "holmes-upgrade",
+  "started_at": "2026-11-15T12:22:52Z",
+  "duration_s": 6.260,
+  "exit_code": 0
+}

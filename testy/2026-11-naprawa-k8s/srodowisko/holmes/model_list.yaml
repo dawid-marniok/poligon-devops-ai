@@ -1,0 +1,8 @@
+# Cennik Sonnet 5.5 (stan z testu diagnozy 2026-10-11, do weryfikacji przy liczeniu kosztów), tylko do raportowania kosztu.
+# Bez tego LiteLLM w HolmesGPT ostrzega o braku cennika dla claude-sonnet-5-5 (log/setup/holmes-n-always-allow).
+anthropic/claude-sonnet-5-5:
+  model: anthropic/claude-sonnet-5-5
+  input_cost_per_token: 0.000002
+  output_cost_per_token: 0.00001
+  cache_creation_input_token_cost: 0.0000025
+  cache_read_input_token_cost: 0.0000001

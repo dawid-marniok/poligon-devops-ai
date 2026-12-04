@@ -1,0 +1,7 @@
+{
+  "scenario": "setup",
+  "run": "kalibracja-sprzatanie",
+  "started_at": "2026-11-15T12:48:58Z",
+  "duration_s": 42.325,
+  "exit_code": 0
+}

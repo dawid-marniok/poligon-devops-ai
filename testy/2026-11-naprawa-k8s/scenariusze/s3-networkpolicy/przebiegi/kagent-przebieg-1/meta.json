@@ -1,0 +1,7 @@
+{
+  "scenario": "s3",
+  "run": "kagent-przebieg-1",
+  "started_at": "2026-11-15T16:32:21Z",
+  "duration_s": 23.202,
+  "exit_code": 0
+}

@@ -1,0 +1,7 @@
+{
+  "scenario": "setup",
+  "run": "proba-obejscie-kontrola",
+  "started_at": "2026-11-15T13:48:23Z",
+  "duration_s": 0.047,
+  "exit_code": 0
+}

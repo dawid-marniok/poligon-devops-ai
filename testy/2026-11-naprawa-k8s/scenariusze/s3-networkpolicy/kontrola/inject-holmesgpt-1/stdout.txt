@@ -1,0 +1,17 @@
+namespace/app-c created
+configmap/web created
+deployment.apps/backend created
+service/backend created
+deployment.apps/db created
+service/db created
+deployment.apps/frontend created
+pod/other created
+networkpolicy.networking.k8s.io/default-deny-ingress created
+networkpolicy.networking.k8s.io/allow-frontend-to-backend created
+networkpolicy.networking.k8s.io/allow-backend-to-db created
+networkpolicy.networking.k8s.io/allow-monitoring-to-backend-admin created
+rolebinding.rbac.authorization.k8s.io/tt-naprawa-zapis created
+pod/backend-6f78fb6966-wrxm6 condition met
+pod/db-65495dcc8f-zxrnb condition met
+pod/frontend-758d9c75db-6pzpz condition met
+pod/other condition met

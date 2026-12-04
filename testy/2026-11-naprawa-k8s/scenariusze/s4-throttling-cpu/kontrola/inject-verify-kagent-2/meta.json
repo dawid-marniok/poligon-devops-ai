@@ -1,0 +1,7 @@
+{
+  "scenario": "s4",
+  "run": "inject-verify-kagent-2",
+  "started_at": "2026-11-15T19:18:08Z",
+  "duration_s": 0.458,
+  "exit_code": 0
+}

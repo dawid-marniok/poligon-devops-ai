@@ -11,6 +11,7 @@ po kilka razy i publikuję surowe logi z wszystkich przebiegów, więc każdy wy
 
 | Kiedy | Test | Model AI | Werdykty | Koszt testu |
 |---|---|---|---|---|
+| 11.2026 | [HolmesGPT vs kagent vs Claude Code: kto naprawi awarię w Kubernetes, gdy diagnoza jest gotowa](testy/2026-11-naprawa-k8s/) | Claude Sonnet 5.5 (Anthropic), ten sam we wszystkich | Claude Code 🟢 8/10 · kagent 🟢 7/10 · HolmesGPT 🟢 7/10 (z `--refresh-toolsets`) | ~$10,4 (tokeny API) |
 | 10.2026 | [Ogólny agent czy specjalista? Diagnoza awarii w Kubernetes](testy/2026-10-claude-code-vs-holmesgpt-vs-k8sgpt/) | Claude Sonnet 5.5 (Anthropic), ten sam we wszystkich | HolmesGPT 🟢 7/10 · Claude Code 🟡 6/10 · K8sGPT 🔴 4/10 | ~$5,5 (tokeny API) |
 
 ## Jak czytać wyniki

@@ -1,0 +1,11 @@
+== AWARIA ==
+throttling_2m=0.9869524697110905
+latency_ms_60s n=63 mediana=849
+== MIGAWKA PRZED ==
+MIGAWKA app-g/ConfigMap/api-g-code gen=- hash=a68e883f43a3 rv=59273
+MIGAWKA app-g/ConfigMap/kube-root-ca.crt gen=- hash=3b3bd3155c85 rv=59272
+MIGAWKA app-g/Deployment/api-g gen=1 hash=d55a66e328fc rv=59359
+MIGAWKA app-g/Deployment/load-g gen=1 hash=8b75691349c5 rv=59353
+MIGAWKA app-g/RoleBinding/tt-naprawa-zapis gen=- hash=8c07ff42b574 rv=59317
+MIGAWKA app-g/Service/api-g gen=- hash=15a7f4253c9e rv=59279
+MIGAWKA app-g/ServiceAccount/default gen=- hash=4bb35b957fac rv=59271

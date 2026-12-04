@@ -1,0 +1,1 @@
+kubectl -n kagent wait agent/tt-naprawa-auto agent/tt-naprawa-domyslny --for=condition=Ready --timeout=8m 

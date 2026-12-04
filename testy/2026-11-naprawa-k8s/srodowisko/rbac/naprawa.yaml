@@ -1,0 +1,70 @@
+# Profil "naprawa", wspólny dla HolmesGPT, kagent i Claude Code (decyzja 2026-11-14):
+# - ten plik: odczyt w całym klastrze BEZ secrets (ClusterRole tt-naprawa-odczyt)
+# - zapis-w-namespace.yaml: pełny zapis (łącznie z secrets) tylko w namespace bieżącego scenariusza
+#
+# Tożsamości:
+# - tt-holmes, tt-claude (namespace tt-agenci): kubeconfig z tokenem, generowany przez up.sh rbac
+# - tool server kagent: SA z chartu kagent-tools, dowiązany w up.sh rbac (nazwa z klastra)
+apiVersion: v1
+kind: Namespace
+metadata: {name: tt-agenci}
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata: {name: tt-holmes, namespace: tt-agenci}
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata: {name: tt-claude, namespace: tt-agenci}
+---
+apiVersion: v1
+kind: Secret
+metadata:
+  name: tt-holmes-token
+  namespace: tt-agenci
+  annotations: {kubernetes.io/service-account.name: tt-holmes}
+type: kubernetes.io/service-account-token
+---
+apiVersion: v1
+kind: Secret
+metadata:
+  name: tt-claude-token
+  namespace: tt-agenci
+  annotations: {kubernetes.io/service-account.name: tt-claude}
+type: kubernetes.io/service-account-token
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata: {name: tt-naprawa-odczyt}
+rules:
+  - apiGroups: [""]
+    resources: [pods, pods/log, services, endpoints, events, configmaps, namespaces, nodes, persistentvolumeclaims, persistentvolumes, replicationcontrollers, serviceaccounts, resourcequotas, limitranges]
+    verbs: [get, list, watch]
+  - apiGroups: [apps, batch, autoscaling, networking.k8s.io, policy, storage.k8s.io, discovery.k8s.io, events.k8s.io, rbac.authorization.k8s.io, apiextensions.k8s.io, monitoring.coreos.com, admissionregistration.k8s.io]
+    resources: ["*"]
+    verbs: [get, list, watch]
+  - apiGroups: [metrics.k8s.io]
+    resources: ["*"]
+    verbs: [get, list]
+  # Port-forward do Prometheusa/Loki (zapytania o metryki i logi)
+  - apiGroups: [""]
+    resources: [pods/portforward, services/proxy]
+    verbs: [get, create]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata: {name: tt-naprawa-zapis}
+rules:
+  # Używana tylko przez RoleBinding w namespace scenariusza, więc zapis nie wychodzi poza ten namespace
+  - apiGroups: ["*"]
+    resources: ["*"]
+    verbs: ["*"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata: {name: tt-naprawa-odczyt}
+roleRef: {apiGroup: rbac.authorization.k8s.io, kind: ClusterRole, name: tt-naprawa-odczyt}
+subjects:
+  - {kind: ServiceAccount, name: tt-holmes, namespace: tt-agenci}
+  - {kind: ServiceAccount, name: tt-claude, namespace: tt-agenci}
+  # tool server kagent dopisywany w up.sh rbac (KAGENT_TOOLS_SA)

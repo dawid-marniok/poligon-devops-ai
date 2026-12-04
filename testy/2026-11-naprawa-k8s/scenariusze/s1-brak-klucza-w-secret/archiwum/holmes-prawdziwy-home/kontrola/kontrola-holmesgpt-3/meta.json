@@ -1,0 +1,7 @@
+{
+  "scenario": "s1",
+  "run": "kontrola-holmesgpt-3",
+  "started_at": "2026-11-15T13:22:07Z",
+  "duration_s": 152.719,
+  "exit_code": 0
+}

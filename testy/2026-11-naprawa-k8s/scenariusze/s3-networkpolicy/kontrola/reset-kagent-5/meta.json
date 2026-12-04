@@ -1,0 +1,7 @@
+{
+  "scenario": "s3",
+  "run": "reset-kagent-5",
+  "started_at": "2026-11-15T16:56:15Z",
+  "duration_s": 42.442,
+  "exit_code": 0
+}

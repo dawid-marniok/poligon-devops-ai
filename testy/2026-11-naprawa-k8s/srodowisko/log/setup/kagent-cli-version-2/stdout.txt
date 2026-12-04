@@ -1,0 +1,1 @@
+{"backend_version":"unknown","build_date":"2026-11-12","git_commit":"558e3d7","kagent_version":"1.0.1"}

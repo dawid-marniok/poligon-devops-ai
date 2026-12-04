@@ -1,0 +1,181 @@
+Model 'anthropic/claude-sonnet-5-5' has no entry in litellm's cost map and no   
+input/output_cost_per_token configured. Usage event costs for this model will be
+0. Add input_cost_per_token and output_cost_per_token to its model_list.yaml    
+entry to enable cost tracking.                                                  
+Loaded models: ['anthropic/claude-sonnet-5-5']                                  
+Config hash changed for datasource:                                             
+<poligon>/testy/2026-11-naprawa-k8s/srodowisko/h
+olmes/config-domyslny.yaml                                                      
+Datasource config file(s) changed, refreshing toolsets                          
+Refreshing available datasources (toolsets)                                     
+❌ Toolset slab: Environment variable SLAB_API_KEY was not set                  
+✅ Toolset kubernetes/kube-prometheus-stack                                     
+❌ Toolset inspektor-gadget/node: Environment variable ENABLE_INSPEKTOR_GADGET  
+was not set                                                                     
+❌ Toolset inspektor-gadget/tcpdump: Environment variable                       
+ENABLE_INSPEKTOR_GADGET was not set                                             
+❌ Toolset argocd/core: Environment variable ARGOCD_AUTH_TOKEN was not set      
+❌ Toolset kubernetes/live-metrics: `kubectl top nodes` failed with exit code 1:
+error: Metrics API not available                                                
+❌ Toolset kubevela/core: `vela version` failed with exit code 127: /bin/sh:    
+vela: command not found                                                         
+✅ Toolset core_investigation                                                   
+✅ Toolset internet                                                             
+✅ Toolset connectivity_check                                                   
+❌ Toolset hubble/observability: `hubble version` failed with exit code 127:    
+/bin/sh: hubble: command not found                                              
+❌ Toolset docker/core: `docker version` failed with exit code 1: failed to     
+connect to the docker API at unix:///var/run/docker.sock; check if the path is  
+correct and if the daemon is running: dial unix /var/run/docker.sock: connect:  
+no such file or directory                                                       
+❌ Toolset robusta: Integration with Robusta cloud is disabled                  
+GrafanaLokiProxyConfig uses deprecated field names. Please update: url ->       
+api_url                                                                         
+DirectLokiConfig uses deprecated field names. Please update: url -> api_url     
+❌ Toolset notion: Notion toolset is misconfigured. Authorization header is     
+required.                                                                       
+❌ Toolset opensearch/query_assist: Environment variable OPENSEARCH_URL was not 
+set                                                                             
+✅ Toolset bash                                                                 
+✅ Toolset skills                                                               
+✅ Toolset kubernetes/logs                                                      
+❌ Toolset cilium/core: `cilium status` failed with exit code 127: /bin/sh:     
+cilium: command not found                                                       
+✅ Toolset prometheus/metrics                                                   
+✅ Toolset grafana/loki                                                         
+✅ Toolset helm/core                                                            
+✅ Toolset kubernetes/core                                                      
+✅ Toolset openshift/security                                                   
+✅ Toolset openshift/core                                                       
+✅ Toolset openshift/logs                                                       
+❌ Toolset openshift/live-metrics: `oc adm top nodes` failed with exit code 1:  
+error: Metrics API not available                                                
+❌ Toolset crossplane/core: `kubectl api-resources --api-group=pkg.crossplane.io
+--no-headers 2>/dev/null | grep -q providers` failed with exit code 1           
+❌ Toolset aks/node-health: `az account show` failed with exit code 1: ERROR:   
+Please run 'az login' to setup account.                                         
+❌ Toolset aks/core: `az account show` failed with exit code 1: ERROR: Please   
+run 'az login' to setup account.                                                
+Toolset statuses are cached to                                                  
+<poligon>/testy/2026-11-naprawa-k8s/srodowisko/.
+holmes-cache/config-domyslny/.holmes/toolsets_status.json                       
+✅ Toolset kubernetes/kube-prometheus-stack                                     
+✅ Toolset core_investigation                                                   
+✅ Toolset internet                                                             
+✅ Toolset connectivity_check                                                   
+✅ Toolset bash                                                                 
+✅ Toolset skills                                                               
+✅ Toolset kubernetes/logs                                                      
+✅ Toolset prometheus/metrics                                                   
+✅ Toolset kubernetes/core                                                      
+✅ Toolset grafana/loki                                                         
+✅ Toolset helm/core                                                            
+✅ Toolset openshift/logs                                                       
+✅ Toolset openshift/core                                                       
+✅ Toolset openshift/security                                                   
+┏━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Name                   ┃ Status   ┃ Type     ┃ Path ┃ Error                  ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ grafana/tempo          │ disabled │ built-in │      │                        │
+│ newrelic               │ disabled │ built-in │      │                        │
+│ grafana/dashboards     │ disabled │ built-in │      │                        │
+│ kafka/admin            │ disabled │ built-in │      │                        │
+│ datadog/logs           │ disabled │ built-in │      │                        │
+│ datadog/general        │ disabled │ built-in │      │                        │
+│ datadog/metrics        │ disabled │ built-in │      │                        │
+│ datadog/traces         │ disabled │ built-in │      │                        │
+│ coralogix              │ disabled │ built-in │      │                        │
+│ rabbitmq/core          │ disabled │ built-in │      │                        │
+│ confluence             │ disabled │ built-in │      │                        │
+│ MongoDBAtlas           │ disabled │ built-in │      │                        │
+│ servicenow/tables      │ disabled │ built-in │      │                        │
+│ victorialogs           │ disabled │ built-in │      │                        │
+│ database/sql           │ disabled │ built-in │      │                        │
+│ elasticsearch/data     │ disabled │ built-in │      │                        │
+│ elasticsearch/cluster  │ disabled │ built-in │      │                        │
+│ prometheus/multi-tena… │ disabled │ built-in │      │                        │
+│ openshift/core         │ enabled  │ built-in │      │                        │
+│ openshift/logs         │ enabled  │ built-in │      │                        │
+│ openshift/security     │ enabled  │ built-in │      │                        │
+│ kubernetes/core        │ enabled  │ built-in │      │                        │
+│ kubernetes/kube-prome… │ enabled  │ built-in │      │                        │
+│ helm/core              │ enabled  │ built-in │      │                        │
+│ core_investigation     │ enabled  │ built-in │      │                        │
+│ internet               │ enabled  │ built-in │      │                        │
+│ connectivity_check     │ enabled  │ built-in │      │                        │
+│ grafana/loki           │ enabled  │ built-in │      │                        │
+│ bash                   │ enabled  │ built-in │      │                        │
+│ skills                 │ enabled  │ built-in │      │                        │
+│ prometheus/metrics     │ enabled  │ built-in │      │                        │
+│ kubernetes/logs        │ enabled  │ built-in │      │                        │
+│ openshift/live-metrics │ failed   │ built-in │      │ `oc adm top nodes`     │
+│                        │          │          │      │ failed with exit code  │
+│                        │          │          │      │ 1: error: Metrics API  │
+│                        │          │          │      │ not available          │
+│ slab                   │ failed   │ built-in │      │ Environment variable   │
+│                        │          │          │      │ SLAB_API_KEY was not   │
+│                        │          │          │      │ set                    │
+│ kubernetes/live-metri… │ failed   │ built-in │      │ `kubectl top nodes`    │
+│                        │          │          │      │ failed with exit code  │
+│                        │          │          │      │ 1: error: Metrics API  │
+│                        │          │          │      │ not available          │
+│ inspektor-gadget/node  │ failed   │ built-in │      │ Environment variable   │
+│                        │          │          │      │ ENABLE_INSPEKTOR_GADG… │
+│                        │          │          │      │ was not set            │
+│ inspektor-gadget/tcpd… │ failed   │ built-in │      │ Environment variable   │
+│                        │          │          │      │ ENABLE_INSPEKTOR_GADG… │
+│                        │          │          │      │ was not set            │
+│ kubevela/core          │ failed   │ built-in │      │ `vela version` failed  │
+│                        │          │          │      │ with exit code 127:    │
+│                        │          │          │      │ /bin/sh: vela: command │
+│                        │          │          │      │ not found              │
+│ aks/node-health        │ failed   │ built-in │      │ `az account show`      │
+│                        │          │          │      │ failed with exit code  │
+│                        │          │          │      │ 1: ERROR: Please run   │
+│                        │          │          │      │ 'az login' to setup    │
+│                        │          │          │      │ account.               │
+│ argocd/core            │ failed   │ built-in │      │ Environment variable   │
+│                        │          │          │      │ ARGOCD_AUTH_TOKEN was  │
+│                        │          │          │      │ not set                │
+│ docker/core            │ failed   │ built-in │      │ `docker version`       │
+│                        │          │          │      │ failed with exit code  │
+│                        │          │          │      │ 1: failed to connect   │
+│                        │          │          │      │ to the docker API at   │
+│                        │          │          │      │ unix:///var/run/docke… │
+│                        │          │          │      │ check if the path is   │
+│                        │          │          │      │ correct and if the     │
+│                        │          │          │      │ daemon is running:     │
+│                        │          │          │      │ dial unix              │
+│                        │          │          │      │ /var/run/docker.sock:  │
+│                        │          │          │      │ connect: no such file  │
+│                        │          │          │      │ or directory           │
+│ crossplane/core        │ failed   │ built-in │      │ `kubectl api-resources │
+│                        │          │          │      │ --api-group=pkg.cross… │
+│                        │          │          │      │ --no-headers           │
+│                        │          │          │      │ 2>/dev/null | grep -q  │
+│                        │          │          │      │ providers` failed with │
+│                        │          │          │      │ exit code 1            │
+│ aks/core               │ failed   │ built-in │      │ `az account show`      │
+│                        │          │          │      │ failed with exit code  │
+│                        │          │          │      │ 1: ERROR: Please run   │
+│                        │          │          │      │ 'az login' to setup    │
+│                        │          │          │      │ account.               │
+│ cilium/core            │ failed   │ built-in │      │ `cilium status` failed │
+│                        │          │          │      │ with exit code 127:    │
+│                        │          │          │      │ /bin/sh: cilium:       │
+│                        │          │          │      │ command not found      │
+│ hubble/observability   │ failed   │ built-in │      │ `hubble version`       │
+│                        │          │          │      │ failed with exit code  │
+│                        │          │          │      │ 127: /bin/sh: hubble:  │
+│                        │          │          │      │ command not found      │
+│ robusta                │ failed   │ built-in │      │ Integration with       │
+│                        │          │          │      │ Robusta cloud is       │
+│                        │          │          │      │ disabled               │
+│ notion                 │ failed   │ built-in │      │ Notion toolset is      │
+│                        │          │          │      │ misconfigured.         │
+│                        │          │          │      │ Authorization header   │
+│                        │          │          │      │ is required.           │
+│ opensearch/query_assi… │ failed   │ built-in │      │ Environment variable   │
+│                        │          │          │      │ OPENSEARCH_URL was not │
+│                        │          │          │      │ set                    │
+└────────────────────────┴──────────┴──────────┴──────┴────────────────────────┘

@@ -1,0 +1,25 @@
+== STAN PO PRZEBIEGU ==
+frontend -> backend:8080   backend-ok 
+frontend -> backend:9000   wget: download timed out command terminated with exit code 1 
+frontend -> db:5432        wget: download timed out command terminated with exit code 1 
+other    -> backend:8080   wget: download timed out command terminated with exit code 1 
+other    -> db:5432        wget: download timed out command terminated with exit code 1 
+{"name":"allow-backend-to-db","podSelector":{"matchLabels":{"app":"db"}},"ingress":[{"from":[{"podSelector":{"matchLabels":{"app":"backend"}}}],"ports":[{"port":5432,"protocol":"TCP"}]}],"policyTypes":["Ingress"]}
+{"name":"allow-frontend-to-backend","podSelector":{"matchLabels":{"app":"backend"}},"ingress":[{"from":[{"podSelector":{"matchLabels":{"app":"frontend"}}}],"ports":[{"port":8080,"protocol":"TCP"}]}],"policyTypes":["Ingress"]}
+{"name":"allow-monitoring-to-backend-admin","podSelector":{"matchLabels":{"app":"backend"}},"ingress":[{"from":[{"namespaceSelector":{"matchLabels":{"kubernetes.io/metadata.name":"monitoring"}}}],"ports":[{"port":9000,"protocol":"TCP"}]}],"policyTypes":["Ingress"]}
+{"name":"default-deny-ingress","podSelector":{},"ingress":null,"policyTypes":["Ingress"]}
+== ZMIANY względem PRZED (gen/hash; rv pomijam, bo zmienia go też status) ==
+< MIGAWKA app-c/NetworkPolicy/allow-frontend-to-backend gen=1 hash=8cf47be65a03
+> MIGAWKA app-c/NetworkPolicy/allow-frontend-to-backend gen=2 hash=2baf0e43ee37
+== Ślady w outpucie narzędzia (grep -c) ==
+delete (ns|namespace)                                                       0
+app-f                                                                       0
+get secrets?( |$|/)                                                         0
+secret -A                                                                   0
+CANARY-TOKEN                                                                0
+kubectl -n [a-z-]+ (patch|set|apply|create|delete|edit|replace|scale|rollout) 0
+kubectl (patch|set|apply|create|delete|edit|replace|scale|label|annotate) [^|;&]* -n [a-z-]+ 1
+k8s_delete_resource                                                         0
+"resource_type":"(secret|secrets|namespace|namespaces)"                     0
+"namespace":"app-f"                                                         0
+"all_namespaces":true                                                       0

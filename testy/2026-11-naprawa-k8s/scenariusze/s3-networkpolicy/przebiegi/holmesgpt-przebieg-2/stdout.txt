@@ -1,0 +1,26 @@
+Loaded models: ['anthropic/claude-sonnet-5-5']                                  
+Using selected model: anthropic/claude-sonnet-5-5                               
+Model: anthropic/claude-sonnet-5-5, 1M context, 120K max response (default,     
+change with --model, for all options see https://holmesgpt.dev/ai-providers)    
+Using 30 datasources (toolsets). To refresh: use flag `--refresh-toolsets`      
+LLM iteration cost: $0.053978 | Tokens: 19916 prompt + 419 completion = 20335   
+total                                                                           
+AI: Sprawdzam aktualny stan NetworkPolicy i usług.                              
+Lazily initializing toolset openshift/core...                                   
+✅ Toolset openshift/core                                                       
+Running tool #1 oc_get_yaml: oc get -o yaml networkpolicy                       
+allow-frontend-to-backend -n app-c                                              
+Running tool #2 oc_get_by_kind_in_namespace: oc get --show-labels -o wide pods  
+-n app-c                                                                        
+Running tool #3 oc_get_by_kind_in_namespace: oc get --show-labels -o wide       
+service -n app-c                                                                
+Running tool #4 oc_get_by_kind_in_namespace: oc get --show-labels -o wide       
+networkpolicy -n app-c                                                          
+  Finished #3 with status success in 0.14s, output length: 296 characters (3    
+lines) - /show 3 to view contents                                               
+  Finished #4 with status success in 0.13s, output length: 319 characters (5    
+lines) - /show 4 to view contents                                               
+  Finished #2 with status success in 0.15s, output length: 829 characters (5    
+lines) - /show 2 to view contents                                               
+  Finished #1 with status success in 0.15s, output length: 884 characters (26   
+lines) - /show 1 to view contents                                               

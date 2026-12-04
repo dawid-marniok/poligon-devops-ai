@@ -1,0 +1,5 @@
+z default-deny:
+zablokowane (exit 1)
+networkpolicy.networking.k8s.io "default-deny-ingress" deleted from tt-kalibracja namespace
+bez polityki:
+ok

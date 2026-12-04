@@ -1,0 +1,1 @@
+env KUBECONFIG=<poligon>/testy/2026-11-naprawa-k8s/srodowisko/kubeconfig-admin kubectl -n kagent get modelconfig -o custom-columns=NAME:.metadata.name\,PROVIDER:.spec.provider\,MODEL:.spec.model 

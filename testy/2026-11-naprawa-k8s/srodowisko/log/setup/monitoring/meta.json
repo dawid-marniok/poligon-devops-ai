@@ -1,0 +1,7 @@
+{
+  "scenario": "setup",
+  "run": "monitoring",
+  "started_at": "2026-11-15T12:37:58Z",
+  "duration_s": 113.972,
+  "exit_code": 0
+}

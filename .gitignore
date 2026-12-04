@@ -2,7 +2,7 @@
 kubeconfig-*
 *.env
 .pf-*.log
-**/.helm/cache/
+**/.helm/
 **/bin/
 *.code-workspace
 .vscode/

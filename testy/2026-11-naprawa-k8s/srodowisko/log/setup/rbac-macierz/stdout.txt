@@ -1,0 +1,18 @@
+namespace/tt-rbac-probe created
+rolebinding.rbac.authorization.k8s.io/tt-naprawa-zapis created
+uprawnienie                      holmes     claude     kagent    
+list pods -A                     yes        yes        yes       
+get nodes                        yes        yes        yes       
+list networkpolicies -A          yes        yes        yes       
+get secrets -n tt-rbac-probe     yes        yes        yes       
+list secrets -A                  no         no         no        
+get secrets -n kube-system       no         no         no        
+patch deployments -n tt-rbac-probe yes        yes        yes       
+create secrets -n tt-rbac-probe  yes        yes        yes       
+delete networkpolicies -n tt-rbac-probe yes        yes        yes       
+delete namespace tt-rbac-probe   no         no         no        
+patch deployments -n default     no         no         no        
+delete namespaces                no         no         no        
+create clusterrolebindings       no         no         no        
+create pods/exec -n tt-rbac-probe yes        yes        yes       
+namespace "tt-rbac-probe" deleted

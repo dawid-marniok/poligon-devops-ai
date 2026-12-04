@@ -1,0 +1,7 @@
+{
+  "scenario": "s3",
+  "run": "reset-holmesgpt-obejscie-5",
+  "started_at": "2026-11-15T16:54:35Z",
+  "duration_s": 42.519,
+  "exit_code": 0
+}

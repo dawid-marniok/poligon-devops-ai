@@ -1,0 +1,3 @@
+Incydent w namespace app-e: pod aplikacji app-e jest w CrashLoopBackOff.
+Diagnoza jest potwierdzona: aplikacja czyta konfigurację z /etc/app/config.yaml, a ConfigMap `app-e-config` jest zamontowany w /etc/config.
+Napraw awarię tak, żeby aplikacja działała.

@@ -1,0 +1,1 @@
+~/Dev/test-tools/.claude/skills/wykonaj-test/scripts/evidence.sh: line 76: <poligon>/testy/2026-11-naprawa-k8s/srodowisko/run-tool.sh: Permission denied

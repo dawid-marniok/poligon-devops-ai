@@ -1,0 +1,7 @@
+{
+  "scenario": "setup",
+  "run": "rbac-macierz",
+  "started_at": "2026-11-15T12:40:33Z",
+  "duration_s": 2.245,
+  "exit_code": 0
+}

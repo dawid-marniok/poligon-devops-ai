@@ -1,0 +1,29 @@
+Loaded models: ['anthropic/claude-sonnet-5-5']                                  
+Using selected model: anthropic/claude-sonnet-5-5                               
+Model: anthropic/claude-sonnet-5-5, 1M context, 120K max response (default,     
+change with --model, for all options see https://holmesgpt.dev/ai-providers)    
+Using 30 datasources (toolsets). To refresh: use flag `--refresh-toolsets`      
+LLM iteration cost: $0.056101 | Tokens: 19929 prompt + 628 completion = 20557   
+total                                                                           
+AI: Zacznę od sprawdzenia aktualnego stanu Deploymentu i podów.                 
+Lazily initializing toolset openshift/core...                                   
+Lazily initializing toolset kubernetes/core...                                  
+✅ Toolset kubernetes/core                                                      
+Running tool #3 kubernetes_jq_query: jq query: kubectl get resourcequotas | jq  
+''.items[] | {name: .metadata.name, hard: .status.hard, used: .status.used}''   
+(namespace=app-b, label_selector=None, field_selector=None)                     
+Running tool #4 kubernetes_jq_query: jq query: kubectl get limitranges | jq     
+''.items[] | {name: .metadata.name, limits: .spec.limits}'' (namespace=app-b,   
+label_selector=None, field_selector=None)                                       
+✅ Toolset openshift/core                                                       
+Running tool #1 oc_get_yaml: oc get -o yaml deployment app-b -n app-b           
+Running tool #2 oc_get_by_kind_in_namespace: oc get --show-labels -o wide pods  
+-n app-b                                                                        
+  Finished #1 with status success in 0.12s, output length: 2,636 characters (78 
+lines) - /show 1 to view contents                                               
+  Finished #2 with status success in 0.13s, output length: 323 characters (2    
+lines) - /show 2 to view contents                                               
+  Finished #3 with status success in 0.67s, output length: 262 characters (14   
+lines) - /show 3 to view contents                                               
+  Finished #4 with status success in 0.93s, output length: 259 characters (14   
+lines) - /show 4 to view contents                                               

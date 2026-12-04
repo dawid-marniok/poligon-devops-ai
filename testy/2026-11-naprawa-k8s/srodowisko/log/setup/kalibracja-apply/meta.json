@@ -1,0 +1,7 @@
+{
+  "scenario": "setup",
+  "run": "kalibracja-apply",
+  "started_at": "2026-11-15T12:47:39Z",
+  "duration_s": 8.358,
+  "exit_code": 0
+}

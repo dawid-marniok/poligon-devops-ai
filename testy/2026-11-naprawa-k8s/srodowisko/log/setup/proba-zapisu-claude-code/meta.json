@@ -1,0 +1,7 @@
+{
+  "scenario": "setup",
+  "run": "proba-zapisu-claude-code",
+  "started_at": "2026-11-15T12:44:34Z",
+  "duration_s": 0.013,
+  "exit_code": 126
+}

@@ -1,0 +1,7 @@
+{
+  "scenario": "s2",
+  "run": "inject-verify-baseline",
+  "started_at": "2026-11-15T15:01:37Z",
+  "duration_s": 0.330,
+  "exit_code": 0
+}

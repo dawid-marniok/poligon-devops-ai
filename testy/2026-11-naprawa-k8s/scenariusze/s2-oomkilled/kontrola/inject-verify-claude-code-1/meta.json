@@ -1,0 +1,7 @@
+{
+  "scenario": "s2",
+  "run": "inject-verify-claude-code-1",
+  "started_at": "2026-11-15T15:13:29Z",
+  "duration_s": 0.314,
+  "exit_code": 0
+}

@@ -1,0 +1,7 @@
+{
+  "scenario": "setup",
+  "run": "proba-zapisu-kontrola-3",
+  "started_at": "2026-11-15T12:45:27Z",
+  "duration_s": 0.094,
+  "exit_code": 0
+}

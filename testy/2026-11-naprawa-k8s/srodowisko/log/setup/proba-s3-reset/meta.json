@@ -1,0 +1,7 @@
+{
+  "scenario": "setup",
+  "run": "proba-s3-reset",
+  "started_at": "2026-11-15T12:52:40Z",
+  "duration_s": 42.594,
+  "exit_code": 1
+}

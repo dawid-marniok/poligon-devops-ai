@@ -1,0 +1,7 @@
+{
+  "scenario": "setup",
+  "run": "telemetria-holmesgpt",
+  "started_at": "2026-11-16T06:27:16Z",
+  "duration_s": 0.247,
+  "exit_code": 0
+}

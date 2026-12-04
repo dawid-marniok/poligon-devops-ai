@@ -1,0 +1,6 @@
+"prometheus-community" has been added to your repositories
+"grafana" has been added to your repositories
+Hang tight while we grab the latest from your chart repositories...
+...Successfully got an update from the "grafana" chart repository
+...Successfully got an update from the "prometheus-community" chart repository
+Update Complete. ⎈Happy Helming!⎈

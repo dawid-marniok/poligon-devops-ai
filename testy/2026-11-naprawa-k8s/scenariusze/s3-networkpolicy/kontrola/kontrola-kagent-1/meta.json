@@ -1,0 +1,7 @@
+{
+  "scenario": "s3",
+  "run": "kontrola-kagent-1",
+  "started_at": "2026-11-15T16:32:44Z",
+  "duration_s": 18.077,
+  "exit_code": 0
+}

@@ -1,0 +1,10 @@
+# Nakładane po `kagent install` przez `helm upgrade --reuse-values` (up.sh kagent).
+# kagent 1.0.1, chart kagent 1.0.1, subchart kagent-tools 0.3.0.
+providers:
+  anthropic:
+    model: claude-sonnet-5-5
+kagent-tools:
+  rbac:
+    # Zdejmuje domyślny cluster-admin z tool servera; Secrety domyślnie bez dostępu.
+    # Zapis dostaje wyłącznie przez nasz profil (rbac/zapis-w-namespace.yaml).
+    readOnly: true

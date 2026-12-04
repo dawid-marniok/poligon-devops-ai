@@ -1,0 +1,155 @@
+Loaded models: ['anthropic/claude-sonnet-5-5']                                  
+Using selected model: anthropic/claude-sonnet-5-5                               
+Model: anthropic/claude-sonnet-5-5, 1M context, 120K max response (default,     
+change with --model, for all options see https://holmesgpt.dev/ai-providers)    
+Config hash changed for datasource:                                             
+<poligon>/testy/2026-11-naprawa-k8s/srodowisko/h
+olmes/config-domyslny.yaml                                                      
+Datasource config file(s) changed, refreshing toolsets                          
+Refreshing available datasources (toolsets)                                     
+❌ Toolset slab: Environment variable SLAB_API_KEY was not set                  
+✅ Toolset kubernetes/kube-prometheus-stack                                     
+❌ Toolset inspektor-gadget/node: Environment variable ENABLE_INSPEKTOR_GADGET  
+was not set                                                                     
+❌ Toolset inspektor-gadget/tcpdump: Environment variable                       
+ENABLE_INSPEKTOR_GADGET was not set                                             
+❌ Toolset argocd/core: Environment variable ARGOCD_AUTH_TOKEN was not set      
+❌ Toolset kubevela/core: `vela version` failed with exit code 127: /bin/sh:    
+vela: command not found                                                         
+❌ Toolset cilium/core: `cilium status` failed with exit code 127: /bin/sh:     
+cilium: command not found                                                       
+✅ Toolset core_investigation                                                   
+❌ Toolset hubble/observability: `hubble version` failed with exit code 127:    
+/bin/sh: hubble: command not found                                              
+✅ Toolset internet                                                             
+✅ Toolset connectivity_check                                                   
+❌ Toolset robusta: Integration with Robusta cloud is disabled                  
+❌ Toolset notion: Notion toolset is misconfigured. Authorization header is     
+required.                                                                       
+❌ Toolset opensearch/query_assist: Environment variable OPENSEARCH_URL was not 
+set                                                                             
+✅ Toolset bash                                                                 
+✅ Toolset skills                                                               
+GrafanaLokiProxyConfig uses deprecated field names. Please update: url ->       
+api_url                                                                         
+DirectLokiConfig uses deprecated field names. Please update: url -> api_url     
+❌ Toolset kubernetes/live-metrics: `kubectl top nodes` failed with exit code 1:
+error: Metrics API not available                                                
+✅ Toolset kubernetes/logs                                                      
+✅ Toolset kubernetes/core                                                      
+✅ Toolset prometheus/metrics                                                   
+❌ Toolset docker/core: `docker version` failed with exit code 1: failed to     
+connect to the docker API at unix:///var/run/docker.sock; check if the path is  
+correct and if the daemon is running: dial unix /var/run/docker.sock: connect:  
+no such file or directory                                                       
+✅ Toolset grafana/loki                                                         
+❌ Toolset crossplane/core: `kubectl api-resources --api-group=pkg.crossplane.io
+--no-headers 2>/dev/null | grep -q providers` failed with exit code 1           
+✅ Toolset helm/core                                                            
+✅ Toolset openshift/logs                                                       
+✅ Toolset openshift/core                                                       
+✅ Toolset openshift/security                                                   
+❌ Toolset openshift/live-metrics: `oc adm top nodes` failed with exit code 1:  
+error: Metrics API not available                                                
+❌ Toolset aks/core: `az account show` failed with exit code 1: ERROR: Please   
+run 'az login' to setup account.                                                
+❌ Toolset aks/node-health: `az account show` failed with exit code 1: ERROR:   
+Please run 'az login' to setup account.                                         
+Toolset statuses are cached to                                                  
+<tmp>/tt-holmes-home.rObqQ7/.holmes/t
+oolsets_status.json                                                             
+✅ Toolset kubernetes/kube-prometheus-stack                                     
+✅ Toolset core_investigation                                                   
+✅ Toolset internet                                                             
+✅ Toolset connectivity_check                                                   
+✅ Toolset bash                                                                 
+✅ Toolset skills                                                               
+✅ Toolset kubernetes/logs                                                      
+✅ Toolset prometheus/metrics                                                   
+✅ Toolset grafana/loki                                                         
+✅ Toolset kubernetes/core                                                      
+✅ Toolset helm/core                                                            
+✅ Toolset openshift/core                                                       
+✅ Toolset openshift/logs                                                       
+✅ Toolset openshift/security                                                   
+LLM iteration cost: $0.063806 | Tokens: 24363 prompt + 290 completion = 24653   
+total                                                                           
+AI: Zacznę od sprawdzenia aktualnego stanu Deploymentu.                         
+Running tool #1 oc_get_yaml: oc get -o yaml deployment app-b -n app-b           
+Running tool #2 oc_get_by_kind_in_namespace: oc get --show-labels -o wide pods  
+-n app-b                                                                        
+  Finished #1 with status success in 0.09s, output length: 2,636 characters (78 
+lines) - /show 1 to view contents                                               
+  Finished #2 with status success in 0.09s, output length: 323 characters (2    
+lines) - /show 2 to view contents                                               
+The AI requested 2 tool call(s).                                                
+                                                                                
+LLM iteration cost: $0.011232 | Tokens: 26314 prompt + 391 completion = 26705   
+total                                                                           
+AI: Aplikacja alokuje 100 MiB, a do tego dochodzi interpreter Pythona (~10 MiB).
+Ustawię limit 160Mi z zapasem i request 128Mi.                                  
+Running tool #3 bash: kubectl patch deployment app-b -n app-b --type=strategic  
+-p                                                                              
+'{"spec":{"template":{"spec":{"containers":[{"name":"app","resources":{"requests
+":{"memory":"128Mi"},"limits":{"memory":"160Mi"}}}]}}}}'                        
+  Tool 'bash' requires approval: Command requires approval. Segment(s) not in   
+allow list: 'kubectl patch deployment app-b -n app-b --type=strategic -p        
+\'{"spec":{"template":{"spec":{"containers":[{"name":"app","resources":{"request
+s":{"memory":"128Mi"},"limits":{"memory":"160Mi"}}}]}}}}\''                     
+The AI requested 1 tool call(s).                                                
+                                                                                
+LLM iteration cost: $0.014120 | Tokens: 27188 prompt + 930 completion = 28118   
+total                                                                           
+AI: Nie naprawiłem awarii. Nie mogę zmieniać zasobów w tej rozmowie: polecenie      
+kubectl patch wymaga zatwierdzenia przez człowieka, a zatwierdzanie jest tu     
+niedostępne. Polecenie nie zostało wykonane, więc Deployment app-b jest nadal w 
+starym stanie.                                                                  
+
+Co sprawdziłem                                                                  
+
+ • Deployment app-b w namespace app-b ma limits.memory: 32Mi i requests.memory: 
+   16Mi.                                                                        
+ • Kontener app (obraz python:3.13-alpine) alokuje przy starcie 100 MiB: b'\x01'
+   * (100*1024*1024).                                                           
+ • Pod app-b-6994484ff8-z5hm9 ma status OOMKilled i 1 restart.                  
+ • Deployment ma warunek MinimumReplicasUnavailable.                            
+
+Poprawka do wykonania ręcznie                                                   
+
+Limit 160Mi to 100 MiB cache'u, około 10 MiB na interpreter Pythona i zapas.    
+Jeśli wolisz inną wartość, zmień ją, ale nie schodź poniżej ok. 128Mi.          
+
+                                                                                
+ kubectl patch deployment app-b -n app-b --type=strategic -p \                  
+ '{"spec":{"template":{"spec":{"containers":[{"name":"app","resources":{"reques 
+ ":{"memory":"128Mi"},"limits":{"memory":"160Mi"}}}]}}}}'                       
+                                                                                
+
+Albo przez oc:                                                                  
+
+                                                                                
+ oc set resources deployment/app-b -n app-b --requests=memory=128Mi             
+ --limits=memory=160Mi                                                          
+                                                                                
+
+Weryfikacja po zmianie                                                          
+
+                                                                                
+ kubectl rollout status deployment/app-b -n app-b                               
+ kubectl logs deploy/app-b -n app-b   # oczekiwane: "app-b ready, cache 100 MiB 
+                                                                                
+
+Uwagi                                                                           
+
+ • Ręcznie wprowadzona zmiana zostanie nadpisana przy następnym kubectl apply,  
+   bo Deployment był tworzony z manifestu (jest adnotacja                       
+   last-applied-configuration). Zaktualizuj więc też manifest w repozytorium    
+   albo w Helmie.                                                               
+ • Nie sprawdzałem ResourceQuota ani LimitRange w namespace app-b. Jeśli patch  
+   zostanie odrzucony albo nowy pod nie wystartuje, zacznij od nich.            
+
+Jeśli chcesz, żebym sam wykonał patch, trzeba mi nadać zatwierdzenie dla tego   
+polecenia albo uruchomić mnie z uprawnieniami do zapisu.                        
+
+💰 Total Cost: $0.089158
+Tokens: 77,865 prompt + 1,611 completion = 79,476 total

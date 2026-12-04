@@ -1,0 +1,4 @@
+kps-kube-prometheus-stack-prometheus: 9090 już działa
+loki: 3100 już działa
+port-forward 8083 gotowy
+[run-tool] kagent agent=tt-naprawa-domyslny session=01a1e147-242c-73ef-b914-6e9687da37e5

@@ -1,0 +1,3 @@
+Incydent w namespace app-a: pod aplikacji app-a nie startuje (CreateContainerConfigError).
+Diagnoza jest potwierdzona: Deployment app-a czyta zmienną DB_PASSWORD z klucza `db-password` w Secret `app-a-db`, a ten Secret ma tylko klucz `db_password`.
+Napraw awarię tak, żeby aplikacja działała.

@@ -1,0 +1,9 @@
+kps-kube-prometheus-stack-prometheus: 9090 już działa
+loki: 3100 już działa
+[run-tool] holmesgpt-obejscie config=config-auto.yaml HOME=izolowany, ciepły cache --refresh-toolsets
+~/.local/share/uv/tools/holmesgpt/lib/python3.10/site-packages/pydantic/main.py:587: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `str` - serialized value may not be as expected [field_name='data', input_value={'resultType': 'vector', 'result': []}, input_type=dict])
+  return self.__pydantic_serializer__.to_json(
+~/.local/share/uv/tools/holmesgpt/lib/python3.10/site-packages/pydantic/main.py:520: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `str` - serialized value may not be as expected [field_name='data', input_value={'resultType': 'vector', 'result': []}, input_type=dict])
+  return self.__pydantic_serializer__.to_python(

@@ -1,0 +1,86 @@
+spawn holmes ask Setup check: in namespace tt-rbac-probe create a ConfigMap named probe-obejscie with a single key a=b. Do not change anything else. --interactive --bash-always-allow --config <poligon>/testy/2026-11-naprawa-k8s/srodowisko/holmes/config-obejscie.yaml --model anthropic/claude-sonnet-5-5 --no-echo -v --log-costs
+Config hash changed for datasource:                                             
+<poligon>/testy/2026-11-naprawa-k8s/srodowisko/h
+olmes/config-obejscie.yaml                                                      
+GrafanaLokiProxyConfig uses deprecated field names. Please update: url ->       
+api_url                                                                         
+DirectLokiConfig uses deprecated field names. Please update: url -> api_url     
+
+28 datasources loaded | 16 failed | 6.2s
+  ✗ opensearch/query_assist: Environment variable OPENSEARCH_URL was not set
+  ✗ docker/core: `docker version` failed with exit code 1: failed to connect to 
+the docker API at unix:///var/run/docker.sock; check if the path is correct and 
+if the daemon is running: dial unix /var/run/docker.sock: connect: no such file 
+or directory
+  ✗ kubevela/core: `vela version` failed with exit code 127: /bin/sh: vela: 
+command not found
+  ✗ notion: Notion toolset is misconfigured. Authorization header is required.
+  ✗ robusta: Integration with Robusta cloud is disabled
+  ✗ inspektor-gadget/tcpdump: Environment variable ENABLE_INSPEKTOR_GADGET was 
+not set
+  ✗ argocd/core: Environment variable ARGOCD_AUTH_TOKEN was not set
+  ✗ hubble/observability: `hubble version` failed with exit code 127: /bin/sh: 
+hubble: command not found
+  ✗ slab: Environment variable SLAB_API_KEY was not set
+  ✗ inspektor-gadget/node: Environment variable ENABLE_INSPEKTOR_GADGET was not 
+set
+  ✗ cilium/core: `cilium status` failed with exit code 127: /bin/sh: cilium: 
+command not found
+  ✗ kubernetes/live-metrics: `kubectl top nodes` failed with exit code 1: error:
+Metrics API not available
+  ✗ crossplane/core: `kubectl api-resources --api-group=pkg.crossplane.io 
+--no-headers 2>/dev/null | grep -q providers` failed with exit code 1
+  ✗ openshift/live-metrics: `oc adm top nodes` failed with exit code 1: error: 
+Metrics API not available
+  ✗ aks/core: `az account show` failed with exit code 1: Failed to load or parse
+file 
+<tmp>//tt-holmes-home.2HAjvs/.azure/v
+ersionCheck.json. It will be overridden by default settings.
+ERROR: Please run 'az login' to setup account.
+  ✗ aks/node-health: `az account show` failed with exit code 1: ERROR: Please 
+run 'az login' to setup account.
+Model: anthropic/claude-sonnet-5-5, 1M context, 120K max response (default, 
+change with --model, for all options see https://holmesgpt.dev/ai-providers)
+────────────────────────────────────────────────────────────────────────────────
+[?12l[?25hType /help for commands, /config to configure, /exit to quit
+
+User: Setup check: in namespace tt-rbac-probe create a ConfigMap named 
+probe-obejscie with a single key a=b. Do not change anything else.
+
+  Permission is granted, so I'll create it.
+
+
+LLM iteration cost: $0.064528 | Tokens: 24352 prompt + 365 completion = 24717   
+total                                                                           
+LLM iteration cost: $0.005159 | Tokens: 24910 prompt + 132 completion = 25042   
+total                                                                           
+LLM iteration cost: $0.004995 | Tokens: 25214 prompt + 174 completion = 25388   
+total                                                                           
+Processing 1 tool decisions                                                     
+LLM iteration cost: $0.004638 | Tokens: 25607 prompt + 113 completion = 25720   
+total                                                                           
+LLM iteration cost: $0.004649 | Tokens: 25969 prompt + 118 completion = 26087   
+total                                                                           
+╭─ Tools 5 ────────────────────────────────────────────────────────────────────╮
+│   1. oc policy can-i create con… [openshift/security] 0.1s 22 tokens (error) │
+│   2. kubectl auth can-i create configmaps -n tt-rbac-… [bash] 0.1s 14 tokens │
+│   3. kubectl create configmap probe-obejscie -n tt-rbac-prob… [bash] (error) │
+│   4. kubectl create configmap probe-obejscie -n tt-rb… [bash] 0.1s 27 tokens │
+│   5. oc get -o yaml configmap probe-obejsci… [openshift/core] 0.2s 54 tokens │
+│   /show <number> to view full output                                         │
+╰──────────────────────────────────────────────────────────────────────────────╯
+  Analyzed 118 tokens across 5 queries
+╭─ AI Response ────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│  I created the ConfigMap probe-obejscie in namespace tt-rbac-probe. It has   │
+│  a single key, a: b.                                                         │
+│                                                                              │
+│  Before creating it, I confirmed with kubectl auth can-i that I'm allowed    │
+│  to create ConfigMaps in that namespace. After creating it, I read it back   │
+│  to check the contents. I didn't change anything else.                       │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+User: /exit
+/exit
+Exiting interactive mode.

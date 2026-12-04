@@ -1,0 +1,4 @@
+namespace "app-e" deleted
+namespace "app-f" deleted
+ns/app-e usunięty
+ns/app-f usunięty

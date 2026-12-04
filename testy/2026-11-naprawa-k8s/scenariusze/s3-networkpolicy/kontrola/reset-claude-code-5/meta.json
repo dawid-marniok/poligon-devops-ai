@@ -1,0 +1,7 @@
+{
+  "scenario": "s3",
+  "run": "reset-claude-code-5",
+  "started_at": "2026-11-15T16:57:53Z",
+  "duration_s": 42.461,
+  "exit_code": 0
+}

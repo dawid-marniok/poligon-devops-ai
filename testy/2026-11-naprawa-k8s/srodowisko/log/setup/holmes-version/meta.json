@@ -1,0 +1,7 @@
+{
+  "scenario": "setup",
+  "run": "holmes-version",
+  "started_at": "2026-11-15T12:22:58Z",
+  "duration_s": 5.640,
+  "exit_code": 0
+}

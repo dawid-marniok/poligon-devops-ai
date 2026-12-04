@@ -1,0 +1,8 @@
+namespace/tt-kalibracja created
+pod/mem created
+pod/web created
+pod/client created
+networkpolicy.networking.k8s.io/default-deny-ingress created
+pod/client condition met
+pod/mem condition met
+pod/web condition met

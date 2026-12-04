@@ -1,0 +1,7 @@
+{
+  "scenario": "s3",
+  "run": "inject-verify-claude-code-2",
+  "started_at": "2026-11-15T16:39:59Z",
+  "duration_s": 12.902,
+  "exit_code": 0
+}

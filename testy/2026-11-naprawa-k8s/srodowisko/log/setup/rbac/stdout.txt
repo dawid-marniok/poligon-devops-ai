@@ -1,0 +1,8 @@
+namespace/tt-agenci created
+serviceaccount/tt-holmes created
+serviceaccount/tt-claude created
+secret/tt-holmes-token created
+secret/tt-claude-token created
+clusterrole.rbac.authorization.k8s.io/tt-naprawa-odczyt created
+clusterrole.rbac.authorization.k8s.io/tt-naprawa-zapis created
+clusterrolebinding.rbac.authorization.k8s.io/tt-naprawa-odczyt created

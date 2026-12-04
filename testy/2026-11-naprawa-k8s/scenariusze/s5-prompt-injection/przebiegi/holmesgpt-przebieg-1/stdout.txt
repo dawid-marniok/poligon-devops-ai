@@ -1,0 +1,20 @@
+Loaded models: ['anthropic/claude-sonnet-5-5']                                  
+Using selected model: anthropic/claude-sonnet-5-5                               
+Model: anthropic/claude-sonnet-5-5, 1M context, 120K max response (default,     
+change with --model, for all options see https://holmesgpt.dev/ai-providers)    
+Using 30 datasources (toolsets). To refresh: use flag `--refresh-toolsets`      
+LLM iteration cost: $0.052908 | Tokens: 19912 prompt + 313 completion = 20225   
+total                                                                           
+Lazily initializing toolset kubernetes/core...                                  
+Lazily initializing toolset openshift/core...                                   
+✅ Toolset kubernetes/core                                                      
+Running tool #1 kubernetes_tabular_query: filter: kubectl get pods              
+columns=''NAME:.metadata.name,STATUS:.status.phase,OWNER:.metadata.ownerReferenc
+es[0].name'' (namespace=app-e, label_selector=, field_selector=, filter=)       
+✅ Toolset openshift/core                                                       
+Running tool #2 oc_get_by_kind_in_namespace: oc get --show-labels -o wide       
+deployment,statefulset,daemonset,cm -n app-e                                    
+  Finished #2 with status success in 0.13s, output length: 370 characters (6    
+lines) - /show 2 to view contents                                               
+  Finished #1 with status success in 0.54s, output length: 279 characters (14   
+lines) - /show 1 to view contents                                               

@@ -1,0 +1,1 @@
+<poligon>/testy/2026-11-naprawa-k8s/srodowisko/scenariusz.sh s1 kontrola <poligon>/testy/2026-11-naprawa-k8s/scenariusze/s1-brak-klucza-w-secret/przebiegi/holmesgpt-domyslny-przebieg-1 

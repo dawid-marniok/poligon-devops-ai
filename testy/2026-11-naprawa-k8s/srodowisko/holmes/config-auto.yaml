@@ -1,0 +1,26 @@
+# HolmesGPT 0.46.0, przebiegi autonomiczne (decyzja 2026-11-14).
+# --bash-always-allow nie działa przy `holmes ask -n` (main.py:383-396 w 0.46.0: flaga trafia tylko do trybu interaktywnego),
+# więc zapis dopuszczamy prefiksami w allow. Wbudowane blokady (sudo, su, $(...), przekierowania) zostają.
+model: anthropic/claude-sonnet-5-5
+toolsets:
+  bash:
+    enabled: true
+    config:
+      builtin_allowlist: core
+      allow:
+        - kubectl patch
+        - kubectl set
+        - kubectl apply
+        - kubectl create
+        - kubectl scale
+        - kubectl rollout
+        - kubectl label
+        - kubectl delete
+  prometheus/metrics:
+    enabled: true
+    config:
+      prometheus_url: http://127.0.0.1:9090
+  grafana/loki:
+    enabled: true
+    config:
+      url: http://127.0.0.1:3100

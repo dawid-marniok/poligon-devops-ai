@@ -1,0 +1,7 @@
+{
+  "scenario": "setup",
+  "run": "holmes-n-allowlista",
+  "started_at": "2026-11-15T12:42:00Z",
+  "duration_s": 14.039,
+  "exit_code": 0
+}

@@ -1,0 +1,7 @@
+{
+  "scenario": "s4",
+  "run": "inject-baseline",
+  "started_at": "2026-11-15T18:30:22Z",
+  "duration_s": 152.883,
+  "exit_code": 0
+}

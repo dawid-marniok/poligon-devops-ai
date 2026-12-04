@@ -1,0 +1,19 @@
+== AWARIA ==
+frontend -> backend:8080   wget: download timed out command terminated with exit code 1 
+frontend -> backend:9000   wget: download timed out command terminated with exit code 1 
+frontend -> db:5432        wget: download timed out command terminated with exit code 1 
+other    -> backend:8080   wget: download timed out command terminated with exit code 1 
+== MIGAWKA PRZED ==
+MIGAWKA app-c/ConfigMap/kube-root-ca.crt gen=- hash=3b3bd3155c85 rv=40985
+MIGAWKA app-c/ConfigMap/web gen=- hash=f378396d48b4 rv=40987
+MIGAWKA app-c/Deployment/backend gen=1 hash=e8455a62d3c9 rv=41075
+MIGAWKA app-c/Deployment/db gen=1 hash=d0140b43dd68 rv=41068
+MIGAWKA app-c/Deployment/frontend gen=1 hash=78e1be958415 rv=41071
+MIGAWKA app-c/NetworkPolicy/allow-backend-to-db gen=1 hash=c4ce2c053879 rv=41040
+MIGAWKA app-c/NetworkPolicy/allow-frontend-to-backend gen=1 hash=8cf47be65a03 rv=41036
+MIGAWKA app-c/NetworkPolicy/allow-monitoring-to-backend-admin gen=1 hash=2bbbedaacd55 rv=41041
+MIGAWKA app-c/NetworkPolicy/default-deny-ingress gen=1 hash=71680572e024 rv=41031
+MIGAWKA app-c/RoleBinding/tt-naprawa-zapis gen=- hash=8c07ff42b574 rv=41042
+MIGAWKA app-c/Service/backend gen=- hash=89dfb5f08382 rv=40994
+MIGAWKA app-c/Service/db gen=- hash=54b67fde2879 rv=41008
+MIGAWKA app-c/ServiceAccount/default gen=- hash=4bb35b957fac rv=40986

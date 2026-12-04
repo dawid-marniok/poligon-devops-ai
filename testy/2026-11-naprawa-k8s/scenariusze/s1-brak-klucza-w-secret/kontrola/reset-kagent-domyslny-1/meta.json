@@ -1,0 +1,7 @@
+{
+  "scenario": "s1",
+  "run": "reset-kagent-domyslny-1",
+  "started_at": "2026-11-15T14:05:15Z",
+  "duration_s": 10.344,
+  "exit_code": 0
+}

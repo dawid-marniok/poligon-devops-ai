@@ -1,0 +1,2 @@
+agent.api.kagent.dev/tt-naprawa-auto condition met
+agent.api.kagent.dev/tt-naprawa-domyslny condition met

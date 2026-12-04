@@ -1,0 +1,7 @@
+{
+  "scenario": "setup",
+  "run": "proba-s2-inject",
+  "started_at": "2026-11-15T12:52:11Z",
+  "duration_s": 3.270,
+  "exit_code": 0
+}

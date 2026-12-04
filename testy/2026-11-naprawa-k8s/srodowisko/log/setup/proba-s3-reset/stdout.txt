@@ -1,0 +1,2 @@
+namespace "app-c" deleted
+Error from server (NotFound): namespaces "app-c" not found

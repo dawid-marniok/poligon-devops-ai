@@ -1,0 +1,7 @@
+{
+  "scenario": "setup",
+  "run": "proba-s3-inject-verify",
+  "started_at": "2026-11-15T12:52:27Z",
+  "duration_s": 12.912,
+  "exit_code": 0
+}

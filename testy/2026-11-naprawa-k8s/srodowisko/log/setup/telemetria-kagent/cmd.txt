@@ -1,0 +1,1 @@
+sh -c helm\ show\ values\ oci://ghcr.io/kagent-dev/kagent/helm/kagent\ --version\ 1.0.1\ \|\ grep\ -nE\ \'telemetry\|metrics:\|captureContent\' 
