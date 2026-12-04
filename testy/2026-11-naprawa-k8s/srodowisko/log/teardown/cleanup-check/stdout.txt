@@ -1,0 +1,2 @@
+== Lokalnie ==
+✅ Czysto, nic nie zostało po teście naprawa-k8s

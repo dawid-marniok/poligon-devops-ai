@@ -887,6 +887,8 @@ Zamiany: ścieżka repo → `<poligon>`, katalog tymczasowy systemu (`/var/folde
 | `srodowisko/log/setup/telemetria-holmesgpt/stdout.txt` | 4 linii: ścieżki lokalne → `<poligon>`/`<tmp>`/`~` |
 | `srodowisko/log/setup/telemetria-holmesgpt/cmd.txt` | 1 linii: ścieżki lokalne → `<poligon>`/`<tmp>`/`~` |
 | `srodowisko/log/komendy.csv` | 1 linii: ścieżki lokalne → `<poligon>`/`<tmp>`/`~` |
+| `srodowisko/log/teardown/cleanup-check/cmd.txt` | 1 linii: ścieżki lokalne → `<poligon>`/`<tmp>`/`~` |
+| `srodowisko/log/komendy.csv` | 1 linii: ścieżki lokalne → `<poligon>`/`<tmp>`/`~` |
 
 ## Redakcja opisów w `archiwum/` (2026-12-04)
 

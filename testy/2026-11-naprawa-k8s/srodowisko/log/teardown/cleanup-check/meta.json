@@ -1,0 +1,7 @@
+{
+  "scenario": "teardown",
+  "run": "cleanup-check",
+  "started_at": "2026-12-04T11:13:13Z",
+  "duration_s": 1.093,
+  "exit_code": 0
+}

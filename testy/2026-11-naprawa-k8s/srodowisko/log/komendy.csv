@@ -743,3 +743,5 @@ started_at,scenario,run,exit_code,duration_s,command
 2026-11-15T22:16:13Z,setup,kagent-tryb-auto-s5,0,18.655,"<poligon>/testy/2026-11-naprawa-k8s/srodowisko/up.sh kagent-tryb auto "
 2026-11-16T06:27:16Z,setup,telemetria-holmesgpt,0,0.247,"grep -rnE ENABLE_TELEMETRY\|sentry_sdk\\.init\|robusta\ token\ not\ provided ~/.local/share/uv/tools/holmesgpt/lib/python3.10/site-packages/holmes "
 2026-11-16T06:27:16Z,setup,telemetria-kagent,0,1.283,"sh -c helm\ show\ values\ oci://ghcr.io/kagent-dev/kagent/helm/kagent\ --version\ 1.0.1\ \|\ grep\ -nE\ \'telemetry\|metrics:\|captureContent\' "
+2026-12-04T11:13:08Z,teardown,kind-delete,0,4.510,"kind delete cluster --name tt-naprawa-k8s "
+2026-12-04T11:13:13Z,teardown,cleanup-check,0,1.093,"~/Dev/test-tools/.claude/skills/wykonaj-test/scripts/cleanup-check.sh naprawa-k8s "
