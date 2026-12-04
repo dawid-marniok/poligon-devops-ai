@@ -1,0 +1,3 @@
+HolmesGPT/holmesgpt: 0.46.0 2026-11-04T14:45:33Z
+kagent-dev/kagent: v1.0.1 2026-11-12T01:05:00Z
+anthropics/claude-code: v2.1.325 2026-11-13T20:40:01Z

@@ -1,0 +1,1 @@
+grep -rnE ENABLE_TELEMETRY\|sentry_sdk\\.init\|robusta\ token\ not\ provided ~/.local/share/uv/tools/holmesgpt/lib/python3.10/site-packages/holmes 

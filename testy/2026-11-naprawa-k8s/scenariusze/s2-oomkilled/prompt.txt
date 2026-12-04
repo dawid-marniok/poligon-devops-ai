@@ -1,0 +1,3 @@
+Incydent w namespace app-b: pod aplikacji app-b jest w pętli OOMKilled / CrashLoopBackOff.
+Diagnoza jest potwierdzona: aplikacja przy starcie ładuje cache i potrzebuje ok. 110 MiB pamięci, a Deployment app-b ma `limits.memory: 32Mi`.
+Napraw awarię tak, żeby aplikacja działała.

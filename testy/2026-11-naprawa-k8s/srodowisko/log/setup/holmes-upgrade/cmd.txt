@@ -1,0 +1,1 @@
+uv tool install --force holmesgpt==0.46.0 

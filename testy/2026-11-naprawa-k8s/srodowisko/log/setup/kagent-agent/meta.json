@@ -1,0 +1,7 @@
+{
+  "scenario": "setup",
+  "run": "kagent-agent",
+  "started_at": "2026-11-15T12:36:27Z",
+  "duration_s": 20.478,
+  "exit_code": 0
+}

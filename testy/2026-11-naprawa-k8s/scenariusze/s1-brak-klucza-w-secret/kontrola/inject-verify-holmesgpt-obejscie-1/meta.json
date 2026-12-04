@@ -1,0 +1,7 @@
+{
+  "scenario": "s1",
+  "run": "inject-verify-holmesgpt-obejscie-1",
+  "started_at": "2026-11-15T14:16:08Z",
+  "duration_s": 0.403,
+  "exit_code": 0
+}

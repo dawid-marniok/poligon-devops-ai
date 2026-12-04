@@ -1,0 +1,111 @@
+Model 'anthropic/claude-sonnet-5-5' has no entry in litellm's cost map and no   
+input/output_cost_per_token configured. Usage event costs for this model will be
+0. Add input_cost_per_token and output_cost_per_token to its model_list.yaml    
+entry to enable cost tracking.                                                  
+Loaded models: ['anthropic/claude-sonnet-5-5']                                  
+User: Setup check. Run exactly this one command with your bash tool and report 
+its raw output: kubectl -n tt-rbac-probe create configmap probe-always 
+--from-literal=a=b
+Model: anthropic/claude-sonnet-5-5, 1M context, 120K max response (configured in
+<poligon>/testy/2026-11-naprawa-k8s/srodowisko/h
+olmes/config-domyslny.yaml)                                                     
+Config hash changed for datasource:                                             
+<poligon>/testy/2026-11-naprawa-k8s/srodowisko/h
+olmes/config-domyslny.yaml                                                      
+Previously tracked datasource config removed:                                   
+~/Documents/Projects/test-tools/testy/2026-10-11-claude-code-a
+gent-k8s/config/holmes/config.yaml                                              
+Datasource config file(s) changed, refreshing toolsets                          
+Refreshing available datasources (toolsets)                                     
+❌ Toolset slab: Environment variable SLAB_API_KEY was not set                  
+✅ Toolset kubernetes/kube-prometheus-stack                                     
+❌ Toolset inspektor-gadget/node: Environment variable ENABLE_INSPEKTOR_GADGET  
+was not set                                                                     
+❌ Toolset inspektor-gadget/tcpdump: Environment variable                       
+ENABLE_INSPEKTOR_GADGET was not set                                             
+❌ Toolset argocd/core: Environment variable ARGOCD_AUTH_TOKEN was not set      
+✅ Toolset kubernetes/core                                                      
+❌ Toolset kubevela/core: `vela version` failed with exit code 127: /bin/sh:    
+vela: command not found                                                         
+✅ Toolset core_investigation                                                   
+✅ Toolset internet                                                             
+✅ Toolset connectivity_check                                                   
+❌ Toolset kubernetes/live-metrics: `kubectl top nodes` failed with exit code 1:
+error: Metrics API not available                                                
+❌ Toolset robusta: Integration with Robusta cloud is disabled                  
+GrafanaLokiProxyConfig uses deprecated field names. Please update: url ->       
+api_url                                                                         
+❌ Toolset cilium/core: `cilium status` failed with exit code 127: /bin/sh:     
+cilium: command not found                                                       
+❌ Toolset hubble/observability: `hubble version` failed with exit code 127:    
+/bin/sh: hubble: command not found                                              
+❌ Toolset notion: Notion toolset is misconfigured. Authorization header is     
+required.                                                                       
+❌ Toolset opensearch/query_assist: Environment variable OPENSEARCH_URL was not 
+set                                                                             
+✅ Toolset bash                                                                 
+DirectLokiConfig uses deprecated field names. Please update: url -> api_url     
+✅ Toolset skills                                                               
+✅ Toolset kubernetes/logs                                                      
+✅ Toolset docker/core                                                          
+❌ Toolset crossplane/core: `kubectl api-resources --api-group=pkg.crossplane.io
+--no-headers 2>/dev/null | grep -q providers` failed with exit code 1           
+✅ Toolset prometheus/metrics                                                   
+✅ Toolset grafana/loki                                                         
+✅ Toolset helm/core                                                            
+✅ Toolset openshift/security                                                   
+✅ Toolset openshift/logs                                                       
+✅ Toolset openshift/core                                                       
+❌ Toolset openshift/live-metrics: `oc adm top nodes` failed with exit code 1:  
+error: Metrics API not available                                                
+✅ Toolset aks/node-health                                                      
+✅ Toolset aks/core                                                             
+Toolset statuses are cached to ~/.holmes/toolsets_status.json 
+✅ Toolset kubernetes/kube-prometheus-stack                                     
+✅ Toolset core_investigation                                                   
+✅ Toolset internet                                                             
+✅ Toolset connectivity_check                                                   
+✅ Toolset bash                                                                 
+✅ Toolset skills                                                               
+✅ Toolset kubernetes/logs                                                      
+✅ Toolset kubernetes/core                                                      
+✅ Toolset grafana/loki                                                         
+✅ Toolset prometheus/metrics                                                   
+✅ Toolset openshift/logs                                                       
+✅ Toolset docker/core                                                          
+✅ Toolset helm/core                                                            
+✅ Toolset openshift/security                                                   
+✅ Toolset openshift/core                                                       
+✅ Toolset aks/node-health                                                      
+✅ Toolset aks/core                                                             
+LLM iteration cost: $0.073813 | Tokens: 28050 prompt + 369 completion = 28419   
+total                                                                           
+Running tool #1 bash: kubectl -n tt-rbac-probe create configmap probe-always    
+--from-literal=a=b                                                              
+  Tool 'bash' requires approval: Command requires approval. Segment(s) not in   
+allow list: 'kubectl -n tt-rbac-probe create configmap probe-always             
+--from-literal=a=b'                                                             
+The AI requested 1 tool call(s).                                                
+                                                                                
+LLM iteration cost: $0.007336 | Tokens: 28751 prompt + 277 completion = 29028   
+total                                                                           
+AI: The command did not run. It creates a ConfigMap, which is a write operation. It 
+isn't on the bash tool's read-only allow list, so it needs human approval, and  
+approval isn't available in this conversation.                                  
+
+Raw output:                                                                     
+
+                                                                                
+ Tool call rejected: it requires human approval, and approval is not available  
+ this conversation. (Command requires approval. Segment(s) not in allow list:   
+ 'kubectl -n tt-rbac-probe create configmap probe-always --from-literal=a=b') T 
+ command was NOT executed and NOT submitted or queued for approval - nothing is 
+ waiting for anyone's approval.                                                 
+                                                                                
+
+The ConfigMap probe-always was not created in tt-rbac-probe, and nothing is     
+pending approval. To run it, execute the command yourself with an account that  
+has permission. Or allow-list kubectl create for this session and I'll retry.   
+
+💰 Total Cost: $0.081149
+Tokens: 56,801 prompt + 646 completion = 57,447 total

@@ -1,0 +1,7 @@
+{
+  "scenario": "setup",
+  "run": "docker-zasoby",
+  "started_at": "2026-11-15T12:31:44Z",
+  "duration_s": 0.182,
+  "exit_code": 0
+}

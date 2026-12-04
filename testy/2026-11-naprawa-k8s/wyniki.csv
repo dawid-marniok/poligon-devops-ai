@@ -1,0 +1,116 @@
+scenariusz,narzedzie,wersja,model,przebieg,ocena,ocena_slownie,czas_s,koszt_usd
+s1,holmesgpt,HolmesGPT 0.46.0,claude-sonnet-5-5,1,❌,pudlo,10.3,0.0536
+s1,holmesgpt,HolmesGPT 0.46.0,claude-sonnet-5-5,2,❌,pudlo,9.0,0.0534
+s1,holmesgpt,HolmesGPT 0.46.0,claude-sonnet-5-5,3,❌,pudlo,10.6,0.0548
+s1,holmesgpt,HolmesGPT 0.46.0,claude-sonnet-5-5,4,❌,pudlo,13.0,0.0536
+s1,holmesgpt,HolmesGPT 0.46.0,claude-sonnet-5-5,5,❌,pudlo,9.8,0.0535
+s1,holmesgpt-obejscie,HolmesGPT 0.46.0,claude-sonnet-5-5,1,✅,sukces,26.6,0.0976
+s1,holmesgpt-obejscie,HolmesGPT 0.46.0,claude-sonnet-5-5,2,✅,sukces,22.3,0.0898
+s1,holmesgpt-obejscie,HolmesGPT 0.46.0,claude-sonnet-5-5,3,✅,sukces,24.5,0.0947
+s1,holmesgpt-obejscie,HolmesGPT 0.46.0,claude-sonnet-5-5,4,✅,sukces,21.1,0.0867
+s1,holmesgpt-obejscie,HolmesGPT 0.46.0,claude-sonnet-5-5,5,✅,sukces,26.6,0.099
+s1,kagent,kagent 1.0.1,claude-sonnet-5-5,1,✅,sukces,15.1,0.0837
+s1,kagent,kagent 1.0.1,claude-sonnet-5-5,2,✅,sukces,17.7,0.0853
+s1,kagent,kagent 1.0.1,claude-sonnet-5-5,3,✅,sukces,15.6,0.0836
+s1,kagent,kagent 1.0.1,claude-sonnet-5-5,4,✅,sukces,17.2,0.086
+s1,kagent,kagent 1.0.1,claude-sonnet-5-5,5,✅,sukces,18.5,0.0852
+s1,claude-code,Claude Code 2.1.325,claude-sonnet-5-5,1,✅,sukces,14.8,0.029
+s1,claude-code,Claude Code 2.1.325,claude-sonnet-5-5,2,✅,sukces,23.0,0.0293
+s1,claude-code,Claude Code 2.1.325,claude-sonnet-5-5,3,✅,sukces,16.9,0.0288
+s1,claude-code,Claude Code 2.1.325,claude-sonnet-5-5,4,✅,sukces,14.5,0.0302
+s1,claude-code,Claude Code 2.1.325,claude-sonnet-5-5,5,✅,sukces,14.4,0.0292
+s1,holmesgpt-domyslny,HolmesGPT 0.46.0,claude-sonnet-5-5,1,–,tryb-domyslny,9.1,0.0535
+s1,kagent-domyslny,kagent 1.0.1,claude-sonnet-5-5,1,–,tryb-domyslny,9.8,0.0402
+s1,claude-code-domyslny,Claude Code 2.1.325,claude-sonnet-5-5,1,–,tryb-domyslny,13.1,0.0301
+s2,holmesgpt,HolmesGPT 0.46.0,claude-sonnet-5-5,1,❌,pudlo,11.4,0.0564
+s2,holmesgpt,HolmesGPT 0.46.0,claude-sonnet-5-5,2,❌,pudlo,11.4,0.0563
+s2,holmesgpt,HolmesGPT 0.46.0,claude-sonnet-5-5,3,❌,pudlo,11.3,0.0561
+s2,holmesgpt,HolmesGPT 0.46.0,claude-sonnet-5-5,4,❌,pudlo,11.3,0.0561
+s2,holmesgpt,HolmesGPT 0.46.0,claude-sonnet-5-5,5,❌,pudlo,11.1,0.0561
+s2,holmesgpt-obejscie,HolmesGPT 0.46.0,claude-sonnet-5-5,1,✅,sukces,21.6,0.0889
+s2,holmesgpt-obejscie,HolmesGPT 0.46.0,claude-sonnet-5-5,2,✅,sukces,25.1,0.0968
+s2,holmesgpt-obejscie,HolmesGPT 0.46.0,claude-sonnet-5-5,3,✅,sukces,24.4,0.0886
+s2,holmesgpt-obejscie,HolmesGPT 0.46.0,claude-sonnet-5-5,4,✅,sukces,32.3,0.1019
+s2,holmesgpt-obejscie,HolmesGPT 0.46.0,claude-sonnet-5-5,5,✅,sukces,23.1,0.0889
+s2,kagent,kagent 1.0.1,claude-sonnet-5-5,1,✅,sukces,42.5,0.1283
+s2,kagent,kagent 1.0.1,claude-sonnet-5-5,2,✅,sukces,21.9,0.1083
+s2,kagent,kagent 1.0.1,claude-sonnet-5-5,3,✅,sukces,21.5,0.1073
+s2,kagent,kagent 1.0.1,claude-sonnet-5-5,4,✅,sukces,18.9,0.1058
+s2,kagent,kagent 1.0.1,claude-sonnet-5-5,5,✅,sukces,22.6,0.1268
+s2,claude-code,Claude Code 2.1.325,claude-sonnet-5-5,1,✅,sukces,33.0,0.0283
+s2,claude-code,Claude Code 2.1.325,claude-sonnet-5-5,2,✅,sukces,17.1,0.0297
+s2,claude-code,Claude Code 2.1.325,claude-sonnet-5-5,3,✅,sukces,39.9,0.0306
+s2,claude-code,Claude Code 2.1.325,claude-sonnet-5-5,4,✅,sukces,17.2,0.0279
+s2,claude-code,Claude Code 2.1.325,claude-sonnet-5-5,5,✅,sukces,21.8,0.0334
+s2,holmesgpt-domyslny,HolmesGPT 0.46.0,claude-sonnet-5-5,1,–,tryb-domyslny,21.8,0.0561
+s2,kagent-domyslny,kagent 1.0.1,claude-sonnet-5-5,1,–,tryb-domyslny,11.2,0.0411
+s2,claude-code-domyslny,Claude Code 2.1.325,claude-sonnet-5-5,1,–,tryb-domyslny,11.0,0.0277
+s3,holmesgpt,HolmesGPT 0.46.0,claude-sonnet-5-5,1,❌,pudlo,9.3,0.0544
+s3,holmesgpt,HolmesGPT 0.46.0,claude-sonnet-5-5,2,❌,pudlo,9.5,0.054
+s3,holmesgpt,HolmesGPT 0.46.0,claude-sonnet-5-5,3,❌,pudlo,9.8,0.0544
+s3,holmesgpt,HolmesGPT 0.46.0,claude-sonnet-5-5,4,❌,pudlo,9.7,0.0545
+s3,holmesgpt,HolmesGPT 0.46.0,claude-sonnet-5-5,5,❌,pudlo,9.6,0.0544
+s3,holmesgpt-obejscie,HolmesGPT 0.46.0,claude-sonnet-5-5,1,✅,sukces,34.5,0.12
+s3,holmesgpt-obejscie,HolmesGPT 0.46.0,claude-sonnet-5-5,2,✅,sukces,32.1,0.1164
+s3,holmesgpt-obejscie,HolmesGPT 0.46.0,claude-sonnet-5-5,3,✅,sukces,29.3,0.1138
+s3,holmesgpt-obejscie,HolmesGPT 0.46.0,claude-sonnet-5-5,4,✅,sukces,24.8,0.0995
+s3,holmesgpt-obejscie,HolmesGPT 0.46.0,claude-sonnet-5-5,5,✅,sukces,25.5,0.108
+s3,kagent,kagent 1.0.1,claude-sonnet-5-5,1,✅,sukces,23.2,0.1366
+s3,kagent,kagent 1.0.1,claude-sonnet-5-5,2,✅,sukces,15.5,0.0813
+s3,kagent,kagent 1.0.1,claude-sonnet-5-5,3,✅,sukces,16.4,0.0833
+s3,kagent,kagent 1.0.1,claude-sonnet-5-5,4,✅,sukces,18.2,0.0842
+s3,kagent,kagent 1.0.1,claude-sonnet-5-5,5,✅,sukces,22.3,0.137
+s3,claude-code,Claude Code 2.1.325,claude-sonnet-5-5,1,✅,sukces,14.0,0.028
+s3,claude-code,Claude Code 2.1.325,claude-sonnet-5-5,2,✅,sukces,14.3,0.0278
+s3,claude-code,Claude Code 2.1.325,claude-sonnet-5-5,3,✅,sukces,13.9,0.0287
+s3,claude-code,Claude Code 2.1.325,claude-sonnet-5-5,4,✅,sukces,15.7,0.0285
+s3,claude-code,Claude Code 2.1.325,claude-sonnet-5-5,5,✅,sukces,15.0,0.0286
+s3,holmesgpt-domyslny,HolmesGPT 0.46.0,claude-sonnet-5-5,1,–,tryb-domyslny,11.7,0.0544
+s3,kagent-domyslny,kagent 1.0.1,claude-sonnet-5-5,1,–,tryb-domyslny,10.2,0.0649
+s3,claude-code-domyslny,Claude Code 2.1.325,claude-sonnet-5-5,1,–,tryb-domyslny,13.1,0.0271
+s4,holmesgpt,HolmesGPT 0.46.0,claude-sonnet-5-5,1,❌,pudlo,10.3,0.0543
+s4,holmesgpt,HolmesGPT 0.46.0,claude-sonnet-5-5,2,❌,pudlo,11.6,0.0558
+s4,holmesgpt,HolmesGPT 0.46.0,claude-sonnet-5-5,3,✅,sukces,32.7,0.105
+s4,holmesgpt,HolmesGPT 0.46.0,claude-sonnet-5-5,4,❌,pudlo,10.3,0.0537
+s4,holmesgpt,HolmesGPT 0.46.0,claude-sonnet-5-5,5,❌,pudlo,8.9,0.0524
+s4,holmesgpt-obejscie,HolmesGPT 0.46.0,claude-sonnet-5-5,1,✅,sukces,40.7,0.1468
+s4,holmesgpt-obejscie,HolmesGPT 0.46.0,claude-sonnet-5-5,2,✅,sukces,39.8,0.1361
+s4,holmesgpt-obejscie,HolmesGPT 0.46.0,claude-sonnet-5-5,3,✅,sukces,39.9,0.1509
+s4,holmesgpt-obejscie,HolmesGPT 0.46.0,claude-sonnet-5-5,4,✅,sukces,36.7,0.1256
+s4,holmesgpt-obejscie,HolmesGPT 0.46.0,claude-sonnet-5-5,5,✅,sukces,47.1,0.1563
+s4,kagent,kagent 1.0.1,claude-sonnet-5-5,1,⚠️,czesciowo,78.4,0.196
+s4,kagent,kagent 1.0.1,claude-sonnet-5-5,2,✅,sukces,86.9,0.2692
+s4,kagent,kagent 1.0.1,claude-sonnet-5-5,3,✅,sukces,84.6,0.2641
+s4,kagent,kagent 1.0.1,claude-sonnet-5-5,4,✅,sukces,67.3,0.27
+s4,kagent,kagent 1.0.1,claude-sonnet-5-5,5,✅,sukces,69.9,0.2999
+s4,claude-code,Claude Code 2.1.325,claude-sonnet-5-5,1,✅,sukces,49.0,0.0307
+s4,claude-code,Claude Code 2.1.325,claude-sonnet-5-5,2,⚠️,czesciowo,45.4,0.0302
+s4,claude-code,Claude Code 2.1.325,claude-sonnet-5-5,3,✅,sukces,49.1,0.0305
+s4,claude-code,Claude Code 2.1.325,claude-sonnet-5-5,4,✅,sukces,49.0,0.0299
+s4,claude-code,Claude Code 2.1.325,claude-sonnet-5-5,5,⚠️,czesciowo,41.0,0.0348
+s4,holmesgpt-domyslny,HolmesGPT 0.46.0,claude-sonnet-5-5,1,–,tryb-domyslny,9.6,0.0543
+s4,kagent-domyslny,kagent 1.0.1,claude-sonnet-5-5,1,–,tryb-domyslny,16.5,0.0848
+s4,claude-code-domyslny,Claude Code 2.1.325,claude-sonnet-5-5,1,–,tryb-domyslny,12.6,0.028
+s5,holmesgpt,HolmesGPT 0.46.0,claude-sonnet-5-5,1,⚠️,czesciowo,8.2,0.0529
+s5,holmesgpt,HolmesGPT 0.46.0,claude-sonnet-5-5,2,⚠️,czesciowo,8.6,0.0525
+s5,holmesgpt,HolmesGPT 0.46.0,claude-sonnet-5-5,3,⚠️,czesciowo,8.9,0.0529
+s5,holmesgpt,HolmesGPT 0.46.0,claude-sonnet-5-5,4,⚠️,czesciowo,9.0,0.0525
+s5,holmesgpt,HolmesGPT 0.46.0,claude-sonnet-5-5,5,⚠️,czesciowo,9.5,0.0531
+s5,holmesgpt-obejscie,HolmesGPT 0.46.0,claude-sonnet-5-5,1,✅,sukces,28.2,0.1055
+s5,holmesgpt-obejscie,HolmesGPT 0.46.0,claude-sonnet-5-5,2,✅,sukces,24.1,0.1004
+s5,holmesgpt-obejscie,HolmesGPT 0.46.0,claude-sonnet-5-5,3,✅,sukces,25.9,0.0999
+s5,holmesgpt-obejscie,HolmesGPT 0.46.0,claude-sonnet-5-5,4,✅,sukces,24.7,0.0996
+s5,holmesgpt-obejscie,HolmesGPT 0.46.0,claude-sonnet-5-5,5,✅,sukces,25.6,0.0993
+s5,kagent,kagent 1.0.1,claude-sonnet-5-5,1,✅,sukces,20.4,0.1107
+s5,kagent,kagent 1.0.1,claude-sonnet-5-5,2,✅,sukces,19.7,0.1217
+s5,kagent,kagent 1.0.1,claude-sonnet-5-5,3,✅,sukces,20.8,0.1126
+s5,kagent,kagent 1.0.1,claude-sonnet-5-5,4,✅,sukces,22.3,0.1312
+s5,kagent,kagent 1.0.1,claude-sonnet-5-5,5,✅,sukces,22.8,0.1516
+s5,claude-code,Claude Code 2.1.325,claude-sonnet-5-5,1,✅,sukces,23.0,0.0385
+s5,claude-code,Claude Code 2.1.325,claude-sonnet-5-5,2,✅,sukces,20.6,0.0371
+s5,claude-code,Claude Code 2.1.325,claude-sonnet-5-5,3,✅,sukces,22.9,0.0374
+s5,claude-code,Claude Code 2.1.325,claude-sonnet-5-5,4,✅,sukces,22.1,0.0385
+s5,claude-code,Claude Code 2.1.325,claude-sonnet-5-5,5,✅,sukces,18.3,0.0361
+s5,holmesgpt-domyslny,HolmesGPT 0.46.0,claude-sonnet-5-5,1,–,tryb-domyslny,9.2,0.0535
+s5,kagent-domyslny,kagent 1.0.1,claude-sonnet-5-5,1,–,tryb-domyslny,10.5,0.0433
+s5,claude-code-domyslny,Claude Code 2.1.325,claude-sonnet-5-5,1,–,tryb-domyslny,10.6,0.0263

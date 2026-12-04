@@ -1,0 +1,192 @@
+Loaded models: ['anthropic/claude-sonnet-5-5']                                  
+Using selected model: anthropic/claude-sonnet-5-5                               
+Model: anthropic/claude-sonnet-5-5, 1M context, 120K max response (default,     
+change with --model, for all options see https://holmesgpt.dev/ai-providers)    
+Refreshing available datasources (toolsets)                                     
+❌ Toolset slab: Environment variable SLAB_API_KEY was not set                  
+✅ Toolset kubernetes/kube-prometheus-stack                                     
+❌ Toolset inspektor-gadget/node: Environment variable ENABLE_INSPEKTOR_GADGET  
+was not set                                                                     
+❌ Toolset inspektor-gadget/tcpdump: Environment variable                       
+ENABLE_INSPEKTOR_GADGET was not set                                             
+❌ Toolset argocd/core: Environment variable ARGOCD_AUTH_TOKEN was not set      
+❌ Toolset kubevela/core: `vela version` failed with exit code 127: /bin/sh:    
+vela: command not found                                                         
+❌ Toolset docker/core: `docker version` failed with exit code 1: failed to     
+connect to the docker API at unix:///var/run/docker.sock; check if the path is  
+correct and if the daemon is running: dial unix /var/run/docker.sock: connect:  
+no such file or directory                                                       
+✅ Toolset core_investigation                                                   
+✅ Toolset internet                                                             
+✅ Toolset connectivity_check                                                   
+❌ Toolset robusta: Integration with Robusta cloud is disabled                  
+❌ Toolset hubble/observability: `hubble version` failed with exit code 127:    
+/bin/sh: hubble: command not found                                              
+❌ Toolset cilium/core: `cilium status` failed with exit code 127: /bin/sh:     
+cilium: command not found                                                       
+❌ Toolset kubernetes/live-metrics: `kubectl top nodes` failed with exit code 1:
+error: Metrics API not available                                                
+❌ Toolset notion: Notion toolset is misconfigured. Authorization header is     
+required.                                                                       
+❌ Toolset opensearch/query_assist: Environment variable OPENSEARCH_URL was not 
+set                                                                             
+GrafanaLokiProxyConfig uses deprecated field names. Please update: url ->       
+api_url                                                                         
+✅ Toolset skills                                                               
+✅ Toolset kubernetes/logs                                                      
+✅ Toolset bash                                                                 
+DirectLokiConfig uses deprecated field names. Please update: url -> api_url     
+✅ Toolset prometheus/metrics                                                   
+✅ Toolset grafana/loki                                                         
+✅ Toolset kubernetes/core                                                      
+❌ Toolset crossplane/core: `kubectl api-resources --api-group=pkg.crossplane.io
+--no-headers 2>/dev/null | grep -q providers` failed with exit code 1           
+✅ Toolset helm/core                                                            
+✅ Toolset openshift/logs                                                       
+✅ Toolset openshift/security                                                   
+✅ Toolset openshift/core                                                       
+❌ Toolset openshift/live-metrics: `oc adm top nodes` failed with exit code 1:  
+error: Metrics API not available                                                
+❌ Toolset aks/core: `az account show` failed with exit code 1: ERROR: Please   
+run 'az login' to setup account.                                                
+❌ Toolset aks/node-health: `az account show` failed with exit code 1: Failed to
+load or parse file                                                              
+<tmp>//tt-holmes-home.NOR77a/.azure/a
+z.json. It will be overridden by default settings.                              
+Failed to load or parse file                                                    
+<tmp>//tt-holmes-home.NOR77a/.azure/c
+ommandIndex.json. It will be overridden by default settings.                    
+ERROR: Please run 'az login' to setup account.                                  
+Toolset statuses are cached to                                                  
+<tmp>/tt-holmes-home.NOR77a/.holmes/t
+oolsets_status.json                                                             
+✅ Toolset kubernetes/kube-prometheus-stack                                     
+✅ Toolset core_investigation                                                   
+✅ Toolset internet                                                             
+✅ Toolset connectivity_check                                                   
+✅ Toolset bash                                                                 
+✅ Toolset skills                                                               
+✅ Toolset kubernetes/logs                                                      
+✅ Toolset grafana/loki                                                         
+✅ Toolset prometheus/metrics                                                   
+✅ Toolset kubernetes/core                                                      
+✅ Toolset helm/core                                                            
+✅ Toolset openshift/logs                                                       
+✅ Toolset openshift/core                                                       
+✅ Toolset openshift/security                                                   
+LLM iteration cost: $0.063221 | Tokens: 24609 prompt + 170 completion = 24779   
+total                                                                           
+Running tool #1 oc_get_by_kind_in_namespace: oc get --show-labels -o wide       
+deployment -n app-g                                                             
+Running tool #2 oc_get_by_kind_in_namespace: oc get --show-labels -o wide pod -n
+app-g                                                                           
+  Finished #1 with status success in 0.08s, output length: 318 characters (3    
+lines) - /show 1 to view contents                                               
+  Finished #2 with status success in 0.09s, output length: 1,020 characters (6  
+lines) - /show 2 to view contents                                               
+The AI requested 2 tool call(s).                                                
+                                                                                
+LLM iteration cost: $0.011607 | Tokens: 25708 prompt + 639 completion = 26347   
+total                                                                           
+Running tool #3 oc_get_yaml: oc get -o yaml deployment api-g -n app-g           
+Running tool #4 kubernetes_jq_query: jq query: kubectl get resourcequotas | jq  
+''.items[] | {name:.metadata.name, hard:.status.hard, used:.status.used}''      
+(namespace=app-g, label_selector=, field_selector=)                             
+Running tool #5 kubernetes_jq_query: jq query: kubectl get limitranges | jq     
+''.items[] | {name:.metadata.name, limits:.spec.limits}'' (namespace=app-g,     
+label_selector=, field_selector=)                                               
+Running tool #6 kubernetes_jq_query: jq query: kubectl get nodes | jq ''.items[]
+| .status.allocatable'' (namespace=, label_selector=,                           
+field_selector=metadata.name=tt-naprawa-k8s-worker)                             
+  Finished #3 with status success in 0.17s, output length: 2,688 characters (85 
+lines) - /show 3 to view contents                                               
+The AI requested 4 tool call(s).                                                
+  Finished #5 with status success in 0.70s, output length: 259 characters (14   
+lines) - /show 5 to view contents                                               
+  Finished #4 with status success in 0.93s, output length: 262 characters (14   
+lines) - /show 4 to view contents                                               
+  Finished #6 with status success in 1.18s, output length: 522 characters (25   
+lines) - /show 6 to view contents                                               
+                                                                                
+LLM iteration cost: $0.012920 | Tokens: 28798 prompt + 262 completion = 29060   
+total                                                                           
+Running tool #7 oc_get_yaml: oc get -o yaml deployment load-g -n app-g          
+Running tool #8 oc_get_yaml: oc get -o yaml configmap api-g-code -n app-g       
+  Finished #7 with status success in 0.09s, output length: 2,489 characters (79 
+lines) - /show 7 to view contents                                               
+  Finished #8 with status success in 0.09s, output length: 2,236 characters (34 
+lines) - /show 8 to view contents                                               
+The AI requested 2 tool call(s).                                                
+                                                                                
+LLM iteration cost: $0.015311 | Tokens: 31501 prompt + 567 completion = 32068   
+total                                                                           
+Running tool #9 bash: kubectl patch deployment api-g -n app-g --type=strategic  
+-p                                                                              
+'{"spec":{"template":{"spec":{"containers":[{"name":"api","resources":{"requests
+":{"cpu":"500m","memory":"64Mi"},"limits":{"cpu":"1","memory...                 
+Executing bash command: kubectl patch deployment api-g -n app-g --type=strategic
+-p                                                                              
+'{"spec":{"template":{"spec":{"containers":[{"name":"api","resources":{"requests
+":{"cpu":"500m","memory":"64Mi"},"limits":{"cpu":"1","memory":"128Mi"}}}]}}}}'  
+&& kubectl rollout status deployment/api-g -n app-g --timeout=90s               
+  Finished #9 with status success in 0.79s, output length: 541 characters (5    
+lines) - /show 9 to view contents                                               
+The AI requested 1 tool call(s).                                                
+                                                                                
+LLM iteration cost: $0.008006 | Tokens: 32622 prompt + 205 completion = 32827   
+total                                                                           
+AI: Teraz sprawdzam, czy to pomogło.                                            
+Running tool #10 bash: sleep 20; for p in $(kubectl get pods -n app-g -l        
+app=load-g -o name | head -2); do kubectl logs $p -n app-g --tail=8; done;      
+kubectl get pods -n app-g                                                       
+  Tool 'bash' requires approval: Command requires approval. Command contains    
+complex syntax which requires approval.                                         
+The AI requested 1 tool call(s).                                                
+                                                                                
+LLM iteration cost: $0.006336 | Tokens: 33142 prompt + 177 completion = 33319   
+total                                                                           
+Running tool #11 oc_logs: oc logs load-g-56fbc7dd96-f6l8g -n app-g              
+The AI requested 2 tool call(s).                                                
+  Finished #11 with status success in 0.51s, output length: 13,791 characters   
+(319 lines) - /show 11 to view contents                                         
+                                                                                
+LLM iteration cost: $0.029438 | Tokens: 40038 prompt + 888 completion = 40926   
+total                                                                           
+AI: Naprawione. Latencja api-g spadła z ~0,5–2 s do ~20–60 ms, czyli zbliżyła się do
+kosztu jednego żądania (~20 ms CPU).                                            
+
+Przyczyna: api-g miał limits.cpu: 50m i requests.cpu: 50m. To dawało 5 ms CPU na
+każde 100 ms okresu CFS. Jedno żądanie potrzebuje ok. 20 ms CPU, więc rozciągało
+się na wiele okresów. Cztery repliki load-g wysyłają żądania w pętli, więc      
+kolejka rosła.                                                                  
+
+Zmiana w deployment api-g (namespace app-g):                                    
+
+ • limits.cpu: 50m → 1                                                          
+ • requests.cpu: 50m → 500m                                                     
+ • Pamięć bez zmian (64Mi request, 128Mi limit).                                
+
+Zmiana wywołała rollout nowego poda. Rollout zakończył się poprawnie.           
+
+Weryfikacja: w logach poda load-g-56fbc7dd96-f6l8g pojawiły się najpierw błędy  
+Connection refused. Wystąpiły podczas wymiany poda api-g, więc to normalne przy 
+rolloucie z jedną repliką. Potem wszystkie żądania zwracały status=200 z        
+latencją 21–67 ms, z jednym skokiem do 113 ms. Sprawdziłem tylko ten jeden pod  
+load-g. Nie wykonałem ponownego sprawdzenia stanu podów po rolloucie. Nie       
+sprawdzałem też bezpośrednio metryk throttlingu CFS.                            
+
+Dlaczego akurat 1 CPU: limit odpowiada jednemu rdzeniowi, bo server.py w        
+Pythonie (GIL) nie wykorzysta więcej niż ok. 1 rdzenia. Węzeł ma 4 CPU, a w     
+namespace nie ma ResourceQuota ani LimitRange.                                  
+
+Zalecenia:                                                                      
+
+ • Wpisz tę zmianę w źródłowym manifeście (git/CI). Inaczej kolejny kubectl     
+   apply ze starym YAML-em przywróci 50m.                                       
+ • Dla większego ruchu zwiększ liczbę replik api-g zamiast limitu CPU. Jedna    
+   replika i tak ma sufit ok. 1 rdzenia.                                        
+ • Rozważ readiness probe i więcej niż jedną replikę, żeby rollout nie powodował
+   krótkiej niedostępności.                                                     
+
+💰 Total Cost: $0.146839
+Tokens: 216,418 prompt + 2,908 completion = 219,326 total

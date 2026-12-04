@@ -1,0 +1,7 @@
+{
+  "scenario": "setup",
+  "run": "proba-zapisu-kagent-3",
+  "started_at": "2026-11-15T12:45:21Z",
+  "duration_s": 6.224,
+  "exit_code": 0
+}

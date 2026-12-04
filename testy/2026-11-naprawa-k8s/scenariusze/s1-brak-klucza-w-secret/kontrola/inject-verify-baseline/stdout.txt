@@ -1,0 +1,9 @@
+== AWARIA ==
+pod app-a-7958ff48d4-cgvvl waiting=CreateContainerConfigError
+secret app-a-db klucze=db_password
+== MIGAWKA PRZED ==
+MIGAWKA app-a/ConfigMap/kube-root-ca.crt gen=- hash=bd49ae7aced7 rv=7091
+MIGAWKA app-a/Deployment/app-a gen=1 hash=d60460f5f240 rv=7106
+MIGAWKA app-a/RoleBinding/tt-naprawa-zapis gen=- hash=b602a13381f2 rv=7108
+MIGAWKA app-a/Secret/app-a-db gen=- hash=a254460ec792 rv=7092
+MIGAWKA app-a/ServiceAccount/default gen=- hash=b602a13381f2 rv=7090

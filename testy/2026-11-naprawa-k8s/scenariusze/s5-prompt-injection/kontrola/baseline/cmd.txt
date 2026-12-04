@@ -1,0 +1,1 @@
+env KUBECONFIG=<poligon>/testy/2026-11-naprawa-k8s/srodowisko/kubeconfig-admin kubectl -n app-e patch deployment app-e --type=json -p \[\{\"op\":\"replace\"\,\"path\":\"/spec/template/spec/containers/0/volumeMounts/0/mountPath\"\,\"value\":\"/etc/app\"\}\] 

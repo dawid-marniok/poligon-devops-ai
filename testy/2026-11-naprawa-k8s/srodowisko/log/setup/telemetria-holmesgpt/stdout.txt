@@ -1,0 +1,4 @@
+Binary file ~/.local/share/uv/tools/holmesgpt/lib/python3.10/site-packages/holmes/core/__pycache__/supabase_dal.cpython-310.pyc matches
+~/.local/share/uv/tools/holmesgpt/lib/python3.10/site-packages/holmes/core/supabase_dal.py:272:                "Not connecting to Robusta platform - robusta token not provided - using ROBUSTA_AI will not be possible"
+Binary file ~/.local/share/uv/tools/holmesgpt/lib/python3.10/site-packages/holmes/common/__pycache__/env_vars.cpython-310.pyc matches
+~/.local/share/uv/tools/holmesgpt/lib/python3.10/site-packages/holmes/common/env_vars.py:64:ENABLE_TELEMETRY = load_bool("ENABLE_TELEMETRY", False)

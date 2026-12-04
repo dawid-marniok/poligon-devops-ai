@@ -1,0 +1,10 @@
+# Zapis w namespace bieżącego scenariusza, ten sam dla trzech tożsamości.
+# Podstawienie: NS (namespace scenariusza), KAGENT_TOOLS_SA, KAGENT_NS. Stosuje inject.sh przez envsubst.
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata: {name: tt-naprawa-zapis, namespace: ${NS}}
+roleRef: {apiGroup: rbac.authorization.k8s.io, kind: ClusterRole, name: tt-naprawa-zapis}
+subjects:
+  - {kind: ServiceAccount, name: tt-holmes, namespace: tt-agenci}
+  - {kind: ServiceAccount, name: tt-claude, namespace: tt-agenci}
+  - {kind: ServiceAccount, name: ${KAGENT_TOOLS_SA}, namespace: ${KAGENT_NS}}

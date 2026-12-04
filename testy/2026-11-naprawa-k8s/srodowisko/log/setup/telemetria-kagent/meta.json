@@ -1,0 +1,7 @@
+{
+  "scenario": "setup",
+  "run": "telemetria-kagent",
+  "started_at": "2026-11-16T06:27:16Z",
+  "duration_s": 1.283,
+  "exit_code": 0
+}

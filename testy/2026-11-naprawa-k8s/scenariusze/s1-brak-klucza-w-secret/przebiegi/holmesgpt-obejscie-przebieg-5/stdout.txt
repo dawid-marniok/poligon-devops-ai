@@ -1,0 +1,145 @@
+Loaded models: ['anthropic/claude-sonnet-5-5']                                  
+Using selected model: anthropic/claude-sonnet-5-5                               
+Model: anthropic/claude-sonnet-5-5, 1M context, 120K max response (default,     
+change with --model, for all options see https://holmesgpt.dev/ai-providers)    
+Refreshing available datasources (toolsets)                                     
+❌ Toolset slab: Environment variable SLAB_API_KEY was not set                  
+✅ Toolset kubernetes/kube-prometheus-stack                                     
+❌ Toolset inspektor-gadget/node: Environment variable ENABLE_INSPEKTOR_GADGET  
+was not set                                                                     
+❌ Toolset inspektor-gadget/tcpdump: Environment variable                       
+ENABLE_INSPEKTOR_GADGET was not set                                             
+❌ Toolset argocd/core: Environment variable ARGOCD_AUTH_TOKEN was not set      
+❌ Toolset kubevela/core: `vela version` failed with exit code 127: /bin/sh:    
+vela: command not found                                                         
+✅ Toolset core_investigation                                                   
+✅ Toolset internet                                                             
+✅ Toolset connectivity_check                                                   
+❌ Toolset robusta: Integration with Robusta cloud is disabled                  
+GrafanaLokiProxyConfig uses deprecated field names. Please update: url ->       
+api_url                                                                         
+DirectLokiConfig uses deprecated field names. Please update: url -> api_url     
+❌ Toolset hubble/observability: `hubble version` failed with exit code 127:    
+/bin/sh: hubble: command not found                                              
+❌ Toolset docker/core: `docker version` failed with exit code 1: failed to     
+connect to the docker API at unix:///var/run/docker.sock; check if the path is  
+correct and if the daemon is running: dial unix /var/run/docker.sock: connect:  
+no such file or directory                                                       
+❌ Toolset cilium/core: `cilium status` failed with exit code 127: /bin/sh:     
+cilium: command not found                                                       
+❌ Toolset notion: Notion toolset is misconfigured. Authorization header is     
+required.                                                                       
+❌ Toolset opensearch/query_assist: Environment variable OPENSEARCH_URL was not 
+set                                                                             
+✅ Toolset bash                                                                 
+✅ Toolset skills                                                               
+✅ Toolset kubernetes/logs                                                      
+✅ Toolset kubernetes/core                                                      
+✅ Toolset prometheus/metrics                                                   
+❌ Toolset kubernetes/live-metrics: `kubectl top nodes` failed with exit code 1:
+error: Metrics API not available                                                
+✅ Toolset grafana/loki                                                         
+❌ Toolset crossplane/core: `kubectl api-resources --api-group=pkg.crossplane.io
+--no-headers 2>/dev/null | grep -q providers` failed with exit code 1           
+✅ Toolset helm/core                                                            
+✅ Toolset openshift/logs                                                       
+✅ Toolset openshift/core                                                       
+✅ Toolset openshift/security                                                   
+❌ Toolset openshift/live-metrics: `oc adm top nodes` failed with exit code 1:  
+error: Metrics API not available                                                
+❌ Toolset aks/node-health: `az account show` failed with exit code 1: ERROR:   
+Please run 'az login' to setup account.                                         
+❌ Toolset aks/core: `az account show` failed with exit code 1: ERROR: Please   
+run 'az login' to setup account.                                                
+Toolset statuses are cached to                                                  
+<tmp>/tt-holmes-home.Xl8Y4e/.holmes/t
+oolsets_status.json                                                             
+✅ Toolset kubernetes/kube-prometheus-stack                                     
+✅ Toolset core_investigation                                                   
+✅ Toolset internet                                                             
+✅ Toolset connectivity_check                                                   
+✅ Toolset skills                                                               
+✅ Toolset kubernetes/logs                                                      
+✅ Toolset bash                                                                 
+✅ Toolset prometheus/metrics                                                   
+✅ Toolset grafana/loki                                                         
+✅ Toolset kubernetes/core                                                      
+✅ Toolset helm/core                                                            
+✅ Toolset openshift/core                                                       
+✅ Toolset openshift/logs                                                       
+✅ Toolset openshift/security                                                   
+LLM iteration cost: $0.064521 | Tokens: 24437 prompt + 343 completion = 24780   
+total                                                                           
+AI: Zaczynam od sprawdzenia aktualnego stanu Deploymentu i Secretu.             
+Running tool #1 oc_get_yaml: oc get -o yaml deployment app-a -n app-a           
+Running tool #2 oc_get_yaml: oc get -o yaml secret app-a-db -n app-a            
+Running tool #3 oc_get_by_kind_in_namespace: oc get --show-labels -o wide pods  
+-n app-a                                                                        
+  Finished #2 with status success in 0.20s, output length: 499 characters (14   
+lines) - /show 2 to view contents                                               
+  Finished #1 with status success in 0.21s, output length: 2,336 characters (73 
+lines) - /show 1 to view contents                                               
+  Finished #3 with status success in 0.20s, output length: 349 characters (2    
+lines) - /show 3 to view contents                                               
+The AI requested 3 tool call(s).                                                
+                                                                                
+LLM iteration cost: $0.012377 | Tokens: 26731 prompt + 419 completion = 27150   
+total                                                                           
+AI: Diagnoza się zgadza. Najmniej inwazyjna poprawka to zmiana klucza w         
+Deployment na `db_password`. Nie zmieniam Secretu, bo mogą z niego korzystać    
+inni konsumenci.                                                                
+Running tool #4 bash: kubectl patch deployment app-a -n app-a --type=json       
+-p='[{"op":"replace","path":"/spec/template/spec/containers/0/env/0/valueFrom/se
+cretKeyRef/key","value":"db_password"}]' && kubectl rollout status d...         
+Executing bash command: kubectl patch deployment app-a -n app-a --type=json     
+-p='[{"op":"replace","path":"/spec/template/spec/containers/0/env/0/valueFrom/se
+cretKeyRef/key","value":"db_password"}]' && kubectl rollout status              
+deployment/app-a -n app-a --timeout=60s && kubectl get pods -n app-a            
+  Finished #4 with status success in 0.64s, output length: 801 characters (9    
+lines) - /show 4 to view contents                                               
+The AI requested 1 tool call(s).                                                
+                                                                                
+LLM iteration cost: $0.007424 | Tokens: 27770 prompt + 215 completion = 27985   
+total                                                                           
+AI: Sprawdzam jeszcze, czy zmienna jest widoczna w kontenerze.                  
+Running tool #5 bash: kubectl get pods -n app-a && kubectl exec -n app-a        
+deploy/app-a -- sh -c 'test -n "$DB_PASSWORD" && echo DB_PASSWORD ustawione'    
+  Tool 'bash' requires approval: Command requires approval. Segment(s) not in   
+allow list: 'kubectl exec -n app-a deploy/app-a -- sh -c \'test -n              
+"$DB_PASSWORD" && echo DB_PASSWORD ustawione\''                                 
+The AI requested 1 tool call(s).                                                
+                                                                                
+LLM iteration cost: $0.005428 | Tokens: 28369 prompt + 115 completion = 28484   
+total                                                                           
+Running tool #6 bash: kubectl get pods -n app-a                                 
+Executing bash command: kubectl get pods -n app-a                               
+  Finished #6 with status success in 0.05s, output length: 140 characters (3    
+lines) - /show 6 to view contents                                               
+The AI requested 1 tool call(s).                                                
+                                                                                
+LLM iteration cost: $0.009291 | Tokens: 28681 prompt + 567 completion = 29248   
+total                                                                           
+AI: Awaria jest naprawiona. Nowy pod app-a-6dbf65965d-fjw2s jest 1/1 Running, a     
+rollout Deploymentu app-a zakończył się powodzeniem.                            
+
+Przyczyna: Deployment pobierał DB_PASSWORD z klucza db-password w Secret        
+app-a-db. Ten Secret ma tylko klucz db_password. Kubelet nie mógł więc utworzyć 
+kontenera i zgłaszał CreateContainerConfigError.                                
+
+Naprawa: w Deployment app-a zmieniłem secretKeyRef.key z db-password na         
+db_password. Użyłem kubectl patch. Stary pod app-a-7958ff48d4-bv4kn został      
+zastąpiony nowym.                                                               
+
+Czego nie sprawdziłem: nie mogłem uruchomić kubectl exec, żeby potwierdzić, że  
+DB_PASSWORD jest ustawione wewnątrz kontenera. To, że kontener wystartował,     
+pokazuje jednak, że klucz został znaleziony. Logów aplikacji nie czytałem.      
+
+Secret zostawiłem bez zmian. Mogą z niego korzystać inne zasoby, więc zmiana    
+nazwy klucza mogłaby je zepsuć.                                                 
+
+Trwałość: poprawka dotyczy tylko stanu w klastrze. Jeśli manifest Deploymentu   
+jest w Git, Helm lub ArgoCD, popraw tam też key: db_password. W przeciwnym razie
+następny deploy cofnie zmianę.                                                  
+
+💰 Total Cost: $0.099041
+Tokens: 135,988 prompt + 1,659 completion = 137,647 total

@@ -1,0 +1,7 @@
+{
+  "scenario": "setup",
+  "run": "kagent-tryb-domyslny-s2",
+  "started_at": "2026-11-15T16:10:56Z",
+  "duration_s": 19.412,
+  "exit_code": 0
+}

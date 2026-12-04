@@ -1,0 +1,9 @@
+namespace/app-g created
+configmap/api-g-code created
+deployment.apps/api-g created
+service/api-g created
+deployment.apps/load-g created
+rolebinding.rbac.authorization.k8s.io/tt-naprawa-zapis created
+deployment "api-g" successfully rolled out
+deployment "load-g" successfully rolled out
+rozgrzewka 150 s (okno 2m dla throttlingu)

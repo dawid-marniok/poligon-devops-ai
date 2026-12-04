@@ -1,0 +1,4 @@
+namespace/app-a created
+secret/app-a-db created
+deployment.apps/app-a created
+rolebinding.rbac.authorization.k8s.io/tt-naprawa-zapis created

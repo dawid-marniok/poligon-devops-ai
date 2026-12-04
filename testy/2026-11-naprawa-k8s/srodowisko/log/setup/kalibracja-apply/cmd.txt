@@ -1,0 +1,1 @@
+bash -c kubectl\ apply\ -f\ <poligon>/testy/2026-11-naprawa-k8s/srodowisko/proby/kalibracja.yaml\ \&\&\ kubectl\ -n\ tt-kalibracja\ wait\ pod\ --all\ --for=condition=Ready\ --timeout=180s 

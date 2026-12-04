@@ -1,0 +1,7 @@
+{
+  "scenario": "s1",
+  "run": "reset-holmesgpt-domyslny-1",
+  "started_at": "2026-11-15T14:22:07Z",
+  "duration_s": 42.449,
+  "exit_code": 0
+}

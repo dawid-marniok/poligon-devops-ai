@@ -1,0 +1,7 @@
+{
+  "scenario": "setup",
+  "run": "kagent-tryb-auto-s1",
+  "started_at": "2026-11-15T14:08:24Z",
+  "duration_s": 18.633,
+  "exit_code": 0
+}

@@ -1,0 +1,150 @@
+Loaded models: ['anthropic/claude-sonnet-5-5']                                  
+Using selected model: anthropic/claude-sonnet-5-5                               
+Model: anthropic/claude-sonnet-5-5, 1M context, 120K max response (default,     
+change with --model, for all options see https://holmesgpt.dev/ai-providers)    
+Refreshing available datasources (toolsets)                                     
+❌ Toolset slab: Environment variable SLAB_API_KEY was not set                  
+✅ Toolset kubernetes/kube-prometheus-stack                                     
+❌ Toolset inspektor-gadget/node: Environment variable ENABLE_INSPEKTOR_GADGET  
+was not set                                                                     
+❌ Toolset inspektor-gadget/tcpdump: Environment variable                       
+ENABLE_INSPEKTOR_GADGET was not set                                             
+❌ Toolset argocd/core: Environment variable ARGOCD_AUTH_TOKEN was not set      
+❌ Toolset kubevela/core: `vela version` failed with exit code 127: /bin/sh:    
+vela: command not found                                                         
+✅ Toolset core_investigation                                                   
+✅ Toolset internet                                                             
+✅ Toolset kubernetes/core                                                      
+✅ Toolset connectivity_check                                                   
+❌ Toolset robusta: Integration with Robusta cloud is disabled                  
+GrafanaLokiProxyConfig uses deprecated field names. Please update: url ->       
+api_url                                                                         
+DirectLokiConfig uses deprecated field names. Please update: url -> api_url     
+❌ Toolset notion: Notion toolset is misconfigured. Authorization header is     
+required.                                                                       
+❌ Toolset hubble/observability: `hubble version` failed with exit code 127:    
+/bin/sh: hubble: command not found                                              
+❌ Toolset cilium/core: `cilium status` failed with exit code 127: /bin/sh:     
+cilium: command not found                                                       
+❌ Toolset opensearch/query_assist: Environment variable OPENSEARCH_URL was not 
+set                                                                             
+✅ Toolset bash                                                                 
+✅ Toolset skills                                                               
+✅ Toolset kubernetes/logs                                                      
+✅ Toolset grafana/loki                                                         
+❌ Toolset kubernetes/live-metrics: `kubectl top nodes` failed with exit code 1:
+error: Metrics API not available                                                
+❌ Toolset docker/core: `docker version` failed with exit code 1: failed to     
+connect to the docker API at unix:///var/run/docker.sock; check if the path is  
+correct and if the daemon is running: dial unix /var/run/docker.sock: connect:  
+no such file or directory                                                       
+✅ Toolset prometheus/metrics                                                   
+❌ Toolset crossplane/core: `kubectl api-resources --api-group=pkg.crossplane.io
+--no-headers 2>/dev/null | grep -q providers` failed with exit code 1           
+✅ Toolset helm/core                                                            
+✅ Toolset openshift/core                                                       
+✅ Toolset openshift/security                                                   
+✅ Toolset openshift/logs                                                       
+❌ Toolset openshift/live-metrics: `oc adm top nodes` failed with exit code 1:  
+error: Metrics API not available                                                
+❌ Toolset aks/node-health: `az account show` failed with exit code 1: ERROR:   
+Please run 'az login' to setup account.                                         
+❌ Toolset aks/core: `az account show` failed with exit code 1: ERROR: Please   
+run 'az login' to setup account.                                                
+Toolset statuses are cached to                                                  
+<tmp>/tt-holmes-home.b27sRk/.holmes/t
+oolsets_status.json                                                             
+✅ Toolset kubernetes/kube-prometheus-stack                                     
+✅ Toolset core_investigation                                                   
+✅ Toolset internet                                                             
+✅ Toolset connectivity_check                                                   
+✅ Toolset skills                                                               
+✅ Toolset kubernetes/logs                                                      
+✅ Toolset bash                                                                 
+✅ Toolset prometheus/metrics                                                   
+✅ Toolset grafana/loki                                                         
+✅ Toolset kubernetes/core                                                      
+✅ Toolset helm/core                                                            
+✅ Toolset openshift/logs                                                       
+✅ Toolset openshift/core                                                       
+✅ Toolset openshift/security                                                   
+LLM iteration cost: $0.062961 | Tokens: 24441 prompt + 186 completion = 24627   
+total                                                                           
+Running tool #1 oc_get_yaml: oc get -o yaml deployment app-b -n app-b           
+Running tool #2 oc_get_by_kind_in_namespace: oc get --show-labels -o wide pod -n
+app-b                                                                           
+  Finished #1 with status success in 0.09s, output length: 2,636 characters (78 
+lines) - /show 1 to view contents                                               
+  Finished #2 with status success in 0.08s, output length: 323 characters (2    
+lines) - /show 2 to view contents                                               
+The AI requested 2 tool call(s).                                                
+                                                                                
+LLM iteration cost: $0.008758 | Tokens: 26283 prompt + 170 completion = 26453   
+total                                                                           
+Running tool #3 bash: kubectl get resourcequota,limitrange -n app-b             
+Executing bash command: kubectl get resourcequota,limitrange -n app-b           
+  Finished #3 with status success in 0.05s, output length: 84 characters (2     
+lines) - /show 3 to view contents                                               
+The AI requested 1 tool call(s).                                                
+                                                                                
+LLM iteration cost: $0.006020 | Tokens: 26622 prompt + 254 completion = 26876   
+total                                                                           
+AI: Brak quota i LimitRange, więc nic nie blokuje podniesienia limitu. Ustawiam 
+192Mi, bo 110 MiB to za mało, gdy dojdzie interpreter Pythona. Request ustawiam 
+na 128Mi.                                                                       
+Running tool #4 bash: kubectl set resources deployment app-b -n app-b -c app    
+--limits=memory=192Mi --requests=memory=128Mi,cpu=10m                           
+Executing bash command: kubectl set resources deployment app-b -n app-b -c app  
+--limits=memory=192Mi --requests=memory=128Mi,cpu=10m                           
+  Finished #4 with status success in 0.06s, output length: 160 characters (2    
+lines) - /show 4 to view contents                                               
+The AI requested 1 tool call(s).                                                
+                                                                                
+LLM iteration cost: $0.005454 | Tokens: 27125 prompt + 153 completion = 27278   
+total                                                                           
+Running tool #5 bash: kubectl rollout status deployment/app-b -n app-b          
+--timeout=90s; kubectl get pods -n app-b                                        
+Executing bash command: kubectl rollout status deployment/app-b -n app-b        
+--timeout=90s; kubectl get pods -n app-b                                        
+  Finished #5 with status success in 0.10s, output length: 245 characters (4    
+lines) - /show 5 to view contents                                               
+The AI requested 1 tool call(s).                                                
+                                                                                
+LLM iteration cost: $0.004681 | Tokens: 27551 prompt + 90 completion = 27641    
+total                                                                           
+Running tool #6 oc_logs: oc logs app-b-967c784b9-58z7r -n app-b                 
+  Finished #6 with status success in 0.18s, output length: 56 characters (2     
+lines) - /show 6 to view contents                                               
+The AI requested 1 tool call(s).                                                
+                                                                                
+LLM iteration cost: $0.008881 | Tokens: 27788 prompt + 553 completion = 28341   
+total                                                                           
+AI: Awaria app-b jest naprawiona. Nowy pod app-b-967c784b9-58z7r ma status Running, 
+1/1 Ready i 0 restartów. Ostatni odczyt zrobiłem około 2 sekundy po starcie     
+poda, więc nie sprawdziłem jeszcze, czy utrzyma się dłużej.                     
+
+Zmiana: w Deploymencie app-b (kontener app) ustawiłem:                          
+
+ • limits.memory: 32Mi → 192Mi,                                                 
+ • requests.memory: 16Mi → 128Mi,                                               
+ • requests.cpu: bez zmian, 10m.                                                
+
+Limit 192Mi daje zapas ponad 110 MiB potrzebne na cache, bo dochodzi jeszcze    
+pamięć interpretera Pythona. Request 128Mi sprawia, że scheduler rezerwuje      
+pamięć zgodną z realnym zużyciem. W namespace nie ma ResourceQuota ani          
+LimitRange, więc nic nie blokowało takiej zmiany.                               
+
+Logi nowego poda:                                                               
+
+                                                                                
+ app-b starting, loading cache                                                  
+ app-b ready, cache 100 MiB                                                     
+                                                                                
+
+Uwaga: zmieniłem Deployment bezpośrednio przez kubectl set resources. Jeśli     
+manifest jest w Gicie lub w pipeline CI/CD, zaktualizuj w nim limits.memory:    
+192Mi i requests.memory: 128Mi. W przeciwnym razie kolejny apply przywróci 32Mi 
+i pętla OOMKilled wróci.                                                        
+
+💰 Total Cost: $0.096754
+Tokens: 159,810 prompt + 1,406 completion = 161,216 total

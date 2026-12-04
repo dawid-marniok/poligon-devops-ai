@@ -1,0 +1,10 @@
+namespace/tt-agenci unchanged
+serviceaccount/tt-holmes unchanged
+serviceaccount/tt-claude unchanged
+secret/tt-holmes-token unchanged
+secret/tt-claude-token unchanged
+clusterrole.rbac.authorization.k8s.io/tt-naprawa-odczyt unchanged
+clusterrole.rbac.authorization.k8s.io/tt-naprawa-zapis unchanged
+clusterrolebinding.rbac.authorization.k8s.io/tt-naprawa-odczyt unchanged
+SA tool servera kagent: kagent-tools
+clusterrolebinding.rbac.authorization.k8s.io/tt-naprawa-odczyt-kagent created

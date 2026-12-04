@@ -1,0 +1,13 @@
+Resolved 184 packages in 1.86s
+Downloading litellm (26.0MiB)
+ Downloaded litellm
+Prepared 3 packages in 3.72s
+Uninstalled 3 packages in 486ms
+Installed 3 packages in 64ms
+ - certifi==2024.12.14
+ + certifi==2026.10.23
+ - holmesgpt==0.43.0
+ + holmesgpt==0.46.0
+ - litellm==1.89.0
+ + litellm==1.103.5
+Installed 1 executable: holmes

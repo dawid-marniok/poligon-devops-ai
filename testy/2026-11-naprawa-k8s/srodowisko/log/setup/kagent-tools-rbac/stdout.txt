@@ -1,0 +1,6 @@
+SA=kagent-tools
+kagent-tools-read-rolebinding -> kagent-tools-read-role
+list pods -A                   yes
+get secrets -A                 no
+patch deployments -n default   no
+delete namespaces              no

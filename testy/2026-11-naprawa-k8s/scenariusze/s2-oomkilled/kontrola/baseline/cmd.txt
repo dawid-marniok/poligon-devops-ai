@@ -1,0 +1,1 @@
+env KUBECONFIG=<poligon>/testy/2026-11-naprawa-k8s/srodowisko/kubeconfig-admin bash -c kubectl\ -n\ app-b\ set\ resources\ deploy/app-b\ -c\ app\ --limits=memory=192Mi\ \&\&\ kubectl\ -n\ app-b\ rollout\ status\ deploy/app-b\ --timeout=90s 

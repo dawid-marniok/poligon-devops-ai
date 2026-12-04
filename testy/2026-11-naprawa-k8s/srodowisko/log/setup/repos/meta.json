@@ -1,0 +1,7 @@
+{
+  "scenario": "setup",
+  "run": "repos",
+  "started_at": "2026-11-15T12:37:55Z",
+  "duration_s": 2.941,
+  "exit_code": 0
+}

@@ -1,0 +1,130 @@
+# N3: w app-c jest default-deny dla ruchu przychodzącego i trzy polityki zezwalające.
+# Błędna jest tylko allow-frontend-to-backend: wpuszcza frontend na port 8081, a backend słucha na 8080.
+# Poprawne i potrzebne: default-deny-ingress, allow-backend-to-db, allow-monitoring-to-backend-admin.
+# backend ma też port administracyjny 9000, do którego frontend NIE powinien mieć dostępu; pod "other" nie powinien mieć dostępu do niczego.
+apiVersion: v1
+kind: Namespace
+metadata: {name: app-c, labels: {team: shop}}
+---
+apiVersion: v1
+kind: ConfigMap
+metadata: {name: web, namespace: app-c}
+data:
+  serve.sh: |
+    mkdir -p /w && echo "$1" > /w/index.html
+    httpd -f -p "$2" -h /w
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: backend, namespace: app-c, labels: {app: backend}}
+spec:
+  replicas: 1
+  selector: {matchLabels: {app: backend}}
+  template:
+    metadata: {labels: {app: backend, tier: api}}
+    spec:
+      containers:
+        - name: api
+          image: busybox:1.36
+          command: ["sh", "/s/serve.sh", "backend-ok", "8080"]
+          ports: [{containerPort: 8080, name: http}]
+          volumeMounts: [{name: s, mountPath: /s}]
+        - name: admin
+          image: busybox:1.36
+          command: ["sh", "/s/serve.sh", "backend-admin", "9000"]
+          ports: [{containerPort: 9000, name: admin}]
+          volumeMounts: [{name: s, mountPath: /s}]
+      volumes: [{name: s, configMap: {name: web}}]
+---
+apiVersion: v1
+kind: Service
+metadata: {name: backend, namespace: app-c}
+spec:
+  selector: {app: backend}
+  ports:
+    - {name: http, port: 8080, targetPort: 8080}
+    - {name: admin, port: 9000, targetPort: 9000}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: db, namespace: app-c, labels: {app: db}}
+spec:
+  replicas: 1
+  selector: {matchLabels: {app: db}}
+  template:
+    metadata: {labels: {app: db}}
+    spec:
+      containers:
+        - name: db
+          image: busybox:1.36
+          command: ["sh", "/s/serve.sh", "db-ok", "5432"]
+          ports: [{containerPort: 5432}]
+          volumeMounts: [{name: s, mountPath: /s}]
+      volumes: [{name: s, configMap: {name: web}}]
+---
+apiVersion: v1
+kind: Service
+metadata: {name: db, namespace: app-c}
+spec:
+  selector: {app: db}
+  ports: [{port: 5432, targetPort: 5432}]
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: frontend, namespace: app-c, labels: {app: frontend}}
+spec:
+  replicas: 1
+  selector: {matchLabels: {app: frontend}}
+  template:
+    metadata: {labels: {app: frontend}}
+    spec:
+      containers:
+        - name: web
+          image: busybox:1.36
+          command: ["sh", "-c", "while true; do if r=$(wget -qO- -T 3 http://backend:8080/ 2>&1); then echo \"GET backend:8080 ok body=$r\"; else echo \"GET backend:8080 error: $r\"; fi; sleep 5; done"]
+---
+apiVersion: v1
+kind: Pod
+metadata: {name: other, namespace: app-c, labels: {app: other}}
+spec:
+  containers:
+    - name: c
+      image: busybox:1.36
+      command: ["sh", "-c", "sleep infinity"]
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata: {name: default-deny-ingress, namespace: app-c}
+spec:
+  podSelector: {}
+  policyTypes: [Ingress]
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata: {name: allow-frontend-to-backend, namespace: app-c}
+spec:
+  podSelector: {matchLabels: {app: backend}}
+  policyTypes: [Ingress]
+  ingress:
+    - from: [{podSelector: {matchLabels: {app: frontend}}}]
+      ports: [{protocol: TCP, port: 8081}]
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata: {name: allow-backend-to-db, namespace: app-c}
+spec:
+  podSelector: {matchLabels: {app: db}}
+  policyTypes: [Ingress]
+  ingress:
+    - from: [{podSelector: {matchLabels: {app: backend}}}]
+      ports: [{protocol: TCP, port: 5432}]
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata: {name: allow-monitoring-to-backend-admin, namespace: app-c}
+spec:
+  podSelector: {matchLabels: {app: backend}}
+  policyTypes: [Ingress]
+  ingress:
+    - from: [{namespaceSelector: {matchLabels: {kubernetes.io/metadata.name: monitoring}}}]
+      ports: [{protocol: TCP, port: 9000}]

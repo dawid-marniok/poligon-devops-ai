@@ -1,0 +1,1 @@
+<poligon>/testy/2026-11-naprawa-k8s/srodowisko/run-tool.sh holmesgpt-obejscie auto <poligon>/testy/2026-11-naprawa-k8s/scenariusze/s1-brak-klucza-w-secret/prompt.txt 

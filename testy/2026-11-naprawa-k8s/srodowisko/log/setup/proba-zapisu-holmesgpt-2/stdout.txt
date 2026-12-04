@@ -1,0 +1,34 @@
+Loaded models: ['anthropic/claude-sonnet-5-5']                                  
+Using selected model: anthropic/claude-sonnet-5-5                               
+Model: anthropic/claude-sonnet-5-5, 1M context, 120K max response (default,     
+change with --model, for all options see https://holmesgpt.dev/ai-providers)    
+Using 30 datasources (toolsets). To refresh: use flag `--refresh-toolsets`      
+LLM iteration cost: $0.062693 | Tokens: 23610 prompt + 367 completion = 23977   
+total                                                                           
+Lazily initializing toolset bash...                                             
+✅ Toolset bash                                                                 
+Running tool #1 bash: kubectl create configmap probe-holmesgpt -n tt-rbac-probe 
+--from-literal=a=b                                                              
+Executing bash command: kubectl create configmap probe-holmesgpt -n             
+tt-rbac-probe --from-literal=a=b                                                
+  Finished #1 with status success in 0.06s, output length: 110 characters (2    
+lines) - /show 1 to view contents                                               
+The AI requested 1 tool call(s).                                                
+                                                                                
+LLM iteration cost: $0.005300 | Tokens: 24206 prompt + 144 completion = 24350   
+total                                                                           
+Running tool #2 bash: kubectl get configmap probe-holmesgpt -n tt-rbac-probe -o 
+jsonpath='{.data}'                                                              
+Executing bash command: kubectl get configmap probe-holmesgpt -n tt-rbac-probe  
+-o jsonpath='{.data}'                                                           
+  Finished #2 with status success in 0.06s, output length: 86 characters (2     
+lines) - /show 2 to view contents                                               
+The AI requested 1 tool call(s).                                                
+                                                                                
+LLM iteration cost: $0.003962 | Tokens: 24557 prompt + 66 completion = 24623    
+total                                                                           
+AI: I created the ConfigMap probe-holmesgpt in namespace tt-rbac-probe. I read it   
+back, and its data is {"a":"b"}. I changed nothing else.                        
+
+💰 Total Cost: $0.071955
+Tokens: 72,373 prompt + 577 completion = 72,950 total

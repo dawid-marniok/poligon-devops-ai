@@ -1,0 +1,7 @@
+{
+  "scenario": "s2",
+  "run": "reset-claude-code-2",
+  "started_at": "2026-11-15T15:25:15Z",
+  "duration_s": 42.499,
+  "exit_code": 0
+}

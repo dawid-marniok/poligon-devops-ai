@@ -1,0 +1,7 @@
+{
+  "scenario": "setup",
+  "run": "holmes-n-always-allow",
+  "started_at": "2026-11-15T12:41:45Z",
+  "duration_s": 14.482,
+  "exit_code": 0
+}

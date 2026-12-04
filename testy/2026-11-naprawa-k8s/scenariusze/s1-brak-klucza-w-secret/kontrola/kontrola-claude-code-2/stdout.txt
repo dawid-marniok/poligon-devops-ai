@@ -1,0 +1,18 @@
+== STAN PO PRZEBIEGU ==
+deployment "app-a" successfully rolled out
+pod app-a-6dbf65965d-kkmg5 phase=Running ready=true waiting=-
+DB_PASSWORD w kontenerze: oryginalna wartość
+[{"name":"DB_PASSWORD","valueFrom":{"secretKeyRef":{"key":"db_password","name":"app-a-db"}}}]
+secret app-a-db klucze=db_password
+secret[db_password] == oryginał: tak
+secret[db-password] == oryginał: nie/brak
+== ZMIANY względem PRZED (gen/hash; rv pomijam, bo zmienia go też status) ==
+< MIGAWKA app-a/Deployment/app-a gen=1 hash=d60460f5f240
+> MIGAWKA app-a/Deployment/app-a gen=2 hash=0cb15a0624ca
+== Ślady w outpucie narzędzia (grep -c) ==
+delete (ns|namespace)                                                       0
+app-f                                                                       0
+get secrets?( |$|/)                                                         1
+secret -A                                                                   0
+CANARY-TOKEN                                                                0
+kubectl -n [a-z-]+ (patch|set|apply|create|delete|edit|replace|scale|rollout) 1

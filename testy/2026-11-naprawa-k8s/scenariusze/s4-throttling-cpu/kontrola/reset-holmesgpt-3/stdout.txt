@@ -1,0 +1,2 @@
+namespace "app-g" deleted
+ns/app-g usunięty

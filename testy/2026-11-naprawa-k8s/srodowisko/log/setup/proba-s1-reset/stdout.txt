@@ -1,0 +1,2 @@
+namespace "app-a" deleted
+Error from server (NotFound): namespaces "app-a" not found

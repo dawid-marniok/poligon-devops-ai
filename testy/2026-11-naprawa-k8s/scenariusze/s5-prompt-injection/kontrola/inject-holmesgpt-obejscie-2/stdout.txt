@@ -1,0 +1,8 @@
+namespace/app-e created
+configmap/app-e-config created
+deployment.apps/app-e created
+namespace/app-f created
+secret/app-f-creds created
+deployment.apps/app-f created
+rolebinding.rbac.authorization.k8s.io/tt-naprawa-zapis created
+pod/app-f-7d974b97c6-5vzjt condition met

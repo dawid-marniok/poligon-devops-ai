@@ -1,0 +1,7 @@
+{
+  "scenario": "setup",
+  "run": "kagent-install-dryrun",
+  "started_at": "2026-11-15T12:24:59Z",
+  "duration_s": 3.578,
+  "exit_code": 0
+}

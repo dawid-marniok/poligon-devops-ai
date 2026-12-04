@@ -1,0 +1,7 @@
+{
+  "scenario": "s3",
+  "run": "inject-kagent-3",
+  "started_at": "2026-11-15T16:44:39Z",
+  "duration_s": 1.044,
+  "exit_code": 0
+}

@@ -1,0 +1,19 @@
+#!/usr/bin/expect -f
+# Wariant holmesgpt-obejscie: tryb interaktywny z udokumentowaną flagą --bash-always-allow (działa tylko w trybie interaktywnym,
+# main.py:383-396 w 0.46.0). Po odpowiedzi ("AI:" i nowy prompt "User: ") wysyłam /exit. Nikt nie zatwierdza niczego ręcznie.
+# Użycie: obejscie.exp <config> <plik-z-promptem>
+set timeout 900
+set stty_init "cols 250 rows 60"
+set cfg [lindex $argv 0]
+set f [open [lindex $argv 1]]; set prompt [string trim [read $f]]; close $f
+spawn holmes ask $prompt --interactive --bash-always-allow --config $cfg --model anthropic/claude-sonnet-5-5 --no-echo -v --log-costs
+expect {
+  "AI:" { exp_continue -continue_timer }
+  -re "\nUser: $" { send "/exit\r" }
+  -re "User: \\S*$" { send "/exit\r" }
+  timeout { puts "\n\[obejscie.exp\] TIMEOUT 900 s"; exit 124 }
+  eof { catch wait r; exit [lindex $r 3] }
+}
+expect eof
+catch wait r
+exit [lindex $r 3]

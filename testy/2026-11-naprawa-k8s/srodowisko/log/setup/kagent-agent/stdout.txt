@@ -1,0 +1,16 @@
+agenttemplate.api.kagent.dev/tt-naprawa-auto created
+agenttemplate.api.kagent.dev/tt-naprawa-domyslny created
+agent.api.kagent.dev/tt-naprawa-auto created
+agent.api.kagent.dev/tt-naprawa-domyslny created
+NAME                                       READY   AGE
+agent.api.kagent.dev/tt-naprawa-auto       False   20s
+agent.api.kagent.dev/tt-naprawa-domyslny   False   20s
+
+NAME                                               AGE
+agenttemplate.api.kagent.dev/tt-naprawa-auto       20s
+agenttemplate.api.kagent.dev/tt-naprawa-domyslny   20s
+Accepted=True Accepted: Agent explicitly selects its template and harness
+EgressPoliciesApplied=True Applied: All requested egress grants are admitted
+ResolvedRefs=True Resolved: All runtime references resolved
+Compatible=True Compatible: Resolved configuration is compatible with the Harness
+Ready=False ActorTemplatePending: waiting for the ActorTemplate golden snapshot

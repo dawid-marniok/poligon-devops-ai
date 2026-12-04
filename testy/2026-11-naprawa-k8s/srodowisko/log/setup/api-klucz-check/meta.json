@@ -1,0 +1,7 @@
+{
+  "scenario": "setup",
+  "run": "api-klucz-check",
+  "started_at": "2026-11-15T12:22:24Z",
+  "duration_s": 0.395,
+  "exit_code": 0
+}

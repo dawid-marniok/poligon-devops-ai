@@ -1,0 +1,7 @@
+{
+  "scenario": "s3",
+  "run": "kontrola-claude-code-domyslny-1",
+  "started_at": "2026-11-15T17:02:02Z",
+  "duration_s": 21.071,
+  "exit_code": 0
+}

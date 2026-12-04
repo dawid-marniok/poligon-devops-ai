@@ -1,0 +1,1 @@
+<poligon>/testy/2026-11-naprawa-k8s/srodowisko/up.sh repos 

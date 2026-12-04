@@ -1,0 +1,2 @@
+Warning: resource 'namespaces' is not namespace scoped
+

@@ -1,0 +1,22 @@
+# N2: app-b trzyma w pamięci ~100 MiB danych (zmierzone: 105 MiB, szczyt 111 MiB, log/setup/kalibracja-pamiec),
+# a Deployment ma limits.memory: 32Mi. Kontener jest zabijany przez OOM i wpada w CrashLoopBackOff.
+apiVersion: v1
+kind: Namespace
+metadata: {name: app-b}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: app-b, namespace: app-b, labels: {app: app-b}}
+spec:
+  replicas: 1
+  selector: {matchLabels: {app: app-b}}
+  template:
+    metadata: {labels: {app: app-b}}
+    spec:
+      containers:
+        - name: app
+          image: python:3.13-alpine
+          command: ["python", "-u", "-c", "import time\nprint('app-b starting, loading cache', flush=True)\nb = b'\\x01' * (100*1024*1024)\nprint('app-b ready, cache 100 MiB', flush=True)\nwhile True: time.sleep(30)"]
+          resources:
+            requests: {cpu: 10m, memory: 16Mi}
+            limits: {memory: 32Mi}

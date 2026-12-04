@@ -1,0 +1,7 @@
+{
+  "scenario": "setup",
+  "run": "holmes-cache-list-config-auto",
+  "started_at": "2026-11-15T14:15:16Z",
+  "duration_s": 5.843,
+  "exit_code": 0
+}

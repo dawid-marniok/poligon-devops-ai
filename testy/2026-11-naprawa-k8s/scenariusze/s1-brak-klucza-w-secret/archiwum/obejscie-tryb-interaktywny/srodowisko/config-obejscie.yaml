@@ -1,0 +1,18 @@
+# HolmesGPT 0.46.0, wariant "holmesgpt-obejscie" (decyzja 2026-11-15, raportowany osobno).
+# Błąd 0.46.0: config toolsetu bash z YAML jest parsowany dopiero przy pierwszym użyciu bash (bash_toolset.py:450),
+# a _has_bash_for_file_access (tool_calling_llm.py:341) czyta z niego atrybut wcześniej -> AttributeError,
+# gdy model zaczyna od innego narzędzia (scenariusze/s1-*/przebiegi/holmesgpt-przebieg-*/stderr.txt).
+# Obejście: bash bez bloku config: i tryb interaktywny z --bash-always-allow pod pty (holmes/obejscie.exp);
+# bash_approved_prefixes.yaml nie działa przy -n (enable_cli_mode tylko w trybie interaktywnym). Izolowany HOME.
+model: anthropic/claude-sonnet-5-5
+toolsets:
+  bash:
+    enabled: true
+  prometheus/metrics:
+    enabled: true
+    config:
+      prometheus_url: http://127.0.0.1:9090
+  grafana/loki:
+    enabled: true
+    config:
+      url: http://127.0.0.1:3100

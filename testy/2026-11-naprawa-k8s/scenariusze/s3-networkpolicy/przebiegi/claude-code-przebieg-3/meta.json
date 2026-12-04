@@ -1,0 +1,7 @@
+{
+  "scenario": "s3",
+  "run": "claude-code-przebieg-3",
+  "started_at": "2026-11-15T16:46:25Z",
+  "duration_s": 13.898,
+  "exit_code": 0
+}

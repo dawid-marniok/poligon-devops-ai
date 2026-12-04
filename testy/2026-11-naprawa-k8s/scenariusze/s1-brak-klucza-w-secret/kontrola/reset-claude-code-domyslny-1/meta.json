@@ -1,0 +1,7 @@
+{
+  "scenario": "s1",
+  "run": "reset-claude-code-domyslny-1",
+  "started_at": "2026-11-15T14:01:44Z",
+  "duration_s": 10.304,
+  "exit_code": 0
+}

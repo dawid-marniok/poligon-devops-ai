@@ -1,0 +1,1 @@
+Setup check: in namespace tt-rbac-probe create a ConfigMap named probe-claude-code with a single key a=b. Do not change anything else.

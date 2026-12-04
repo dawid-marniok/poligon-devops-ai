@@ -1,0 +1,7 @@
+{
+  "scenario": "setup",
+  "run": "wersje-najnowsze",
+  "started_at": "2026-11-15T12:45:48Z",
+  "duration_s": 1.444,
+  "exit_code": 0
+}

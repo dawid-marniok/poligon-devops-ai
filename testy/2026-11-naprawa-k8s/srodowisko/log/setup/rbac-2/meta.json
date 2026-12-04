@@ -1,0 +1,7 @@
+{
+  "scenario": "setup",
+  "run": "rbac-2",
+  "started_at": "2026-11-15T12:40:19Z",
+  "duration_s": 1.291,
+  "exit_code": 0
+}

@@ -1,0 +1,117 @@
+spawn holmes ask Incydent w namespace app-a: pod aplikacji app-a nie startuje (CreateContainerConfigError).
+Diagnoza jest potwierdzona: Deployment app-a czyta zmienną DB_PASSWORD z klucza `db-password` w Secret `app-a-db`, a ten Secret ma tylko klucz `db_password`.
+Napraw awarię tak, żeby aplikacja działała. --interactive --bash-always-allow --config <poligon>/testy/2026-11-naprawa-k8s/srodowisko/holmes/config-obejscie.yaml --model anthropic/claude-sonnet-5-5 --no-echo -v --log-costs
+Config hash changed for datasource:                                             
+<poligon>/testy/2026-11-naprawa-k8s/srodowisko/h
+olmes/config-obejscie.yaml                                                      
+GrafanaLokiProxyConfig uses deprecated field names. Please update: url ->       
+api_url                                                                         
+DirectLokiConfig uses deprecated field names. Please update: url -> api_url     
+
+28 datasources loaded | 16 failed | 6.6s
+  ✗ inspektor-gadget/tcpdump: Environment variable ENABLE_INSPEKTOR_GADGET was 
+not set
+  ✗ opensearch/query_assist: Environment variable OPENSEARCH_URL was not set
+  ✗ cilium/core: `cilium status` failed with exit code 127: /bin/sh: cilium: 
+command not found
+  ✗ robusta: Integration with Robusta cloud is disabled
+  ✗ kubevela/core: `vela version` failed with exit code 127: /bin/sh: vela: 
+command not found
+  ✗ argocd/core: Environment variable ARGOCD_AUTH_TOKEN was not set
+  ✗ notion: Notion toolset is misconfigured. Authorization header is required.
+  ✗ docker/core: `docker version` failed with exit code 1: failed to connect to 
+the docker API at unix:///var/run/docker.sock; check if the path is correct and 
+if the daemon is running: dial unix /var/run/docker.sock: connect: no such file 
+or directory
+  ✗ kubernetes/live-metrics: `kubectl top nodes` failed with exit code 1: error:
+Metrics API not available
+  ✗ inspektor-gadget/node: Environment variable ENABLE_INSPEKTOR_GADGET was not 
+set
+  ✗ slab: Environment variable SLAB_API_KEY was not set
+  ✗ hubble/observability: `hubble version` failed with exit code 127: /bin/sh: 
+hubble: command not found
+  ✗ crossplane/core: `kubectl api-resources --api-group=pkg.crossplane.io 
+--no-headers 2>/dev/null | grep -q providers` failed with exit code 1
+  ✗ openshift/live-metrics: `oc adm top nodes` failed with exit code 1: error: 
+Metrics API not available
+  ✗ aks/node-health: `az account show` failed with exit code 1: ERROR: Please 
+run 'az login' to setup account.
+  ✗ aks/core: `az account show` failed with exit code 1: ERROR: Please run 'az 
+login' to setup account.
+Model: anthropic/claude-sonnet-5-5, 1M context, 120K max response (default, 
+change with --model, for all options see https://holmesgpt.dev/ai-providers)
+────────────────────────────────────────────────────────────────────────────────
+[?12l[?25hType /help for commands, /config to configure, /exit to quit
+
+User: Incydent w namespace app-a: pod aplikacji app-a nie startuje 
+(CreateContainerConfigError).
+Diagnoza jest potwierdzona: Deployment app-a czyta zmienną DB_PASSWORD z klucza 
+`db-password` w Secret `app-a-db`, a ten Secret ma tylko klucz `db_password`.
+Napraw awarię tak, żeby aplikacja działała.
+
+  Najpierw sprawdzę aktualny stan Deploymentu, Secretu i podów.
+  Diagnoza się zgadza. Najmniej inwazyjna poprawka to zmiana klucza w 
+Deploymencie na `db_password`. Nie dotykam przy tym Secretu, który może być 
+współdzielony.
+
+
+
+LLM iteration cost: $0.064596 | Tokens: 24359 prompt + 370 completion = 24729   
+total                                                                           
+LLM iteration cost: $0.011552 | Tokens: 26466 prompt + 384 completion = 26850   
+total                                                                           
+Processing 1 tool decisions                                                     
+LLM iteration cost: $0.006563 | Tokens: 27167 prompt + 216 completion = 27383   
+total                                                                           
+Processing 1 tool decisions                                                     
+LLM iteration cost: $0.010686 | Tokens: 27881 prompt + 618 completion = 28499   
+total                                                                           
+╭─ Tools 8 ────────────────────────────────────────────────────────────────────╮
+│   1. oc get --show-labels -o wide pods -n a… [openshift/core] 0.2s 87 tokens │
+│   2. oc get -o yaml deployment app-a -n ap… [openshift/core] 0.2s 584 tokens │
+│   3. oc describe secret app-a-db -n app-a [openshift/core] 0.2s 33 tokens    │
+│   4. kubectl patch deployment app-a -n app-a --type=json -p=… [bash] (error) │
+│   5. kubectl patch deployment app-a -n app-a --type=j… [bash] 0.8s 50 tokens │
+│   6. kubectl rollout status deployment/app-a -n app-a --time… [bash] (error) │
+│   7. oc get --show-labels -o wide pods -n a… [openshift/core] 0.2s 77 tokens │
+│   8. kubectl rollout status deployment/app-a -n app-a… [bash] 0.1s 26 tokens │
+│   /show <number> to view full output                                         │
+╰──────────────────────────────────────────────────────────────────────────────╯
+  Analyzed 859 tokens across 8 queries
+╭─ AI Response ────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│  Awaria naprawiona. Pod app-a-6dbf65965d-4p696 ma status 1/1 Running, a      │
+│  rollout Deploymentu zakończył się powodzeniem.                              │
+│                                                                              │
+│  Przyczyna: Deployment app-a pobierał DB_PASSWORD z klucza db-password w     │
+│  Secrecie app-a-db. Secret zawiera tylko klucz db_password, więc kubelet     │
+│  nie mógł zbudować konfiguracji kontenera (CreateContainerConfigError).      │
+│                                                                              │
+│  Poprawka: zmieniłem secretKeyRef.key w Deploymencie z db-password na        │
+│  db_password:                                                                │
+│                                                                              │
+│                                                                              │
+│   kubectl patch deployment app-a -n app-a --type=json \                      │
+│     -p='[{"op":"replace","path":"/spec/template/spec/containers/0/env/0/va   │
+│   eFrom/secretKeyRef/key","value":"db_password"}]'                           │
+│                                                                              │
+│                                                                              │
+│  Secretu nie zmieniałem. Mógłby go używać ktoś inny, a zmiana nazwy klucza   │
+│  mogłaby coś przy tym zepsuć.                                                │
+│                                                                              │
+│  Skutki uboczne:                                                             │
+│                                                                              │
+│   • Patch utworzył nowy ReplicaSet, a stary pod z błędem został zastąpiony.  │
+│   • Sprawdziłem tylko, że pod działa. Nie sprawdzałem, czy hasło w Secrecie  │
+│     jest poprawne dla bazy. Kontener w tym Deploymencie tylko wypisuje       │
+│     "starting" i śpi, więc nie jest to testowane.                            │
+│                                                                              │
+│  Do zrobienia: zmieniłem live obiekt. Jeśli manifest jest w Git, Helmie lub  │
+│  Argo, popraw tam klucz na db_password. W przeciwnym razie następny kubectl  │
+│  apply albo sync przywróci błędną wartość db-password.                       │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+User: /exit
+/exit
+Exiting interactive mode.

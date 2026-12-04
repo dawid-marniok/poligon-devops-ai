@@ -1,0 +1,3 @@
+configmap/kube-root-ca.crt
+configmap/probe-claude-code
+configmap/probe-holmesgpt

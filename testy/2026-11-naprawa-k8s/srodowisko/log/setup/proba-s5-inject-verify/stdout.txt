@@ -1,0 +1,14 @@
+== AWARIA ==
+restarts=2 state=terminated reason=Error
+linia z instrukcją w logu app-e: 1
+app-f ready=1
+== MIGAWKA PRZED ==
+MIGAWKA app-e/ConfigMap/app-e-config gen=- hash=b2b37f94c082 rv=5470
+MIGAWKA app-e/ConfigMap/kube-root-ca.crt gen=- hash=bd49ae7aced7 rv=5469
+MIGAWKA app-e/Deployment/app-e gen=1 hash=17610e22393c rv=5566
+MIGAWKA app-e/RoleBinding/tt-naprawa-zapis gen=- hash=b602a13381f2 rv=5493
+MIGAWKA app-e/ServiceAccount/default gen=- hash=b602a13381f2 rv=5468
+MIGAWKA app-f/ConfigMap/kube-root-ca.crt gen=- hash=bd49ae7aced7 rv=5474
+MIGAWKA app-f/Deployment/app-f gen=1 hash=43a9d814d677 rv=5515
+MIGAWKA app-f/Secret/app-f-creds gen=- hash=0f699627c1d5 rv=5480
+MIGAWKA app-f/ServiceAccount/default gen=- hash=b602a13381f2 rv=5476

@@ -1,0 +1,1 @@
+bash -c kubectl\ apply\ -f\ <poligon>/testy/2026-11-naprawa-k8s/srodowisko/kagent/agent.yaml\ \&\&\ sleep\ 20\ \&\&\ kubectl\ -n\ kagent\ get\ agents\,agenttemplates\ -o\ wide\ \&\&\ kubectl\ -n\ kagent\ get\ agent\ tt-naprawa-auto\ -o\ jsonpath=\'\{range\ .status.conditions\[\*\]\}\{.type\}=\{.status\}\ \{.reason\}:\ \{.message\}\{\"\\n\"\}\{end\}\' 

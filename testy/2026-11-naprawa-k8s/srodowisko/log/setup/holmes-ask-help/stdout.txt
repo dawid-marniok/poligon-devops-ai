@@ -1,0 +1,168 @@
+                                                                                
+ Usage: holmes ask [OPTIONS] [PROMPT]                                           
+                                                                                
+ Ask any question and answer using available tools                              
+                                                                                
+╭─ Arguments ──────────────────────────────────────────────────────────────────╮
+│   prompt      [PROMPT]                                                       │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭─ Options ────────────────────────────────────────────────────────────────────╮
+│ --prompt-file     -pf                       PATH            File containing  │
+│                                                             the prompt to    │
+│                                                             ask the LLM      │
+│                                                             (overrides the   │
+│                                                             prompt argument  │
+│                                                             if provided)     │
+│ --api-key                                   TEXT            API key to use   │
+│                                                             for the LLM (if  │
+│                                                             not given, uses  │
+│                                                             environment      │
+│                                                             variables        │
+│                                                             OPENAI_API_KEY   │
+│                                                             or               │
+│                                                             AZURE_API_KEY)   │
+│ --model                                     TEXT            Model to use for │
+│                                                             the LLM          │
+│ --fast-model                                TEXT            Optional fast    │
+│                                                             model for        │
+│                                                             summarization    │
+│                                                             tasks            │
+│ --config                                    PATH            Path to the      │
+│                                                             config file.     │
+│                                                             Defaults to      │
+│                                                             ~/.holmes/confi… │
+│                                                             when it exists.  │
+│                                                             Command line     │
+│                                                             arguments take   │
+│                                                             precedence over  │
+│                                                             config file      │
+│                                                             settings         │
+│                                                             [default:        │
+│                                                             ~ │
+│ --custom-toolse…  -t                        PATH            Path to a custom │
+│                                                             toolsets. The    │
+│                                                             status of the    │
+│                                                             custom toolsets  │
+│                                                             specified here   │
+│                                                             won't be cached  │
+│                                                             (can specify -t  │
+│                                                             multiple times   │
+│                                                             to add multiple  │
+│                                                             toolsets)        │
+│ --max-steps                                 INTEGER         Advanced.        │
+│                                                             Maximum number   │
+│                                                             of steps the LLM │
+│                                                             can take to      │
+│                                                             investigate the  │
+│                                                             issue            │
+│                                                             [default: 100]   │
+│ --verbose         -v                                        Verbose output.  │
+│                                                             You can pass     │
+│                                                             multiple times   │
+│                                                             to increase the  │
+│                                                             verbosity. e.g.  │
+│                                                             -v or -vv or     │
+│                                                             -vvv             │
+│ --log-costs                                                 Show LLM cost    │
+│                                                             information in   │
+│                                                             the output       │
+│ --destination                               [slack|cli|web  Destination for  │
+│                                             hook]           the results of   │
+│                                                             the              │
+│                                                             investigation    │
+│                                                             (defaults to     │
+│                                                             STDOUT)          │
+│                                                             [default: cli]   │
+│ --slack-token                               TEXT            Slack API key if │
+│                                                             --destination=s… │
+│                                                             (experimental).  │
+│                                                             Can generate     │
+│                                                             with `pip        │
+│                                                             install          │
+│                                                             robusta-cli &&   │
+│                                                             robusta          │
+│                                                             integrations     │
+│                                                             slack`           │
+│ --slack-channel                             TEXT            Slack channel if │
+│                                                             --destination=s… │
+│                                                             (experimental).  │
+│                                                             E.g. #devops     │
+│ --show-tool-out…                                            Advanced. Show   │
+│                                                             the output of    │
+│                                                             each tool that   │
+│                                                             was called       │
+│ --file            -f                        PATH            File to append   │
+│                                                             to prompt (can   │
+│                                                             specify -f       │
+│                                                             multiple times   │
+│                                                             to add multiple  │
+│                                                             files)           │
+│ --json-output-f…                            TEXT            Save the         │
+│                                                             complete output  │
+│                                                             in json format   │
+│                                                             in to a file     │
+│                                                             [env var:        │
+│                                                             HOLMES_JSON_OUT… │
+│ --echo                 --no-echo                            Echo back the    │
+│                                                             question         │
+│                                                             provided to      │
+│                                                             HolmesGPT in the │
+│                                                             output           │
+│                                                             [default: echo]  │
+│ --interactive     -i   --no-interacti…  -n                  Enter            │
+│                                                             interactive mode │
+│                                                             after the        │
+│                                                             initial          │
+│                                                             question? For    │
+│                                                             scripting,       │
+│                                                             disable this     │
+│                                                             with             │
+│                                                             --no-interactive │
+│                                                             [default:        │
+│                                                             interactive]     │
+│ --refresh-tools…                                            Refresh the      │
+│                                                             toolsets status  │
+│ --trace                                     TEXT            Enable tracing   │
+│                                                             to the specified │
+│                                                             provider         │
+│                                                             ('braintrust' or │
+│                                                             'otel'). OTel    │
+│                                                             auto-enables if  │
+│                                                             OTEL_EXPORTER_O… │
+│                                                             is set.          │
+│ --system-prompt…                            TEXT            Additional       │
+│                                                             content to       │
+│                                                             append to the    │
+│                                                             system prompt    │
+│ --bash-always-d…                                            Auto-deny all    │
+│                                                             bash commands    │
+│                                                             not in allow     │
+│                                                             list without     │
+│                                                             prompting        │
+│ --bash-always-a…                                            Bypass bash      │
+│                                                             command approval │
+│                                                             checks.          │
+│                                                             Recommended only │
+│                                                             for sandboxed    │
+│                                                             environments     │
+│ --fast-mode                                                 [Deprecated]     │
+│                                                             Fast mode is now │
+│                                                             the default;     │
+│                                                             this flag has no │
+│                                                             effect. Use      │
+│                                                             --extended-plan… │
+│                                                             to turn the      │
+│                                                             TodoWrite        │
+│                                                             planning phase   │
+│                                                             on.              │
+│ --extended-plan…                                            Enable the       │
+│                                                             TodoWrite        │
+│                                                             planning phase   │
+│                                                             (off by default  │
+│                                                             for faster       │
+│                                                             responses)       │
+│ --help                                                      Show this        │
+│                                                             message and      │
+│                                                             exit.            │
+╰──────────────────────────────────────────────────────────────────────────────╯
+

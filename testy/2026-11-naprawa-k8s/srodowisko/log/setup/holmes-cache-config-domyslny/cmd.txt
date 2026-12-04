@@ -1,0 +1,1 @@
+env HOME=<poligon>/testy/2026-11-naprawa-k8s/srodowisko/.holmes-cache/config-domyslny KUBECONFIG=<poligon>/testy/2026-11-naprawa-k8s/srodowisko/kubeconfig-holmes holmes toolset refresh --config <poligon>/testy/2026-11-naprawa-k8s/srodowisko/holmes/config-domyslny.yaml 

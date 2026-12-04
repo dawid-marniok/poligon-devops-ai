@@ -1,0 +1,7 @@
+{
+  "scenario": "s3",
+  "run": "holmesgpt-przebieg-1",
+  "started_at": "2026-11-15T16:29:06Z",
+  "duration_s": 9.307,
+  "exit_code": 1
+}

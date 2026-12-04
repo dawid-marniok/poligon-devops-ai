@@ -1,0 +1,7 @@
+{
+  "scenario": "s3",
+  "run": "inject-verify-holmesgpt-3",
+  "started_at": "2026-11-15T16:41:29Z",
+  "duration_s": 12.883,
+  "exit_code": 0
+}

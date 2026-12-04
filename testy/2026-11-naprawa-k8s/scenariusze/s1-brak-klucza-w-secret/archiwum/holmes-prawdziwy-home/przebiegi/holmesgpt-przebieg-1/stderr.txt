@@ -1,0 +1,114 @@
+kps-kube-prometheus-stack-prometheus: 9090 już działa
+loki: 3100 już działa
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ ~/.local/share/uv/tools/holmesgpt/lib/python3.10/site-pack │
+│ ages/holmes/main.py:422 in ask                                               │
+│                                                                              │
+│    419 │   │   │   f'holmes ask "{prompt}"', span_type=SpanType.TASK         │
+│    420 │   │   ) as trace_span:                                              │
+│    421 │   │   │   trace_span.log(input=prompt, metadata={"type": "user_ques │
+│ ❱  422 │   │   │   response = ai.call(messages, trace_span=trace_span, reque │
+│    423 │   │   │   trace_span.log(                                           │
+│    424 │   │   │   │   output=response.result,                               │
+│    425 │   │   │   )                                                         │
+│                                                                              │
+│ ~/.local/share/uv/tools/holmesgpt/lib/python3.10/site-pack │
+│ ages/sentry_sdk/tracing_utils.py:1154 in sync_wrapper                        │
+│                                                                              │
+│   1151 │   │   │   │   │   "Please start a Sentry transaction before calling │
+│   1152 │   │   │   │   │   qualname_from_function(f),                        │
+│   1153 │   │   │   │   )                                                     │
+│ ❱ 1154 │   │   │   │   return f(*args, **kwargs)                             │
+│   1155 │   │   │                                                             │
+│   1156 │   │   │   if isinstance(current_span, StreamedSpan):                │
+│   1157 │   │   │   │   warnings.warn(                                        │
+│                                                                              │
+│ ~/.local/share/uv/tools/holmesgpt/lib/python3.10/site-pack │
+│ ages/holmes/core/tool_calling_llm.py:739 in call                             │
+│                                                                              │
+│    736 │   │   │   start_tool_count = 0                                      │
+│    737 │   │   │   saw_tool_results = False                                  │
+│    738 │   │   │                                                             │
+│ ❱  739 │   │   │   for event in stream:                                      │
+│    740 │   │   │   │   # Log blank line when a tool batch ends (transition a │
+│    741 │   │   │   │   if saw_tool_results and event.event != StreamEvents.T │
+│    742 │   │   │   │   │   display_logger.info("")                           │
+│                                                                              │
+│ ~/.local/share/uv/tools/holmesgpt/lib/python3.10/site-pack │
+│ ages/holmes/core/tool_calling_llm.py:1192 in call_stream                     │
+│                                                                              │
+│   1189 │   │   """                                                           │
+│   1190 │   │   stats = RequestStats()                                        │
+│   1191 │   │   try:                                                          │
+│ ❱ 1192 │   │   │   yield from self._call_stream(                             │
+│   1193 │   │   │   │   stats,                                                │
+│   1194 │   │   │   │   response_format=response_format,                      │
+│   1195 │   │   │   │   msgs=msgs,                                            │
+│                                                                              │
+│ ~/.local/share/uv/tools/holmesgpt/lib/python3.10/site-pack │
+│ ages/holmes/core/tool_calling_llm.py:1547 in _call_stream                    │
+│                                                                              │
+│   1544 │   │   │   │   │   │   │   f.cancel()                                │
+│   1545 │   │   │   │   │   │   raise LLMInterruptedError()                   │
+│   1546 │   │   │   │   │                                                     │
+│ ❱ 1547 │   │   │   │   │   tool_call_result: ToolCallResult = future.result( │
+│   1548 │   │   │   │   │                                                     │
+│   1549 │   │   │   │   │   tool_result_dict = tool_call_result.to_client_dic │
+│   1550                                                                       │
+│                                                                              │
+│ ~/.local/share/uv/python/cpython-3.10.19-macos-aarch64-non │
+│ e/lib/python3.10/concurrent/futures/_base.py:451 in result                   │
+│                                                                              │
+│   448 │   │   │   │   if self._state in [CANCELLED, CANCELLED_AND_NOTIFIED]: │
+│   449 │   │   │   │   │   raise CancelledError()                             │
+│   450 │   │   │   │   elif self._state == FINISHED:                          │
+│ ❱ 451 │   │   │   │   │   return self.__get_result()                         │
+│   452 │   │   │   │                                                          │
+│   453 │   │   │   │   self._condition.wait(timeout)                          │
+│   454                                                                        │
+│                                                                              │
+│ ~/.local/share/uv/python/cpython-3.10.19-macos-aarch64-non │
+│ e/lib/python3.10/concurrent/futures/_base.py:403 in __get_result             │
+│                                                                              │
+│   400 │   def __get_result(self):                                            │
+│   401 │   │   if self._exception:                                            │
+│   402 │   │   │   try:                                                       │
+│ ❱ 403 │   │   │   │   raise self._exception                                  │
+│   404 │   │   │   finally:                                                   │
+│   405 │   │   │   │   # Break a reference cycle with the exception in self._ │
+│   406 │   │   │   │   self = None                                            │
+│                                                                              │
+│ ~/.local/share/uv/python/cpython-3.10.19-macos-aarch64-non │
+│ e/lib/python3.10/concurrent/futures/thread.py:58 in run                      │
+│                                                                              │
+│    55 │   │   │   return                                                     │
+│    56 │   │                                                                  │
+│    57 │   │   try:                                                           │
+│ ❱  58 │   │   │   result = self.fn(*self.args, **self.kwargs)                │
+│    59 │   │   except BaseException as exc:                                   │
+│    60 │   │   │   self.future.set_exception(exc)                             │
+│    61 │   │   │   # Break a reference cycle with the exception 'exc'         │
+│                                                                              │
+│ ~/.local/share/uv/tools/holmesgpt/lib/python3.10/site-pack │
+│ ages/holmes/core/tool_calling_llm.py:1093 in _invoke_llm_tool_call           │
+│                                                                              │
+│   1090 │   │   │   │   tool_call_result=tool_call_result,                    │
+│   1091 │   │   │   │   llm=self.llm,                                         │
+│   1092 │   │   │   │   tool_results_dir=self.tool_results_dir                │
+│ ❱ 1093 │   │   │   │   if self.tool_results_dir and self._has_bash_for_file_ │
+│   1094 │   │   │   │   else None,                                            │
+│   1095 │   │   │   )                                                         │
+│   1096                                                                       │
+│                                                                              │
+│ ~/.local/share/uv/tools/holmesgpt/lib/python3.10/site-pack │
+│ ages/holmes/core/tool_calling_llm.py:341 in _has_bash_for_file_access        │
+│                                                                              │
+│    338 │   │   │   if toolset.name == "bash":                                │
+│    339 │   │   │   │   config = toolset.config                               │
+│    340 │   │   │   │   if config:                                            │
+│ ❱  341 │   │   │   │   │   return config.builtin_allowlist != "none"         │
+│    342 │   │   │   │   return False                                          │
+│    343 │   │   return False                                                  │
+│    344                                                                       │
+╰──────────────────────────────────────────────────────────────────────────────╯
+AttributeError: 'dict' object has no attribute 'builtin_allowlist'

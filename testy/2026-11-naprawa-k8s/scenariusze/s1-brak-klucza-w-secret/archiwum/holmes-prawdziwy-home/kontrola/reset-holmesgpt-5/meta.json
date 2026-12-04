@@ -1,0 +1,7 @@
+{
+  "scenario": "s1",
+  "run": "reset-holmesgpt-5",
+  "started_at": "2026-11-15T13:32:17Z",
+  "duration_s": 42.416,
+  "exit_code": 0
+}

@@ -1,0 +1,7 @@
+{
+  "scenario": "setup",
+  "run": "kagent-tools-rbac",
+  "started_at": "2026-11-15T12:35:06Z",
+  "duration_s": 0.281,
+  "exit_code": 0
+}

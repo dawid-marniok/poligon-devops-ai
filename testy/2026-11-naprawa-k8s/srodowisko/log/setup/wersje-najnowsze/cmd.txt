@@ -1,0 +1,1 @@
+bash -c for\ r\ in\ HolmesGPT/holmesgpt\ kagent-dev/kagent\ anthropics/claude-code\;\ do\ printf\ \"%s:\ \"\ \$r\;\ gh\ release\ view\ -R\ \$r\ --json\ tagName\,publishedAt\ -q\ \"\\\"\\\(.tagName\)\ \\\(.publishedAt\)\\\"\"\;\ done 

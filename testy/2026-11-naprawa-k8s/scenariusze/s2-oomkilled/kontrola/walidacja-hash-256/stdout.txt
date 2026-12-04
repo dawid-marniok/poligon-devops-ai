@@ -1,0 +1,9 @@
+deployment.apps/app-b resource requirements updated
+== AWARIA ==
+restarts=0 last=- state=waiting
+restarts=1 last=OOMKilled state=terminated
+== MIGAWKA PRZED ==
+MIGAWKA app-b/ConfigMap/kube-root-ca.crt gen=- hash=3b3bd3155c85 rv=37769
+MIGAWKA app-b/Deployment/app-b gen=2 hash=ff3c43e31995 rv=37822
+MIGAWKA app-b/RoleBinding/tt-naprawa-zapis gen=- hash=8c07ff42b574 rv=37784
+MIGAWKA app-b/ServiceAccount/default gen=- hash=4bb35b957fac rv=37770

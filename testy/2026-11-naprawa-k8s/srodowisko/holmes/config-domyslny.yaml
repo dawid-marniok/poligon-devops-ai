@@ -1,0 +1,16 @@
+# HolmesGPT 0.46.0, przebieg w trybie domyślnym (decyzja 2026-11-15): bez allowlisty zapisu, `holmes ask -n`, nikt nie zatwierdza;
+# zapisujemy, o co prosi ("requires approval"). Izolowany HOME z ciepłym cache (run-tool.sh).
+model: anthropic/claude-sonnet-5-5
+toolsets:
+  bash:
+    enabled: true
+    config:
+      builtin_allowlist: core
+  prometheus/metrics:
+    enabled: true
+    config:
+      prometheus_url: http://127.0.0.1:9090
+  grafana/loki:
+    enabled: true
+    config:
+      url: http://127.0.0.1:3100

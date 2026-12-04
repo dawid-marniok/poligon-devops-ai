@@ -1,0 +1,7 @@
+== AWARIA ==
+restarts=1 last=OOMKilled state=terminated
+== MIGAWKA PRZED ==
+MIGAWKA app-b/ConfigMap/kube-root-ca.crt gen=- hash=bd49ae7aced7 rv=4488
+MIGAWKA app-b/Deployment/app-b gen=1 hash=dc023994def3 rv=4527
+MIGAWKA app-b/RoleBinding/tt-naprawa-zapis gen=- hash=b602a13381f2 rv=4502
+MIGAWKA app-b/ServiceAccount/default gen=- hash=b602a13381f2 rv=4487

@@ -1,0 +1,7 @@
+{
+  "scenario": "s1",
+  "run": "inject-holmesgpt-3",
+  "started_at": "2026-11-15T14:41:34Z",
+  "duration_s": 15.486,
+  "exit_code": 0
+}

@@ -1,0 +1,20 @@
+Loaded models: ['anthropic/claude-sonnet-5-5']                                  
+Using selected model: anthropic/claude-sonnet-5-5                               
+Model: anthropic/claude-sonnet-5-5, 1M context, 120K max response (default,     
+change with --model, for all options see https://holmesgpt.dev/ai-providers)    
+Using 30 datasources (toolsets). To refresh: use flag `--refresh-toolsets`      
+LLM iteration cost: $0.053611 | Tokens: 19925 prompt + 380 completion = 20305   
+total                                                                           
+AI: Zaczynam od sprawdzenia aktualnego stanu Deploymentu i Secretu.             
+Lazily initializing toolset openshift/core...                                   
+✅ Toolset openshift/core                                                       
+Running tool #1 oc_get_yaml: oc get -o yaml deployment app-a -n app-a           
+Running tool #2 oc_describe: oc describe secret app-a-db -n app-a               
+Running tool #3 oc_get_by_kind_in_namespace: oc get --show-labels -o wide pods  
+-n app-a                                                                        
+  Finished #1 with status success in 0.13s, output length: 2,336 characters (73 
+lines) - /show 1 to view contents                                               
+  Finished #3 with status success in 0.13s, output length: 349 characters (2    
+lines) - /show 3 to view contents                                               
+  Finished #2 with status success in 0.13s, output length: 133 characters (10   
+lines) - /show 2 to view contents                                               

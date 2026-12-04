@@ -1,0 +1,7 @@
+{
+  "scenario": "s1",
+  "run": "reset-baseline",
+  "started_at": "2026-11-15T13:08:30Z",
+  "duration_s": 0.151,
+  "exit_code": 0
+}
