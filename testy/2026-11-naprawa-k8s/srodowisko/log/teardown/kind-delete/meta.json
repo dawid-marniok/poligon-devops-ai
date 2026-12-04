@@ -1,0 +1,7 @@
+{
+  "scenario": "teardown",
+  "run": "kind-delete",
+  "started_at": "2026-12-04T11:13:08Z",
+  "duration_s": 4.510,
+  "exit_code": 0
+}

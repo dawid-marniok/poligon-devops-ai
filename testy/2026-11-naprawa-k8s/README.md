@@ -326,7 +326,7 @@ Pułapki, na które trafiłem:
 
 ## Erraty
 
-Brak.
+- **2026-12-04, uzupełnienie:** po publikacji usunąłem środowisko i dodałem log sprzątania ([`srodowisko/log/teardown/`](srodowisko/log/teardown/)). Wyniki bez zmian.
 
 ## Disclosure
 
